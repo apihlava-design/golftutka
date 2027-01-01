@@ -1,147 +1,93 @@
 #!/usr/bin/env python3
 """Golftutkan hintahaku.
 
-Lukee kauppojen julkiset tuotelistat, vertaa niitä sivun (index.html) hintoihin ja
-kirjoittaa erot tiedostoon hinnat.json sekä sivun AUTO-kohtaan. Alkuperäisiä
-hintarivejä ei muuteta. Tulos näkyy tiedostossa raportti.md.
+Lukee kauppojen julkiset tuotetiedot (lukijat.py), vertaa niitä sivun (index.html) hintoihin ja
+kirjoittaa erot tiedostoon hinnat.json sekä sivun AUTO-kohtaan. Alkuperäisiä hintarivejä ei
+muuteta. Tulos näkyy tiedostossa raportti.md ja uudet mailat tiedostossa uudet.json.
 
   python3 hae_hinnat.py            hae ja päivitä
   python3 hae_hinnat.py --upota    upota vanha hinnat.json sivulle, ei hakua
 
-Haku on kohtelias: robots.txt luetaan ensin, sivujen välissä on tauko, eikä estoja
+Haku on kohtelias: robots.txt ja sen viive luetaan ensin, latausten välissä on tauko, eikä estoja
 kierretä. Jos kauppa ei vastaa tai tulos on epäilyttävä, vanhat hinnat jäävät voimaan.
 """
-import json, re, sys, time, urllib.request, urllib.error, urllib.robotparser
+import json, re, subprocess, sys, traceback
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
-from urllib.parse import unquote, quote
 from zoneinfo import ZoneInfo
+import lukijat as L
 
-KAUPAT = {  # Shopify-kaupat
-    'S': ('Sippula Pro Shop', 'https://sippulaproshop.fi'),
-    'A': ('Golf Balata', 'https://golfbalata.fi'),
-    'H': ('Golfshop.de', 'https://golfshop.de'),
+# nimi, osoite, lukija, säännöt: l = loppuneen voi piilottaa, t = loppunut voi palata näkyviin, v = haku vahvistaa varaston
+KAUPAT = {
+    'S': ('Sippula Pro Shop', 'https://sippulaproshop.fi', L.shopify, 'lt'),
+    'A': ('Golf Balata', 'https://golfbalata.fi', L.shopify, 'lt'),
+    'H': ('Golfshop.de', 'https://golfshop.de', L.shopify, 'lt'),
+    'R': ('Golfproffa', 'https://golfproffa.fi', L.woo, 'lt'),
+    'P': ('Golf Plus', 'https://golfplus.fi', L.woo, 'l'),
+    'L': ('GolfLifeShop', 'https://golflifeshop.eu', L.tuotesivut, 'lt'),
+    'N': ('NordicaGolf', 'https://www.nordicagolf.com', L.nordica, 'lt'),
+    'G': ('Golf Center', 'https://golfcenter.fi', L.tuotesivut, 'l'),
+    'T': ('Suomen Golftalo', 'https://shop.suomengolftalo.fi', L.tuotesivut, 'l'),
+    'B': ('Golf Brothers', 'https://www.golfbrothers.eu', L.tuotesivut, 'l'),
+    'D': ('Dormy', 'https://www.dormy.com', L.tuotesivut, 'lv'),
+    'E': ('all4golf', 'https://www.all4golf.com', L.tuotesivut, 'l'),
+    'U': ('Clubhouse Golf', 'https://www.clubhousegolf.co.uk', L.tuotesivut, 'l'),
 }
-UA = 'GolftutkaBot/1.0 (+https://golftutka.fi; info@golftutka.fi)'
-TAUKO = 2.5            # sekuntia latausten välissä
-ISO_MUUTOS = 0.35      # tätä suurempi hinnanmuutos jää odottamaan tarkistusta
-MASSA = 0.6            # jos näin suuri osa kaupan hinnoista muuttuisi, kauppa ohitetaan
-MAX_YKSITTAISET = 60   # listalta puuttuvien tuotteiden tarkistuksia kauppaa kohti
+EI_HAETA = {'Golf-rea': 'kauppa estää automaattisen haun'}
+ISO_MUUTOS = 0.35   # tätä suurempi hinnanmuutos jää odottamaan tarkistusta
+MASSA = 0.6         # jos näin suuri osa kaupan hinnoista muuttuisi, kauppa ohitetaan
 MERKIT = 'callaway odyssey taylormade titleist scotty ping cobra mizuno srixon cleveland wilson pxg'.split()
 TYYPIT = re.compile(r'draiver|driver|puumail|väyläpu|fairway|hybrid|rauta|iron|eisen|wedge|putter|holz|chipper', re.I)
-POIS = re.compile(r'used|käytet|demo|junior|gebraucht|kids|headcover|huppu|bag\b|bägi|einzeleisen|griff|suojus|grip|varsi|shaft', re.I)
+POIS = re.compile(r'used|käytet|demo|junior|gebraucht|kids|headcover|huppu|bag\b|bägi|einzeleisen|griff|suoja|suojus|grip|varsi|shaft|pre-owned|glove|package|setti\b', re.I)
+VASEN = re.compile(r'\b(vasen\w*|left|lh|links\w*)\b', re.I)
+OIKEA = re.compile(r'\b(oikea\w*|right|rh|rechts\w*)\b', re.I)
 ALKU, LOPPU = '/*AUTO*/', '/*LOPPU*/'
 
 
-UUDET = []  # varastossa olevat mailat, joita sivulla ei vielä ole (uudet.json)
+# Kaupan tiedot eivät kerro lisähintaa (grafiittivarsi +100 €), joten hinta pidetään käsin luettuna
+KASIN = {('R', 'Qi Max (grafiitti)')}
 
 
-class Ohita(Exception):
-    pass
-
-
-def lataa(url, tyyppi='application/json'):
-    time.sleep(TAUKO)
-    for yritys in (1, 2):
-        try:
-            r = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': tyyppi, 'Accept-Language': 'fi,en;q=0.8', 'Cookie': 'localization=FI'})
-            with urllib.request.urlopen(r, timeout=40) as v:
-                return v.read().decode('utf-8', 'replace')
-        except urllib.error.HTTPError as e:
-            if e.code in (404, 410): return None
-            if e.code in (401, 403, 429): raise Ohita(f'kauppa esti haun (HTTP {e.code})')
-            if yritys == 2: raise Ohita(f'HTTP-virhe {e.code}')
-        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
-            if yritys == 2: raise Ohita(f'ei yhteyttä ({e})')
-        time.sleep(15)
-
-
-def lohko(t, nimi):
-    i = t.index('const ' + nimi + '=`') + len(nimi) + 8
-    return t[i:t.index('`', i)]
-
-
-def sivun_rivit(t):
-    """Kauppojen rivit sivulla"""
-    ei, rivit, k, c = set(), [], None, None
-    for l in lohko(t, 'STOCK').split('\n'):
-        if l.startswith('@'): k, c = l[1:].split(' ')
-        elif l.endswith('|-'): ei.add((k, c, *l.split('|')[:2]))
-    for l in lohko(t, 'ADD').split('\n'):
-        if l.startswith('@'): k, c = l[1:].split(' '); continue
-        if k not in KAUPAT or '|' not in l: continue
-        b, n, _, fl, hinta = l.split('|')[:5]
-        if hinta == '-': continue
-        p, o, polku = hinta.split('#')[0].split('/', 2)
-        rivit.append(dict(k=k, c=c, malli=n, h='L' if 'L' in fl else 'R', avain=unquote(polku), p=float(p), o=float(o or 0), ei=(k, c, b, n) in ei))
-    return rivit
-
-
-def tuotelista(osoite):
-    rp = urllib.robotparser.RobotFileParser(); rp.parse((lataa(osoite + '/robots.txt', 'text/plain') or '').splitlines())
-    if not rp.can_fetch(UA, osoite + '/products.json'): raise Ohita('robots.txt kieltää haun')
-    tuotteet = {}
-    for sivu in range(1, 41):
-        x = lataa(f'{osoite}/products.json?limit=250&page={sivu}')
-        try: era = json.loads(x or '')['products']
-        except (ValueError, KeyError): raise Ohita('tuotelista ei auennut')
-        for q in era:
-            tuotteet[q['handle']] = dict(nimi=q['title'], tagit=' '.join(q.get('tags') or []), tyyppi=q.get('product_type') or '', merkki=q.get('vendor') or '',
-                versiot=[(v['title'], bool(v['available']), float(v['price']), float(v.get('compare_at_price') or 0)) for v in q['variants']])
-        if len(era) < 250: break
-    return tuotteet
-
-
-def yksi(osoite, avain):
-    """Listalta puuttuva tuote. None = poistettu kaupasta"""
-    x = lataa(f'{osoite}/products/{quote(avain)}.js')
-    if x is None: return None
-    q = json.loads(x)
-    return dict(versiot=[(v['title'], bool(v['available']), v['price'] / 100, (v.get('compare_at_price') or 0) / 100) for v in q['variants']])
-
-
-VASEN = re.compile(r'\b(vasen\w*|left|lh|links\w*)\b', re.I)
-OIKEA = re.compile(r'\b(oikea\w*|right|rh|rechts\w*)\b', re.I)
-
-
-def kasittele(k, rivit):
-    nimi, osoite = KAUPAT[k]; T = tuotelista(osoite); uudet, r = {}, defaultdict(list)
-    puuttuu = sorted({x['avain'] for x in rivit} - set(T))
-    if len(puuttuu) > MAX_YKSITTAISET or len(T) < 20: raise Ohita(f'tuotelista näyttää vajaalta ({len(T)} tuotetta, {len(puuttuu)} sivun mailaa puuttuu)')
-    for a in puuttuu: T[a] = yksi(osoite, a)
-    muuttui = 0
+def vertaa(k, rivit, T, uudet_tuotteet):
+    saannot, e, r, muuttui, n = KAUPAT[k][3], {}, defaultdict(list), 0, 0
+    sama = lambda a, b: abs(a - b) < .011
     for x in rivit:
-        t, vasen = T[x['avain']], x['h'] == 'L'
-        kuka = f"{x['malli']} ({x['c']}{', vasen' if vasen else ''})"
-        avain = x['avain'] + ('#L' if vasen else '')
-        vs = [v for v in t['versiot'] if v[1]] if t else []
-        omat = [v for v in vs if not (OIKEA if vasen else VASEN).search(v[0])]
-        vs = omat if vasen else omat or vs
-        if not vs:
-            if not x['ei']: uudet[avain] = [x['p'], x['o'], 0]; r['Loppunut'].append(f"{kuka}, {x['p']:g} €" + ('' if t else ' (poistettu kaupasta)'))
+        if (k, x['n']) in KASIN: continue
+        if x['u'] not in T: r['Sivu ei auennut, vanha hinta jäi voimaan'].append(f"{x['n']} ({x['c']}), {x['u']}"); continue
+        n += 1; vasen = x['h'] == 'L'; avain = x['u'] + ('#L' if vasen else '')
+        kuka = f"{x['n']} ({x['c']}{', vasen' if vasen else ''})"; vs = T[x['u']]; p, o = x['p'], x['o']
+        poistettu = vs is None; vs = vs or []
+        if not poistettu and not vs: r['Hintaa ei löytynyt sivulta'].append(f"{kuka}, {x['u']}"); continue
+        omat = [v for v in vs if not (OIKEA if vasen else VASEN).search(v[3])]; vs = omat if vasen and any(OIKEA.search(v[3]) for v in vs) else omat or vs
+        varasto = [v for v in vs if v[2] == 1]; tietoa = any(v[2] >= 0 for v in vs) and not (k == 'B' and x['b'] == 'P')
+        if poistettu or tietoa and not varasto:
+            if x['v'] != 0 and 'l' in saannot: e[avain] = [p, o, 0]; r['Loppunut tai vain jälkitoimituksena'].append(f'{kuka}, {p:g} €' + (' (poistettu kaupasta)' if poistettu else ''))
             continue
-        p, o = x['p'], x['o']; hinnat = {}
-        for v in vs: hinnat.setdefault(v[2], v[3])
-        np = min(hinnat)
-        if p in hinnat:
-            if np < p: r['Jokin versio on halvempi kuin sivulla'].append(f'{kuka}: {np:g} €, sivulla {p:g} €')
+        if x['v'] == 0 and 't' not in saannot:
+            r['Ehkä taas varastossa, tarkista käsin'].append(f"{kuka}, {min(v[0] for v in varasto or vs):g} €, {x['u']}"); continue
+        hinnat = {}
+        for v in varasto or vs: hinnat.setdefault(v[0], v[1])
+        np = min(hinnat); tila = 2 if 'v' in saannot and x['v'] == -1 else 1
+        vali = any(v[3] == 'ylin' for v in vs) and np <= p <= max(hinnat)
+        if vali or any(sama(p, h) for h in hinnat):
+            if np < p - .011: r['Jokin versio on halvempi kuin sivulla'].append(f'{kuka}: {np:g} €, sivulla {p:g} €')
         elif abs(np - p) / p > ISO_MUUTOS:
-            r['Iso muutos, vanha hinta jäi voimaan'].append(f'{kuka}: {p:g} € → {np:g} €, {osoite}/products/{x["avain"]}')
-            uudet[avain] = [p, o, 1, 1]; continue
+            r['Iso muutos, vanha hinta jäi voimaan'].append(f"{kuka}: {p:g} € → {np:g} €, {x['u']}"); e[avain] = [p, o, tila, 1]; continue
         else:
             muuttui += 1; r['Hinta muuttui'].append(f'{kuka}: {p:g} € → {np:g} €')
-            p, o = np, hinnat[np] if hinnat[np] > np else 0
-        if x['ei']: r['Taas varastossa'].append(f'{kuka}, {p:g} €')
-        if p != x['p'] or x['ei']: uudet[avain] = [p, o, 1]
-    if muuttui > 10 and muuttui / len(rivit) > MASSA: raise Ohita(f'{muuttui}/{len(rivit)} hintaa muuttuisi kerralla, tarkista käsin. Esim. ' + '; '.join(r['Hinta muuttui'][:5]))
-    sivulla = {x['avain'] for x in rivit}
-    for a, t in T.items():
-        if t and a not in sivulla and any(v[1] for v in t['versiot']):
-            s = ' '.join((t['merkki'], t['nimi'])).lower()
-            if any(m in s for m in MERKIT) and TYYPIT.search(t['tyyppi'] + ' ' + t['nimi']) and not POIS.search(' '.join((t['nimi'], t['tagit'], t['tyyppi']))):
-                r['Ei vielä sivulla'].append(f"{t['nimi']}, {min(v[2] for v in t['versiot'] if v[1]):g} €, {osoite}/products/{a}")
-                UUDET.append(dict(k=k, a=a, nimi=t['nimi'], tyyppi=t['tyyppi'], tagit=t['tagit'], v=[[v[0], v[2], v[3]] for v in t['versiot'] if v[1]]))
-    return uudet, r, len(rivit), len(T)
+            o = hinnat[np] if hinnat[np] > np else o if o > np else 0; p = np
+        if x['v'] == 0: r['Taas varastossa'].append(f'{kuka}, {p:g} €')
+        if p != x['p'] or x['v'] == 0 or tila == 2: e[avain] = [p, o, tila]
+    if muuttui > 10 and muuttui / len(rivit) > MASSA: raise L.Ohita(f'{muuttui}/{len(rivit)} hintaa muuttuisi kerralla, tarkista käsin. Esim. ' + '; '.join(r['Hinta muuttui'][:5]))
+    if len(r['Hintaa ei löytynyt sivulta']) > len(rivit) / 3: raise L.Ohita('kaupan sivujen rakenne näyttää muuttuneen')
+    uu = []
+    for t in uudet_tuotteet:
+        v = [y for y in t['v'] if y[2] == 1]; s = (t['merkki'] + ' ' + t['nimi']).lower()
+        if v and any(m in s for m in MERKIT) and TYYPIT.search(t['tyyppi'] + ' ' + t['nimi'] + ' ' + t['tagit']) and not POIS.search(' '.join((t['nimi'], t['tagit'], t['tyyppi']))):
+            uu.append(dict(k=k, a=t['a'], nimi=t['nimi'], tyyppi=t['tyyppi'], tagit=t['tagit'], v=[[y[3], y[0], y[1]] for y in v]))
+            r['Ei vielä sivulla'].append(f"{t['nimi']}, {min(y[0] for y in v):g} €")
+    return e, {a: b for a, b in r.items() if b}, n, uu
 
 
 def upota(t, d):
@@ -149,24 +95,34 @@ def upota(t, d):
     return t[:i] + 'const AUTO=' + json.dumps(d, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c') + ';' + t[j:]
 
 
+def hae(k, rivit):
+    try:
+        T, uu = KAUPAT[k][2](L.Kauppa(KAUPAT[k][1]), list(dict.fromkeys(x['u'] for x in rivit)))
+        return vertaa(k, rivit, T, uu)
+    except L.Ohita as e: return f'**Ohitettiin:** {e}. Vanhat hinnat jäivät voimaan.'
+    except Exception as e: traceback.print_exc(); return f'**Virhe:** {type(e).__name__}: {e}. Vanhat hinnat jäivät voimaan.'
+
+
 def main():
     t = open('index.html', encoding='utf-8', newline='').read()
     try: d = json.load(open('hinnat.json', encoding='utf-8'))
     except FileNotFoundError: d = {'t': {}, 'h': {}}
     if '--upota' not in sys.argv:
-        nyt = datetime.now(ZoneInfo('Europe/Helsinki')); rivit = sivun_rivit(t)
-        ulos = ['# Hintahaun raportti', '', f'Ajettu {nyt.day}.{nyt.month}.{nyt.year} klo {nyt:%H.%M}']
-        for k, (nimi, _) in KAUPAT.items():
-            ulos += ['', f'## {nimi}', '']
-            try: d['h'][k], r, n, kaikki = kasittele(k, [x for x in rivit if x['k'] == k])
-            except Ohita as e: ulos += [f'**Ohitettiin:** {e}. Vanhat hinnat jäivät voimaan.']; continue
-            except Exception as e: ulos += [f'**Virhe:** {type(e).__name__}: {e}. Vanhat hinnat jäivät voimaan.']; continue
-            d['t'][k] = f'{nyt.day}.{nyt.month}.{nyt.year}'
-            ulos += [f'Tarkistettu {n} hintaa, kaupan listalla {kaikki} tuotetta.']
-            for otsikko, rr in r.items(): ulos += ['', f'### {otsikko} ({len(rr)})', ''] + ['- ' + z for z in sorted(rr)]
-        open('raportti.md', 'w', encoding='utf-8').write('\n'.join(ulos) + '\n'); print('\n'.join(ulos))
+        nyt = datetime.now(ZoneInfo('Europe/Helsinki')); rivit = json.loads(subprocess.check_output(['node', 'rivit.js', 'index.html']))
+        with ThreadPoolExecutor(len(KAUPAT)) as x: tulos = dict(zip(KAUPAT, x.map(lambda k: hae(k, [y for y in rivit if y['s'] == k]), KAUPAT)))
+        yht, osat, uudet = [], [], []
+        for k, q in tulos.items():
+            osat += ['', f'## {KAUPAT[k][0]}', '']
+            if isinstance(q, str): osat += [q]; yht += [f'| {KAUPAT[k][0]} | ohitettu | | | |']; continue
+            d['h'][k], r, n, uu = q; d['t'][k] = f'{nyt.day}.{nyt.month}.{nyt.year}'; uudet += uu; m = lambda a: len(r.get(a, []))
+            yht += [f"| {KAUPAT[k][0]} | {n} | {m('Hinta muuttui')} | {m('Loppunut tai vain jälkitoimituksena')} | {m('Taas varastossa')} |"]
+            osat += [f'Tarkistettu {n} hintaa.']
+            for a, rr in r.items(): osat += ['', f'### {a} ({len(rr)})', ''] + ['- ' + z for z in sorted(rr)[:200]]
+        for a, b in EI_HAETA.items(): yht += [f'| {a} | ei haeta: {b} | | | |']
+        ulos = ['# Hintahaun raportti', '', f'Aloitettu {nyt.day}.{nyt.month}.{nyt.year} klo {nyt:%H.%M}', '', '| Kauppa | Tarkistettu | Hinta muuttui | Loppunut | Taas varastossa |', '|---|---|---|---|---|'] + yht + osat
+        open('raportti.md', 'w', encoding='utf-8').write('\n'.join(ulos) + '\n'); print('\n'.join(ulos[:25]))
         json.dump(d, open('hinnat.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True)
-        json.dump(UUDET, open('uudet.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+        json.dump(uudet, open('uudet.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     open('index.html', 'w', encoding='utf-8', newline='').write(upota(t, d))
 
 

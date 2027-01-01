@@ -116,14 +116,14 @@ NL = 'drivers fairwaywoods hybrids iron-sets wedges putters utility-irons'.split
 
 def nordica(k, urlit):
     """Tuotesivut ovat raskaita (8 Mt), joten luetaan vain listat"""
-    L = {}
+    L, N = {}, {}
     for c in NL:
         for sivu in range(1, 12):
             t = k.lataa(f'{k.osoite}/golf-clubs/{c}?page={sivu}') or ''
-            osat = re.split(r'>\s*(In stock|Preorder|Custom Fit Order|Out of stock|Sold out)\s*<', t)
-            for tila, x in zip(osat[1::2], osat[2::2]):
-                h = re.search(r'href="(https://www\.nordicagolf\.com/[^"?#/]+)"', x); e = [float(y.replace(',', '').replace(' ', '')) for y in re.findall(r'(?:€|&euro;)\s*([\d ,]+(?:\.\d\d)?)', re.sub(r'<[^>]+>', ' ', x))[:2]]
-                if h and e: L[h[1]] = [[e[0], e[1] if len(e) > 1 and e[1] > e[0] else 0, 1 if tila == 'In stock' else 0 if 'ut' in tila and 'Cust' not in tila else 2, tila]]
-            if len(osat) < 3 or not re.search(r'page=%d\b' % (sivu + 1), t): break
+            kortit = re.findall(r'"customStockLabel":"([^"]*)","name":"((?:[^"\\\\]|\\\\.)*)"((?:(?!customStockLabel).)*?)"href":"(https://www\.nordicagolf\.com/[^"]+)"', t)
+            for tila, nimi, x, u in kortit:
+                e = [float(y) for y in re.findall(r'"currency":"EUR","number":"([\d.]+)"', x)]
+                if e: L[u] = [[e[0], max(e) if max(e) > e[0] else 0, 1 if tila.startswith('In stock') else 0 if re.match('Out|Sold', tila) else 2, tila]]; N[u] = nimi
+            if not kortit or f'page={sivu + 1}' not in t: break
     if len(L) < 100: raise Ohita(f'listoilta löytyi vain {len(L)} mailaa')
-    return {u: L.get(u) for u in urlit}, [dict(nimi=u.split('/')[-1].replace('-', ' '), tagit='', tyyppi='iron', merkki='', a=u, v=v) for u, v in L.items() if u not in set(urlit)]
+    return {u: L.get(u) for u in urlit}, [dict(nimi=N[u], tagit='', tyyppi='iron', merkki='', a=u, v=v) for u, v in L.items() if u not in set(urlit)]

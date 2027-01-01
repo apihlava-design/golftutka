@@ -1,7 +1,12 @@
-import re,lukijat as L
-k=L.Kauppa('https://www.nordicagolf.com');t=k.lataa('https://www.nordicagolf.com/golf-clubs/putters?page=1');print(len(t),t.count('In stock'),t.count('odyssey-trtl-ch-putter'),'page=2' in t)
-for s in('odyssey-trtl-ch-putter','In stock','358'):
-    for m in list(re.finditer(s,t))[:2]:print('@@',s,re.sub(r'\s+',' ',t[max(0,m.start()-500):m.end()+700]))
-g=L.Kauppa('https://golflifeshop.eu')
-for u in('cobra-optm-max-k-mrh-driver','taylormade-hi-toe-5-ats-wedge'):
-    t=g.lataa('https://golflifeshop.eu/product/'+u+'/');print(u,L.ld(t),re.findall(r'display_price&quot;:([\d.]+)',t)[:4],re.sub(r'<[^>]+>',' ',(re.search(r'<p class="price">.*?</p>',t,re.S)or[''])[0])[:200])
+import json,re,subprocess,lukijat as L,hae_hinnat as H
+b=L.Kauppa(H.KAUPAT['B'][1])
+for u in ('ping-g440-lst-mens-driver','callaway-apex-ai150-mens-irons-steel','taylormade-qi4d-ls-driver'):
+    t=b.lataa('https://www.golfbrothers.eu/'+u)
+    print('=====',u,len(t))
+    for m in list(re.finditer(r'incl\. VAT|Winter Sale\s*[−-]|WINTER|470|912',t))[:8]:print('--',m.start(),re.sub(r'\s+',' ',t[max(0,m.start()-500):m.end()+120]))
+X=json.loads(subprocess.check_output(['node','rivit.js','index.html']))
+r=[x for x in X if x['s']=='N']
+T,uu=L.nordica(L.Kauppa(H.KAUPAT['N'][1]),list(dict.fromkeys(x['u'] for x in r)))
+print(len(T),sum(v is None for v in T.values()),len(uu))
+e,rr,n,u2=H.vertaa('N',r,T,uu);print(n)
+for a,b in rr.items():print('##',a,len(b));print('\n'.join(b[:40]))

@@ -10,7 +10,7 @@ concurrency: hintahaku
 jobs:
   hae:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - run: python3 hae_hinnat.py
@@ -21,8 +21,10 @@ jobs:
         run: |
           git config user.name "Golftutka-botti"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+          mkdir /tmp/tulos; cp hinnat.json uudet.json raportti.md /tmp/tulos/
+          git fetch -q; git reset -q --hard origin/main; cp /tmp/tulos/* .
+          python3 hae_hinnat.py --upota
           git add index.html hinnat.json uudet.json raportti.md
           git commit -m "Automaattinen hintahaku" || exit 0
-          git pull --rebase
           git push
           gh api -X POST repos/${{ github.repository }}/pages/builds || true
