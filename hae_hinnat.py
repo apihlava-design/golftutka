@@ -67,8 +67,9 @@ def vertaa(k, rivit, T, uudet_tuotteet):
         if x['v'] == 0 and 't' not in saannot:
             r['Ehkä taas varastossa, tarkista käsin'].append(f"{kuka}, {min(v[0] for v in varasto or vs):g} €, {x['u']}"); continue
         hinnat = {}
-        for v in varasto or vs: hinnat.setdefault(v[0], v[1])
-        np = min(hinnat); tila = 2 if 'v' in saannot and x['v'] == -1 else 1
+        nakyva = [v for v in vs if v[3] == 'näkyvä']
+        for v in nakyva + (varasto or vs): hinnat.setdefault(v[0], v[1])
+        np = nakyva[0][0] if nakyva else min(hinnat); tila = 2 if 'v' in saannot and x['v'] == -1 else 1
         vali = any(v[3] == 'ylin' for v in vs) and np <= p <= max(hinnat)
         if vali or any(sama(p, h) for h in hinnat):
             if np < p - .011: r['Jokin versio on halvempi kuin sivulla'].append(f'{kuka}: {np:g} €, sivulla {p:g} €')

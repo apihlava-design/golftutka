@@ -108,6 +108,11 @@ def tuotesivut(k, urlit):
             if virheita > 8: raise Ohita('liian monta virhettä')
             continue
         r[u] = None if t is None else ld(t)
+        # Golf Brothers: kampanjahinta näkyy vain sivulla, ei aina versioiden tiedoissa
+        m = re.search(r'data-gb-price-old>([^<]*)</s>(?:(?!data-gb-price>).)*data-gb-price>([^<]+)<|data-gb-price>([^<]+)<', t or '', re.S)
+        if m:
+            e = lambda s: float(re.sub(r'[^\d.]', '', (s or '').replace('&nbsp;', '').replace(',', '.')) or 0)
+            if e(m[2] or m[3]): r[u] = (r[u] or []) + [[e(m[2] or m[3]), e(m[1]), -1, 'näkyvä']]
     return r, []
 
 
