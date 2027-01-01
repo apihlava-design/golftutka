@@ -6,7 +6,7 @@ const {ALL,CT,BR,SH,S,list,cmp,card,eur,val,frt,slug,chk,meta}=new Function(s.sl
 const YKS={dr:'draiveri',fw:'väyläpuu',hy:'hybridi',di:'driving iron',ir:'rautasetti',we:'wedge',pu:'putteri',em:'etäisyysmittari',lm:'lyöntitutka'},LA=['em','gp','lm'];
 const yks=m=>m.c=='gp'?/^(Approach (S\d|J)|iON|G[56]$|[VX]5$|Playmaker|Eclipse)/.test(m.n)?'golfkello':'GPS-laite':YKS[m.c];
 // Tietosuojaseloste julkaistaan vasta, kun rekisterinpitäjän nimi on tässä (tai esikatseluna: node sivut.js --esikatselu)
-const NIMI='',ESI=process.argv.includes('--esikatselu'),TS=NIMI||ESI;
+const NIMI='Anssi Pihlava',ESI=process.argv.includes('--esikatselu'),TS=NIMI||ESI;
 const e=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 const lue=f=>{try{return fs.readFileSync(f,'utf8')}catch{return''}};
 fs.mkdirSync('mailat',{recursive:true});
