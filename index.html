@@ -51,6 +51,7 @@ h1{font-size:clamp(32px,5vw,48px)}
   <div><h1>Golfvälineiden hintavertailu <span class="alfa">alfa</span></h1><p class="welc">Tervetuloa tutustumaan golfvälineiden hintavertailuun! Sivusto on testivaiheessa ja palaute enemmän kuin tervetullutta!</p><button class="fbl" id="fbl">Anna palautetta</button><p class="welc">Sivuja testataan ja päivitetään jatkuvasti kehitysvaiheen aikana.</p></div>
   <div class="seg" role="group" aria-label="Alue"><button id="reg-fi" data-r="fi">Suomi</button><button id="reg-eu" data-r="eu">EU</button><button id="reg-uk" data-r="uk">EU + Englanti</button></div>
  </div>
+ <button id="uutta" hidden><b>Uutta</b><span></span><i aria-hidden="true">›</i></button>
  <div class="cg"><p class="cl">Mailat</p><div class="cats" role="tablist" aria-label="Mailat" id="cats"></div></div>
  <div class="cg"><p class="cl">Muut välineet</p><div class="cats" role="tablist" aria-label="Muut välineet" id="cats2"></div></div>
 </div></header>
@@ -88,7 +89,6 @@ input[type=range]{width:100%;height:44px;accent-color:light-dark(#0e4a33,#8fd6ae
 }
 </style>
 <div class="wrap">
- <p id="uutta" hidden><b>Uutta</b> <span></span> <button class="txt"></button></p>
  <section id="laskut" aria-labelledby="lash" hidden><h2 id="lash">Suurimmat hinnanlaskut</h2><p class="hint">Viimeisen 7 päivän aikana.</p><ul></ul></section>
  <div class="bar">
   <div class="f"><label for="brand">Valmistaja</label><select id="brand"></select></div>
@@ -144,7 +144,7 @@ input[type=range]{width:100%;height:44px;accent-color:light-dark(#0e4a33,#8fd6ae
 .row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:11px 0;border-top:1px solid var(--line);align-items:center}
 .row a{color:var(--link);font-weight:650;text-underline-offset:3px}
 .empty{background:var(--soft);border-radius:18px;padding:28px}
-#uutta{margin:18px 0 0;padding:6px 16px;border-radius:14px;background:var(--soft);display:flex;flex-wrap:wrap;gap:2px 10px;align-items:center}#uutta b{background:var(--ball);color:#10231a;border-radius:6px;padding:2px 9px;font-size:14px}
+#uutta{display:flex;align-items:center;gap:9px;max-width:100%;min-height:44px;margin-top:16px;padding:0 14px 0 8px;border:1.5px solid #ffffff59;border-radius:12px;background:none;color:#fff;font-weight:600;font-size:15px;white-space:nowrap}#uutta span{overflow:hidden;text-overflow:ellipsis}#uutta b{background:var(--ball);color:#10231a;border-radius:6px;padding:3px 9px;font-size:14px}#uutta i{font-style:normal;font-size:20px;line-height:1}
 #laskut{padding-top:20px}#laskut h2{font-size:20px}#laskut p{margin:2px 0 10px}#laskut ul{list-style:none;display:flex;gap:10px;overflow-x:auto;margin:0;padding:0 0 6px;scrollbar-width:thin}
 #laskut li{flex:0 0 210px;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;display:grid;gap:3px;align-content:start}#laskut a{color:var(--link);font-weight:650;text-underline-offset:3px;line-height:1.3}#laskut small{color:var(--mut)}#laskut b{font-size:19px}#laskut b s{font-size:14px;font-weight:400;color:var(--mut);margin-right:6px}#laskut b span{white-space:nowrap;font-size:15px;color:var(--sale);margin-left:6px}
 .ms{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}#kaikki{text-align:center}#kaikki a{display:inline-block;padding:12px;color:var(--link);font-weight:650}
@@ -6809,9 +6809,9 @@ $('max').onchange=draw;
 for(const i of['sale','multi'])$(i).onchange=e=>{S[i]=e.target.checked;go()};
 $('unk').onchange=e=>{S.unk=e.target.checked;go()};
 draw();fetch('mailat/',{method:'HEAD'}).then(r=>{if(!r.ok)return;MS=true;results();$('kaikki').hidden=false}).catch(()=>{});
-// Ilmoitus isosta uudistuksesta: [julkaisupäivä, teksti, painike, tuoteryhmä]. Poistuu itsestään 14 päivän kuluttua.
-const UUTTA=['2027-01-02','Uutena tuoteryhmänä pallot!','Vertaa palloja','pa'];
-if(UUTTA&&Date.now()-Date.parse(UUTTA[0])<14*864e5&&ALL.some(m=>m.c==UUTTA[3])){const u=$('uutta');u.querySelector('span').textContent=UUTTA[1];const b=u.querySelector('button');b.textContent=UUTTA[2];b.dataset.c=UUTTA[3];u.hidden=false}
+// Ilmoitus isosta uudistuksesta: [julkaisupäivä, teksti, tuoteryhmä]. Poistuu itsestään 14 päivän kuluttua.
+const UUTTA=['2027-01-02','Uutena tuoteryhmänä pallot!','pa'];
+if(UUTTA&&Date.now()-Date.parse(UUTTA[0])<14*864e5&&ALL.some(m=>m.c==UUTTA[2])){const u=$('uutta');u.querySelector('span').textContent=UUTTA[1];u.dataset.c=UUTTA[2];u.hidden=false}
 if(LASKUT.length){$('laskut').querySelector('ul').innerHTML=LASKUT.map(l=>`<li><a href="${l.u}" target="_blank" rel="noopener">${l.n}</a><small>${SH[l.s][0]}${l.h=='L'?', vasenkätinen':''}</small><b><s>${eur(l.e)}</s>${eur(l.p)}<span>−${Math.round((1-l.p/l.e)*100)} %</span></b></li>`).join('');$('laskut').hidden=false}
 }
 </script>
@@ -6871,7 +6871,6 @@ Tervetuloa tutustumaan golfvälineiden hintavertailuun! Sivusto on testivaiheess
 Sivuja testataan ja päivitetään jatkuvasti kehitysvaiheen aikana.|Sidorna testas och uppdateras löpande under utvecklingsfasen.|The pages are being tested and updated continuously during development.
 Uutta|Nytt|New
 Uutena tuoteryhmänä pallot!|Ny produktgrupp: golfbollar!|New product group: golf balls!
-Vertaa palloja|Jämför bollar|Compare balls
 Mailat|Klubbor|Clubs
 Muut välineet|Övrig utrustning|Other equipment
 Pallot|Bollar|Balls
