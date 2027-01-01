@@ -7,6 +7,7 @@ const YKS={dr:'draiveri',fw:'väyläpuu',hy:'hybridi',di:'driving iron',ir:'raut
 const yks=m=>m.c=='gp'?/^(Approach (S\d|J)|iON|G[56]$|[VX]5$|Playmaker|Eclipse)/.test(m.n)?'golfkello':'GPS-laite':YKS[m.c];
 // Tietosuojaseloste julkaistaan vasta, kun rekisterinpitäjän nimi on tässä (tai esikatseluna: node sivut.js --esikatselu)
 const NIMI='Anssi Pihlava',ESI=process.argv.includes('--esikatselu'),TS=NIMI||ESI;
+const SOME=H.match(/<p class="some">[\s\S]*?<\/p>/)[0]; // yhteystiedot ja some-linkit etusivulta
 const e=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 const lue=f=>{try{return fs.readFileSync(f,'utf8')}catch{return''}};
 fs.mkdirSync('mailat',{recursive:true});
@@ -42,7 +43,7 @@ ${ld?`<script type="application/ld+json">${JSON.stringify(ld).replace(/</g,'\\u0
 <main class="wrap s">
 ${body}
 </main>
-<footer><div class="wrap"><div><h2>Mistä hinnat tulevat</h2><p>Golftutka vertaa uusien golfmailojen, golfpallojen, etäisyysmittareiden, golfkellojen ja lyöntitutkien hintoja ${Object.keys(SH).length} verkkokaupassa. Päivä hinnan alla kertoo, milloin se on viimeksi tarkistettu. Hinnat saattavat päivittyä viiveellä, joten tarkista lopullinen hinta aina kaupasta.</p></div><div><h2>Palaute</h2><p>Huomasitko virheen? Kirjoita osoitteeseen <a href="mailto:info@golftutka.fi">info@golftutka.fi</a>.${TS?` <a href="${v}mailat/tietosuoja.html">Tietosuojaseloste</a>`:''}</p></div></div></footer>
+<footer><div class="wrap"><div><h2>Mistä hinnat tulevat</h2><p>Golftutka vertaa uusien golfmailojen, golfpallojen, etäisyysmittareiden, golfkellojen ja lyöntitutkien hintoja ${Object.keys(SH).length} verkkokaupassa. Päivä hinnan alla kertoo, milloin se on viimeksi tarkistettu. Hinnat saattavat päivittyä viiveellä, joten tarkista lopullinen hinta aina kaupasta.</p></div><div><h2>Palaute</h2><p>Huomasitko virheen? Kirjoita osoitteeseen <a href="mailto:info@golftutka.fi">info@golftutka.fi</a>.${TS?` <a href="${v}mailat/tietosuoja.html">Tietosuojaseloste</a>`:''}</p></div>${SOME}</div></footer>
 <script src="${v}mailat/laskuri.js" defer></script>
 </body>
 </html>
@@ -62,6 +63,7 @@ if(!ESI){const nyt=new Set();for(const m of ALL)for(const o of m.offs){if(!o.dee
  const L=[];for(const m of ALL){let x=null;for(const o of m.offs){const h=HI[ak(o)];if(!h||h.length<2||o.v&&!o.v.length)continue;const[d,p]=h.at(-1),e=h.at(-2)[1];
    if(p&&e-p>=5&&(e-p)/e>=.05&&(e-p)/e<=.7&&paivia(d,tanaan)<=7&&(!x||(e-p)/e>(x.e-x.p)/x.e))x={n:BR[m.b]+' '+m.n,s:o.s,h:o.h,p,e,u:o.u}}if(x)L.push(x)}
  L.sort((a,b)=>(b.e-b.p)/b.e-(a.e-a.p)/a.e);
+ const hd=Object.values(JSON.parse(lue('hinnat.json')||'{}').t||{}).map(d=>d.split('.').reverse().map(x=>x.padStart(2,0)).join('-')).sort().at(-1);if(hd)H=H.replace(/(Hinnat haettu kauppojen sivuilta )\d+\.\d+\.\d{4}/,(m,a)=>a+fipv(hd));
  H=H.replace(/\/\*LASKUT\*\/[\s\S]*?\/\*LASKUTLOPPU\*\//,()=>'/*LASKUT*/const LASKUT='+JSON.stringify(L.slice(0,10)).replace(/</g,'\\u003c')+';/*LASKUTLOPPU*/');fs.writeFileSync('index.html',H);console.log('Hinnanlaskuja',L.length)}
 // Mallin halvin hinta päivittäin (oikeakätiset, jos niitä on)
 const sarja=offs=>{const hs=offs.map(o=>[o,HI[ak(o)]||[]]),ds=[...new Set(hs.flatMap(([,h])=>h.map(x=>x[0])))].sort(),r=[];for(const d of ds){let b=null;for(const[o,h]of hs){const q=h.filter(x=>x[0]<=d).at(-1);if(q&&q[1]&&(!b||q[1]<b[1]))b=[d,q[1],o.s]}if(b&&(!r.length||r.at(-1)[1]!=b[1]))r.push(b)}return[r,ds[0]]};

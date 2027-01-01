@@ -163,7 +163,7 @@ input[type=range]{width:100%;height:44px;accent-color:light-dark(#0e4a33,#8fd6ae
 <style>
 footer{background:var(--soft);padding-block:28px 36px;font-size:15px}
 footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px 36px}
-footer h2{font-size:18px;margin-bottom:6px}footer p{margin:0;color:var(--mut)}
+footer h2{font-size:18px;margin-bottom:6px}.some{grid-column:1/-1}.some b{color:var(--ink);font-size:18px}.some a{display:inline-block;padding:11px 22px 11px 0;color:var(--link);font-weight:650;text-underline-offset:3px}footer p{margin:0;color:var(--mut)}
 </style>
 <style>
 .fbl{margin-top:12px;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #fff;background:none;color:#fff;font-weight:650;font-size:15px}
@@ -184,11 +184,12 @@ q('#fbm').onclick=q('#fbc').onclick=async e=>{const x=q('#fbt'),s=q('#fbs');if(!
  try{await navigator.clipboard.writeText(m);ok=true}catch{const a=document.createElement('textarea');a.value=m;a.style.cssText='position:fixed;opacity:0';document.body.append(a);a.select();try{ok=document.execCommand('copy')}catch{}a.remove()}
  if(ok)s.textContent='Palaute kopioitu. Liitä se viestiin.';else{x.value=m;x.focus();x.select();s.textContent='Kopiointi ei onnistunut. Valitse teksti ja kopioi se itse.'}}}
 </script>
-<footer><div class="wrap"><p>Hinnat haettu kauppojen sivuilta 31.12.2026. Loppuneet mailat on piilotettu. Halvin ensin. Jos varastosta ei ole varmuutta, hinnan alla lukee ”Tarkasta varastotilanne”.</p>
+<footer><div class="wrap"><p>Hinnat haettu kauppojen sivuilta 2.1.2027. Loppuneet mailat on piilotettu. Halvin ensin. Jos varastosta ei ole varmuutta, hinnan alla lukee ”Tarkasta varastotilanne”.</p>
  <div><h2>Mistä hinnat tulevat</h2><p>Suomi: Golf Center, Sippula Pro Shop, Golf Balata, Golfproffa, Suomen Golftalo ja Golf Plus. Muu EU: ruotsalaiset Dormy, NordicaGolf ja Golf-rea, Golf Brothers, saksalaiset all4golf ja Golfshop.de ja virolainen GolfLifeShop. Hinnat ovat 31.12.2026 näkyneitä euromääräisiä hintoja ilman toimituskuluja. Hinnan alla on päivä, jolloin se on viimeksi tarkistettu. Julkisella sivustolla hinnat tarkistetaan automaattisesti joka yö, paitsi Golf-rean. Hinnan alla on kaupan halvin toimitus Suomeen, kun ostat vain sen mailan (tarkistettu 1.1.2027).</p></div>
  <div><h2>Tilaaminen Englannista</h2><p>Mukana on Clubhouse Golf, joka ilmoittaa sisällyttävänsä tullit ja verot EU-tilausten hintoihin. Toimitus Suomeen on ilmainen yli 120 euron tilauksille. Tarkista loppusumma kassalla ennen maksamista.</p></div>
  <div><h2>Varastotilanne</h2><p>Varastot tarkistettiin 31.12.2026. Golfproffasta, Golf Plussasta ja GolfLifeShopista tiedetään jokaisen tilattavan version kätisyys, ja useimmista myös loft ja varsi. NordicaGolfista, Golf Brothersista, Golf Balatasta, Sippulasta ja osasta Golftaloa tiedetään vain, että maila on varastossa. Viimeinen kappale voi mennä päivän aikana, joten tarkista versio vielä kassalla.</p></div>
  <div><h2>Mitä listalta puuttuu</h2><p>Kaikkien kauppojen valikoimaa ja varastoa ei ole vielä käyty läpi, joten malleja voi puuttua. Hinnat, joiden varastoa ei ole tarkistettu, ovat viimeisinä merkinnällä ”Tarkasta varastotilanne”. Mallivuodet ovat suuntaa-antavia. Odyssey on Callawayn ja Scotty Cameron Titleistin alla.</p></div>
+<p class="some"><b>Yhteystiedot</b><br><a href="mailto:info@golftutka.fi">info@golftutka.fi</a><a href="https://www.facebook.com/Golftutka.fi/" target="_blank" rel="noopener">Facebook</a></p>
 </div></footer>
 
 <script>
@@ -6871,6 +6872,7 @@ Tervetuloa tutustumaan golfvälineiden hintavertailuun! Sivusto on testivaiheess
 Sivuja testataan ja päivitetään jatkuvasti kehitysvaiheen aikana.|Sidorna testas och uppdateras löpande under utvecklingsfasen.|The pages are being tested and updated continuously during development.
 Uutta|Nytt|New
 Uutena tuoteryhmänä pallot!|Ny produktgrupp: golfbollar!|New product group: golf balls!
+Yhteystiedot|Kontakt|Contact
 Mailat|Klubbor|Clubs
 Muut välineet|Övrig utrustning|Other equipment
 Pallot|Bollar|Balls
