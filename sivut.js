@@ -4,6 +4,8 @@ const fs=require('fs'),H=fs.readFileSync('index.html','utf8'),OS='https://golftu
 const s=[...H.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(x=>x[1]).find(x=>x.includes('const STOCK='));
 const {ALL,CT,BR,SH,S,list,cmp,card,eur,val,frt,slug,chk,meta}=new Function(s.slice(s.indexOf('{')+1,s.indexOf('function draw(){'))+';return{ALL,CT,BR,SH,S,list,cmp,card,eur,val,frt,slug,chk,meta}')();
 const YKS={dr:'draiveri',fw:'väyläpuu',hy:'hybridi',di:'driving iron',ir:'rautasetti',we:'wedge',pu:'putteri'};
+// Tietosuojaseloste julkaistaan vasta, kun rekisterinpitäjän nimi on tässä (tai esikatseluna: node sivut.js --esikatselu)
+const NIMI='',ESI=process.argv.includes('--esikatselu'),TS=NIMI||ESI;
 const e=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 const lue=f=>{try{return fs.readFileSync(f,'utf8')}catch{return''}};
 fs.mkdirSync('mailat',{recursive:true});
@@ -39,7 +41,7 @@ ${ld?`<script type="application/ld+json">${JSON.stringify(ld).replace(/</g,'\\u0
 <main class="wrap s">
 ${body}
 </main>
-<footer><div class="wrap"><div><h2>Mistä hinnat tulevat</h2><p>Golftutka vertaa uusien golfmailojen hintoja ${Object.keys(SH).length} verkkokaupassa. Päivä hinnan alla kertoo, milloin se on viimeksi tarkistettu. Hinnat saattavat päivittyä viiveellä, joten tarkista lopullinen hinta aina kaupasta.</p></div><div><h2>Palaute</h2><p>Huomasitko virheen? Kirjoita osoitteeseen <a href="mailto:info@golftutka.fi">info@golftutka.fi</a>.</p></div></div></footer>
+<footer><div class="wrap"><div><h2>Mistä hinnat tulevat</h2><p>Golftutka vertaa uusien golfmailojen hintoja ${Object.keys(SH).length} verkkokaupassa. Päivä hinnan alla kertoo, milloin se on viimeksi tarkistettu. Hinnat saattavat päivittyä viiveellä, joten tarkista lopullinen hinta aina kaupasta.</p></div><div><h2>Palaute</h2><p>Huomasitko virheen? Kirjoita osoitteeseen <a href="mailto:info@golftutka.fi">info@golftutka.fi</a>.${TS?` <a href="${v}mailat/tietosuoja.html">Tietosuojaseloste</a>`:''}</p></div></div></footer>
 </body>
 </html>
 `;
@@ -73,6 +75,24 @@ for(const c of Object.keys(CT)){
   body:`<p>${L.length} mallia ${mk.length} valmistajalta. Valitse malli, niin näet hinnat kaupoittain.</p>`+mk.map(b=>`\n<h2>${BR[b]}</h2><ul class="lst">${L.filter(r=>r.m.b==b).map(r=>rivi(r,'../../')).join('')}</ul>`).join('')}),true)}
 kirjoita('mailat/index.html','mailat/',sivu({v:'../',url:'mailat/',title:'Kaikki golfmailat mailatyypeittäin | Golftutka',desc:'Golfmailojen hintavertailu mailatyypeittäin: draiverit, puumailat, hybridit, driving ironit, rautasetit, wedget ja putterit.',h1:'Kaikki golfmailat',polku:[['Golftutka',''],['Kaikki mailat',null]],
  body:`<ul class="lst">${hub.map(([c,u,n])=>`<li><a href="../${u}">${CT[c]}</a><span>${n} mallia</span></li>`).join('')}</ul><p style="margin-top:24px"><a class="cta" href="../">Avaa hintavertailu</a></p>`}),true);
+if(TS){const u='mailat/tietosuoja.html',s=sivu({v:'../',url:u,idx:true,title:'Tietosuojaseloste | Golftutka',desc:'Mitä tietoja Golftutka käsittelee, miksi ja kuinka kauan.',h1:'Tietosuojaseloste',polku:[['Golftutka',''],['Tietosuojaseloste',null]],body:`<p>Päivitetty 1.1.2027</p>
+<p>Golftutkaa voi käyttää ilman kirjautumista ja nimeä. Emme käytä mainosseurantaa emmekä kävijäanalytiikkaa, emmekä myy tietoja. Henkilötietoja käsittelemme lähinnä silloin, kun lähetät meille sähköpostia.</p>
+<h2>Rekisterinpitäjä</h2><p>${e(NIMI||'[NIMI PUUTTUU]')}, Golftutka (golftutka.fi)<br>Sähköposti: <a href="mailto:info@golftutka.fi">info@golftutka.fi</a></p>
+<h2>Mitä tietoja käsittelemme ja miksi</h2>
+<p><b>Palaute ja muut viestit.</b> Kun lähetät sähköpostia, saamme osoitteesi, mahdollisen nimesi ja viestin sisällön. Palautelomake avaa oman sähköpostisi ja lisää viestiin sivun version, kielen, näytön leveyden ja valitun mailatyypin. Näet nämä tiedot ennen lähettämistä. Käytämme viestejä vastaamiseen, virheiden korjaamiseen ja sivuston kehittämiseen.</p>
+<p><b>Kauppojen yhteydenotot.</b> Jos ilmoitat kaupan puolesta tuotteesta, käsittelemme yhteystietojasi ja viestiäsi tuotteen tarkistamiseen ja yhteydenpitoon.</p>
+<p><b>Tekniset lokitiedot.</b> Sivuston palvelin voi tallentaa vierailusta esimerkiksi IP-osoitteen, ajan, pyydetyn sivun ja selaimen tiedot. Niitä tarvitaan sivuston toimintaan ja väärinkäytösten estoon.</p>
+<p>Käsittelyn oikeusperuste on oikeutettu etu: vastaamme saamiimme viesteihin, kehitämme sivustoa ja pidämme sen turvallisena. Viestin lähettäminen on vapaaehtoista.</p>
+<h2>Selaimen muisti ja evästeet</h2><p>Sivusto tallentaa valitsemasi kielen ja hakuehdot oman selaimesi muistiin, jotta ne säilyvät seuraavaan käyntiin. Tietoja ei lähetetä meille, ja voit poistaa ne selaimen asetuksista. Palveluntarjoajan suojaus voi käyttää teknisiä evästeitä, joilla se erottaa kävijät haittaohjelmista.</p>
+<h2>Kuka tietoja käsittelee</h2><p>Sivuston palvelimen ja sähköpostin tarjoaa Polar55. Viestit voidaan ohjata Googlen Gmail-postilaatikkoon, ja niiden lukemisessa ja koosteiden tekemisessä voidaan käyttää Anthropicin Claude-tekoälypalvelua. Emme luovuta viestejä vertailun kaupoille tai muille ulkopuolisille, ellei laki velvoita siihen.</p>
+<p>Google ja Anthropic voivat käsitellä tietoja myös EU- ja ETA-alueen ulkopuolella, kuten Yhdysvalloissa. Siirrossa käytetään tietosuoja-asetuksen mukaista siirtoperustetta, esimerkiksi komission hyväksymiä vakiosopimuslausekkeita. Saat lisätietoja kysymällä meiltä.</p>
+<h2>Kuinka kauan tietoja säilytetään</h2><p>Poistamme viestit viimeistään 12 kuukauden kuluttua siitä, kun asia on käsitelty. Palautteista tehdyt koosteet voivat säilyä pidempään, mutta niissä ei ole nimiä eikä yhteystietoja. Palvelimen lokit säilyvät palveluntarjoajan säilytysajan mukaan.</p>
+<h2>Linkit kauppoihin</h2><p>Kun siirryt linkistä verkkokauppaan, kauppa vastaa itse tietojesi käsittelystä oman tietosuojaselosteensa mukaan.</p>
+<h2>Oikeutesi</h2><p>Voit pyytää nähtäväksi, korjattavaksi tai poistettavaksi tietosi. Voit myös vastustaa käsittelyä tai pyytää sen rajoittamista. Kirjoita osoitteeseen <a href="mailto:info@golftutka.fi">info@golftutka.fi</a>. Vastaamme viimeistään kuukauden kuluessa. Emme tee sinusta automaattisia päätöksiä.</p>
+<p>Jos tietojasi on mielestäsi käsitelty väärin, voit tehdä valituksen <a href="https://tietosuoja.fi/">tietosuojavaltuutetun toimistolle</a>.</p>
+<h2>Muutokset</h2><p>Päivitämme tätä selostetta, jos käsittely muuttuu. Päiväys on sivun alussa.</p>`});
+ if(ESI){const b=(f,m)=>`data:${m};base64,`+fs.readFileSync('mailat/'+f,'base64');fs.writeFileSync('/home/claude/Tietosuojaseloste.html',s.replace('<link rel="stylesheet" href="../mailat/tyyli.css">','<style>'+lue('mailat/tyyli.css').replace('archivo.woff2',b('archivo.woff2','font/woff2'))+'</style>').replace('../mailat/logo.webp',b('logo.webp','image/webp')).replace('../mailat/ikoni.png',b('ikoni.png','image/png')));process.exit()}
+ kirjoita(u,u,s,true)}
 // Malli, jota ei enää ole myynnissä: sivu jää, mutta vanhat hinnat poistuvat
 let pois=0;for(const d of Object.values(LK))for(const f of fs.readdirSync('mailat/'+d)){const p=`mailat/${d}/${f}`;if(uudet.has(p))continue;pois++;const n=(lue(p).match(/aria-current="page">([^<]*)/)||[,'Maila'])[1].replace(/&amp;/g,'&'),c=Object.keys(LK).find(k=>LK[k]==d);
  fs.writeFileSync(p,sivu({v:'../../',url:p,idx:false,title:n+' | Golftutka',desc:n+' ei ole nyt myynnissä seuratuissa kaupoissa.',h1:n,polku:[['Golftutka',''],[CT[c],`mailat/${d}/`],[n,null]],body:`<p>Tätä mailaa ei ole nyt myynnissä seuratuissa kaupoissa.</p><p><a class="cta" href="./">Katso muut: ${CT[c].toLowerCase()}</a></p>`}))}
