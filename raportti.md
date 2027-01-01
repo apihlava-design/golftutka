@@ -1,6 +1,6 @@
 # Hintahaun raportti
 
-Ajettu 1.1.2027 klo 16.37
+Ajettu 1.1.2027 klo 16.39
 
 ## Sippula Pro Shop
 
@@ -25,7 +25,7 @@ Tarkistettu 80 hintaa, kaupan listalla 2216 tuotetta.
 
 - Qi4D Tour (fw): 469 € → 479 €
 
-### Ei vielä sivulla (152)
+### Ei vielä sivulla (145)
 
 - Callaway Apex Ai150, 999 €, https://golfbalata.fi/products/callaway-apex-ai150
 - Callaway Apex Utility Wood, 239 €, https://golfbalata.fi/products/callaway-apex-uw-2024
@@ -34,8 +34,6 @@ Tarkistettu 80 hintaa, kaupan listalla 2216 tuotetta.
 - Callaway Elyte Triple Diamond, 319 €, https://golfbalata.fi/products/callaway-paradym-ai-smoke-max-vaylapuu-kopio
 - Callaway Elyte Triple Diamond, 499 €, https://golfbalata.fi/products/callaway-elyte-x-kopio
 - Callaway Elyte, 299 €, https://golfbalata.fi/products/callaway-elyte-td-vaylapuu
-- Callaway Fairway + HD, 249 €, https://golfbalata.fi/products/callaway-fairway-hd
-- Callaway Fairway C HD 2026, 249 €, https://golfbalata.fi/products/callaway-fairway-c-hd
 - Callaway Jaws Raw, 99 €, https://golfbalata.fi/products/callaway-jaws-fulltoe
 - Callaway Opus Chrome Wedge, 139 €, https://golfbalata.fi/products/callaway-opus-wedge
 - Callaway Paradym Ai Smoke, 666 €, https://golfbalata.fi/products/callaway-paradym-ai-smoke
@@ -120,8 +118,6 @@ Tarkistettu 80 hintaa, kaupan listalla 2216 tuotetta.
 - Ping Scottsdale TEC Onset Ketsch, 449 €, https://golfbalata.fi/products/ping-scottsdale-tec-onset-ketsch
 - Ping Tyne G, 229 €, https://golfbalata.fi/products/kopio-ping-tyne-g
 - Ping i240, 1345 €, https://golfbalata.fi/products/ping-i240
-- Ryder Cup Limited Edition Draiverin huppu EUROOPPA, 50 €, https://golfbalata.fi/products/ryder-cup-limited-edition-draiverin-huppu-eurooppa
-- Ryder Cup Limited Edition Draiverin huppu USA, 50 €, https://golfbalata.fi/products/ryder-cup-limited-edition-draiverin-huppu-usa
 - Scotty Cameron Limited Studio Experimental Fastback 2, 799 €, https://golfbalata.fi/products/scotty-cameron-limited-studio-experimental-fastback-2
 - Srixon ZX7 MKII 9.5, 399 €, https://golfbalata.fi/products/srixon-zx7-mkii-9-5
 - Srixon ZXiR, 999 €, https://golfbalata.fi/products/srixon-zxir
@@ -149,8 +145,6 @@ Tarkistettu 80 hintaa, kaupan listalla 2216 tuotetta.
 - Titleist GTS 2, 699 €, https://golfbalata.fi/products/titleist-gts-2
 - Titleist GTS 3, 699 €, https://golfbalata.fi/products/titleist-gts-3
 - Titleist GTS 4, 699 €, https://golfbalata.fi/products/titleist-gts-4
-- Titleist Hybrid 14  2026, 289 €, https://golfbalata.fi/products/titleist-hybrid-14-2026
-- Titleist Scotty Cameron Fastback 1.5 SS 2025, 449 €, https://golfbalata.fi/products/titleist-scotty-cameron-fastback-1-5-huppu-kuva-kopio
 - Titleist Scotty Cameron Fastback 2 LD 2026, 499 €, https://golfbalata.fi/products/titleist-scotty-cameron-fastback-2-ld-2026
 - Titleist Scotty Cameron Fastback SS 2025, 429 €, https://golfbalata.fi/products/titleist-scotty-cameron-fastback
 - Titleist Scotty Cameron Golo 6.5, 399 €, https://golfbalata.fi/products/titleist-scotty-cameron-golo-6-5
@@ -178,21 +172,11 @@ Tarkistettu 80 hintaa, kaupan listalla 2216 tuotetta.
 - Wilson Staff Model Blade, 1330 €, https://golfbalata.fi/products/wilson-staff-blade
 - Wilson Staff Model CB, 1140 €, https://golfbalata.fi/products/wilson-staff-cb
 - Wilson Staff Model HT, 99 €, https://golfbalata.fi/products/wilson-staff-model-ht-1
-- Wilson Staff Talus 14 Hybrid Stand Bag, 279 €, https://golfbalata.fi/products/wilson-talus-14
 
 ## Golfshop.de
 
 Tarkistettu 147 hintaa, kaupan listalla 1620 tuotetta.
 
-### Ei vielä sivulla (10)
+### Ei vielä sivulla (1)
 
-- Callaway FAIRWAY C HD Standbag, 269 €, https://golfshop.de/products/callaway-fairway-c-hd-standbag-schwarz-schwarz-new
-- Callaway FAIRWAY C Standbag navy navy, 174.3 €, https://golfshop.de/products/callaway-fairway-c-standbag-navy-navy-new
-- Callaway FAIRWAY14 HD Standbag schwarz schwarz, 265.3 €, https://golfshop.de/products/callaway-fairway14-hd-standbag-schwarz-schwarz-new
-- Cleveland ZIPCORE XL Einzeleisen, 120 €, https://golfshop.de/products/cleveland-zipcore-xl-einzeleisen
-- Cobra KING26 Einzeleisen, 140.27 €, https://golfshop.de/products/cobra-king26-einzeleisen-eisen-4-graphit-kbs-pgi-85-rechtshander-regular-flex-eisen-4-graphit-kbs-pg-new
-- Cobra KING26 MAX Einzeleisen, 140.27 €, https://golfshop.de/products/cobra-king26-max-einzeleisen-eisen-4-graphit-kbs-pgi-65-rechtshander-senior-flex-eisen-4-graphit-kbs-new
-- Odyssey Puttergriff, 20.75 €, https://golfshop.de/products/odyssey-puttergriff
-- Srixon ZXiR Einzeleisen, 122.5 €, https://golfshop.de/products/srixon-zxir-einzeleisen
-- Srixon ZXiR HL Einzeleisen, 122.5 €, https://golfshop.de/products/srixon-zxir-hl-einzeleisen
 - Taylormade Spider Tour w/TP DB Putter, 399 €, https://golfshop.de/products/taylormade-spider-tour-w-tp-db-putter

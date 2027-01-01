@@ -1,0 +1,6843 @@
+[
+{
+"k": "S",
+"a": "srixon-zxi-hybridi-tour-ad-varrella",
+"nimi": "Srixon ZXi hybridi",
+"tyyppi": "",
+"tagit": "hybridi maila",
+"v": [
+[
+"Oikea / Miyazaki Codex Hybrid 7 Regular / 6/28",
+149.0,
+309.0
+]
+]
+},
+{
+"k": "S",
+"a": "wilson-infinite-wedge",
+"nimi": "VASEN - Wilson Infinite wedge",
+"tyyppi": "",
+"tagit": "maila vasen wedge",
+"v": [
+[
+"Vasen / 52/12",
+99.0,
+129.0
+],
+[
+"Vasen / 60/12",
+69.0,
+129.0
+]
+]
+},
+{
+"k": "S",
+"a": "wilson-staff-model-zm-wedge",
+"nimi": "Wilson Staff Model ZM wedge",
+"tyyppi": "",
+"tagit": "maila Omnibus: Compliant vasen wedge",
+"v": [
+[
+"Oikea / 58/06",
+79.0,
+149.0
+],
+[
+"Vasen / 52/08",
+79.0,
+149.0
+]
+]
+},
+{
+"k": "S",
+"a": "cleveland-rtz-wedge-tour-satin",
+"nimi": "OIKEA - Cleveland RTZ wedge - Tour Satin",
+"tyyppi": "",
+"tagit": "maila wedge",
+"v": [
+[
+"Oikea / 58/10",
+79.0,
+189.0
+],
+[
+"Oikea / 58/12 Full",
+79.0,
+189.0
+]
+]
+},
+{
+"k": "S",
+"a": "callaway-opus-sp-wedge",
+"nimi": "Callaway Opus SP wedge",
+"tyyppi": "",
+"tagit": "maila wedge",
+"v": [
+[
+"Oikea / 50/10S",
+159.0,
+199.0
+],
+[
+"Oikea / 52/10S",
+159.0,
+199.0
+],
+[
+"Oikea / 56/10S",
+159.0,
+199.0
+],
+[
+"Vasen / 52/10S",
+159.0,
+199.0
+],
+[
+"Vasen / 54/10S",
+159.0,
+199.0
+],
+[
+"Vasen / 58/08C",
+159.0,
+199.0
+]
+]
+},
+{
+"k": "S",
+"a": "custom-wilson-staff-model-blade-2026-miesten-rautamailat-5-p",
+"nimi": "CUSTOM - Wilson Staff Model Blade 2026 miesten rautamailat 5-P",
+"tyyppi": "",
+"tagit": "maila rautamaila",
+"v": [
+[
+"Default Title",
+959.0,
+1139.0
+]
+]
+},
+{
+"k": "S",
+"a": "custom-wilson-staff-model-cb-2026-miesten-rautamailat-5-p",
+"nimi": "CUSTOM - Wilson Staff Model CB 2026 miesten rautamailat 5-P",
+"tyyppi": "",
+"tagit": "maila rautamaila",
+"v": [
+[
+"Default Title",
+959.0,
+1139.0
+]
+]
+},
+{
+"k": "S",
+"a": "wilson-dynapower-rautamailat-5-p",
+"nimi": "Wilson Dynapower rautamailat 5-P",
+"tyyppi": "",
+"tagit": "maila rautamaila",
+"v": [
+[
+"Oikea / KBS MAX Ultralite Regular",
+379.0,
+849.0
+],
+[
+"Oikea / KBS MAX Ultralite Stiff",
+369.0,
+849.0
+]
+]
+},
+{
+"k": "A",
+"a": "callaway-elyte-mini-driver",
+"nimi": "Callaway Elyte Mini Driver",
+"tyyppi": "Minidraiverit",
+"tagit": "Draiverit2025 new",
+"v": [
+[
+"Vasen / Stiff - Denali Chargoal 50G / 13.5",
+459.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "cobra-baffler-7",
+"nimi": "Cobra Baffler",
+"tyyppi": "Draiverit",
+"tagit": "2026 new",
+"v": [
+[
+"Oikea / Lite - Cobra Ultralite 40 / 11.5",
+399.0,
+0.0
+],
+[
+"Oikea / Regular - Cobra Ultralite 40 / 10.5",
+399.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "odyssey-turtle-square-2-square",
+"nimi": "Odyssey Turtle Square 2 Square Max",
+"tyyppi": "Putterit",
+"tagit": "2027 new TRTL",
+"v": [
+[
+"Oikea / 33 Tuumaa",
+449.0,
+449.0
+],
+[
+"Oikea / 34 Tuumaa",
+449.0,
+449.0
+],
+[
+"Oikea / 35 Tuumaa",
+449.0,
+449.0
+],
+[
+"Vasen / 33 Tuumaa",
+449.0,
+449.0
+],
+[
+"Vasen / 34 Tuumaa",
+449.0,
+449.0
+],
+[
+"Vasen / 35 Tuumaa",
+449.0,
+449.0
+]
+]
+},
+{
+"k": "A",
+"a": "odyssey-turtle-s",
+"nimi": "Odyssey Turtle S",
+"tyyppi": "Putterit",
+"tagit": "2027 new TRTL",
+"v": [
+[
+"Oikea / 33 Tuumaa",
+399.0,
+419.0
+],
+[
+"Oikea / 34 Tuumaa",
+399.0,
+419.0
+],
+[
+"Oikea / 35 Tuumaa",
+399.0,
+419.0
+]
+]
+},
+{
+"k": "A",
+"a": "odyssey-turtle-ch",
+"nimi": "Odyssey Turtle CH",
+"tyyppi": "Putterit",
+"tagit": "2027 new TRTL",
+"v": [
+[
+"Oikea / 33 Tuumaa",
+399.0,
+419.0
+],
+[
+"Oikea / 34 Tuumaa",
+399.0,
+419.0
+],
+[
+"Oikea / 35 Tuumaa",
+399.0,
+419.0
+]
+]
+},
+{
+"k": "A",
+"a": "odyssey-turtle-db",
+"nimi": "Odyssey Turtle DB",
+"tyyppi": "Putterit",
+"tagit": "2027 new TRTL",
+"v": [
+[
+"Oikea / 33 Tuumaa",
+399.0,
+419.0
+],
+[
+"Oikea / 34 Tuumaa",
+399.0,
+419.0
+],
+[
+"Oikea / 35 Tuumaa",
+399.0,
+419.0
+],
+[
+"Vasen / 33 Tuumaa",
+399.0,
+419.0
+],
+[
+"Vasen / 34 Tuumaa",
+399.0,
+419.0
+],
+[
+"Vasen / 35 Tuumaa",
+399.0,
+419.0
+]
+]
+},
+{
+"k": "A",
+"a": "mizuno-pro-s-4",
+"nimi": "Mizuno Pro S-4",
+"tyyppi": "Rautamailat",
+"tagit": "new",
+"v": [
+[
+"Oikea / Regular - True Temper Project X / 4-PW",
+1859.0,
+0.0
+],
+[
+"Oikea / Stiff - True Temper Project X / 4-PW",
+1859.0,
+0.0
+],
+[
+"Oikea / X-Stiff - True Temper Project X / 4-PW",
+1859.0,
+0.0
+],
+[
+"Vasen / Regular - True Temper Project X / 4-PW",
+1859.0,
+0.0
+],
+[
+"Vasen / Stiff - True Temper Project X / 4-PW",
+1859.0,
+0.0
+],
+[
+"Vasen / X-Stiff - True Temper Project X / 4-PW",
+1859.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "wilson-staff-dynapwr-max",
+"nimi": "Wilson Staff Dynapwr Max",
+"tyyppi": "Draiverit",
+"tagit": "new",
+"v": [
+[
+"Oikea / Lady - UST Mamiya Helium 4 LITE -1 tuumaa / 12.0 Lite",
+259.0,
+429.0
+]
+]
+},
+{
+"k": "A",
+"a": "taylormade-systm2-soto-l-neck",
+"nimi": "Taylormade SYSTM2 Soto L-Neck",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Silver / Black / Oikea / 34 tuumaa",
+249.9,
+0.0
+],
+[
+"Silver / Black / Oikea / 35 tuumaa",
+249.9,
+0.0
+],
+[
+"Silver / Black / Vasen / 34 tuumaa",
+249.9,
+0.0
+],
+[
+"Silver / Black / Vasen / 35 tuumaa",
+249.9,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "taylormade-systm2-juno-l-neck",
+"nimi": "Taylormade SYSTM2 Juno L-Neck",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Silver / Black / Oikea / 34 tuumaa",
+249.9,
+0.0
+],
+[
+"Silver / Black / Oikea / 35 tuumaa",
+249.9,
+0.0
+],
+[
+"Silver / Black / Vasen / 34 tuumaa",
+249.9,
+0.0
+],
+[
+"Silver / Black / Vasen / 35 tuumaa",
+249.9,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "taylormade-spider-zt-black",
+"nimi": "Taylormade Spider ZT Black 5K",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 34 Tuumaa",
+499.0,
+599.0
+],
+[
+"Oikea / 35 Tuumaa",
+499.0,
+599.0
+],
+[
+"Vasen / 34 Tuumaa",
+499.0,
+599.0
+],
+[
+"Vasen / 35 Tuumaa",
+499.0,
+599.0
+]
+]
+},
+{
+"k": "A",
+"a": "taylormade-spider-zt-counter-balance",
+"nimi": "Taylormade Spider ZT Long",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 36 Tuumaa",
+599.0,
+679.0
+]
+]
+},
+{
+"k": "A",
+"a": "taylormade-pt-tp-reserve-tr-b31",
+"nimi": "Taylormade PT-TP Reserve TR-B31",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 34 tuumaa",
+289.0,
+599.0
+]
+]
+},
+{
+"k": "A",
+"a": "taylormade-systm2-ardmore-l-neck-1",
+"nimi": "Taylormade SYSTM2 Ardmore L-Neck",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Silver / Black / Oikea / 34 tuumaa",
+219.0,
+299.0
+],
+[
+"Silver / Black / Oikea / 35 tuumaa",
+219.0,
+299.0
+],
+[
+"Silver / Black / Vasen / 34 tuumaa",
+219.0,
+299.0
+],
+[
+"Silver / Black / Vasen / 35 tuumaa",
+219.0,
+299.0
+]
+]
+},
+{
+"k": "A",
+"a": "taylormade-systm2-del-monte-l-neck",
+"nimi": "Taylormade SYSTM2 Del Monte L-Neck",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Silver / Black / Vasen / 34 tuumaa",
+199.0,
+299.0
+],
+[
+"Silver / Black / Vasen / 35 tuumaa",
+199.0,
+299.0
+]
+]
+},
+{
+"k": "A",
+"a": "taylormade-tp-black-ardmore-7-sb",
+"nimi": "Taylormade TP Black Ardmore #7 SB",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 35 tuumaa",
+219.0,
+299.0
+]
+]
+},
+{
+"k": "A",
+"a": "taylormade-systm2-brandon-l-neck",
+"nimi": "Taylormade SYSTM2 Bandon L-Neck",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Silver / Black / Oikea / 34 tuumaa",
+219.0,
+299.0
+],
+[
+"Silver / Black / Oikea / 35 tuumaa",
+219.0,
+299.0
+],
+[
+"Silver / Black / Vasen / 34 tuumaa",
+219.0,
+299.0
+],
+[
+"Silver / Black / Vasen / 35 tuumaa",
+219.0,
+299.0
+]
+]
+},
+{
+"k": "A",
+"a": "kopio-taylormade-pt-tp-reserve-tr-b31",
+"nimi": "Taylormade PT-TP Reserve TR-M21",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Vasen / 34 tuumaa",
+299.0,
+499.0
+]
+]
+},
+{
+"k": "A",
+"a": "taylormade-tp-black-balboa-8",
+"nimi": "Taylormade TP Black Balboa #8",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 34 tuumaa",
+219.0,
+299.0
+]
+]
+},
+{
+"k": "A",
+"a": "taylormade-kalea-gold-spider-s-women-s",
+"nimi": "Taylormade Kalea Gold Spider S Women´s",
+"tyyppi": "Putterit",
+"tagit": "naisten new",
+"v": [
+[
+"Oikea / 33 Tuumaa",
+329.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "taylormade-spider-tour-black",
+"nimi": "Taylormade Spider Tour #3 Black",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 34 tuumaa",
+299.0,
+419.0
+],
+[
+"Vasen / 34 tuumaa",
+299.0,
+419.0
+]
+]
+},
+{
+"k": "A",
+"a": "wilson-staff-model-ht-1",
+"nimi": "Wilson Staff Model HT",
+"tyyppi": "Wedget",
+"tagit": "new",
+"v": [
+[
+"Oikea / TT Dynamic Gold Spinner / 56° / 10°",
+99.0,
+149.0
+]
+]
+},
+{
+"k": "A",
+"a": "cobra-king-rad-s-grafiitti",
+"nimi": "Cobra King Rad-S Grafiitti",
+"tyyppi": "Rautamailat",
+"tagit": "2026 new RADSPEED",
+"v": [
+[
+"Oikea / Lady - KBS Pgi 55 / 6-PW+SW",
+499.0,
+699.0
+]
+]
+},
+{
+"k": "A",
+"a": "cobra-king-rad-s-1",
+"nimi": "Cobra King Rad-S Teräs",
+"tyyppi": "Rautamailat",
+"tagit": "2026 new RADSPEED",
+"v": [
+[
+"Oikea / Stiff - KBS Tour Lite / 5-PW",
+449.0,
+649.0
+]
+]
+},
+{
+"k": "A",
+"a": "callaway-rogue-st-max-10",
+"nimi": "Callaway Rogue ST Max Grafiitti",
+"tyyppi": "Rautamailat",
+"tagit": "new rautamailat",
+"v": [
+[
+"Oikea / Regular - Mitsubishi Tensei CR 55 / 5-PW",
+649.0,
+999.0
+]
+]
+},
+{
+"k": "A",
+"a": "callaway-rogue-st-max-11",
+"nimi": "Callaway Rogue ST Max",
+"tyyppi": "Rautamailat",
+"tagit": "new rautamailat",
+"v": [
+[
+"Oikea / Regular - True Temper XP 95 R300 / 5-PW",
+499.0,
+849.0
+],
+[
+"Oikea / Stiff - True Temper XP 95 S300 / 5-PW",
+499.0,
+849.0
+]
+]
+},
+{
+"k": "A",
+"a": "titleist-gts-2",
+"nimi": "Titleist GTS 2",
+"tyyppi": "Draiverit",
+"tagit": "2026 new",
+"v": [
+[
+"Oikea / 8.0 / Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Lite - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Regular - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Regular - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Lady - Mitsubishi Tensei 1K Red RIP 45",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Lite - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Lite - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Regular - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Regular - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Regular - Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / X-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / TX-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Regular -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / X-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / TX-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / X-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / TX-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Lite - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Regular - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Regular - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Lady - Mitsubishi Tensei 1K Red RIP 45",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Lite - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Lite - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Regular - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Regular - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Regular - Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / X-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / TX-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Regular -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / X-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / TX-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / X-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / TX-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Lite - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Regular - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Regular - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Lady - Mitsubishi Tensei 1K Red RIP 45",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Lite - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Lite - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Regular - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Regular - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Regular - Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / X-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / TX-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Regular -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / X-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / TX-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / X-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / TX-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Lite - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Regular - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Regular - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Lady - Mitsubishi Tensei 1K Red RIP 45",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Lite - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Lite - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Regular - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Regular - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Regular - Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / X-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / TX-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Regular -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / X-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / TX-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / X-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / TX-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Lite - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Regular - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Regular - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Lady - Mitsubishi Tensei 1K Red RIP 45",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Lite - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Lite - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Regular - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Regular - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Regular - Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / X-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / TX-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Regular -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / X-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / TX-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / X-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / TX-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Lite - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Regular - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Regular - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Lady - Mitsubishi Tensei 1K Red RIP 45",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Lite - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Lite - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Regular - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Regular - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Regular - Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / X-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / TX-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Regular -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / X-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / TX-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / X-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / TX-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / Lite - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / Regular - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / Regular - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+]
+]
+},
+{
+"k": "A",
+"a": "titleist-gts-3",
+"nimi": "Titleist GTS 3",
+"tyyppi": "Draiverit",
+"tagit": "2026 new",
+"v": [
+[
+"Oikea / 8.0 / Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Lite - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Regular - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Regular - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Lady - Mitsubishi Tensei 1K Red RIP 45",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Lite - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Lite - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Regular - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Regular - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Regular - Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / X-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / TX-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Regular -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / X-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / TX-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / X-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / TX-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Lite - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Regular - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Regular - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Lady - Mitsubishi Tensei 1K Red RIP 45",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Lite - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Lite - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Regular - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Regular - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Regular - Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / X-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / TX-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Regular -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / X-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / TX-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / X-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / TX-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Lite - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Regular - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Regular - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Lady - Mitsubishi Tensei 1K Red RIP 45",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Lite - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Lite - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Regular - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Regular - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Regular - Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / X-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / TX-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Regular -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / X-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / TX-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / X-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / TX-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Lite - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Regular - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Regular - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Lady - Mitsubishi Tensei 1K Red RIP 45",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Lite - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Lite - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Regular - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Regular - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Regular - Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / X-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / TX-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Regular -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / X-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / TX-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / X-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / TX-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Lite - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Regular - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Regular - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Lady - Mitsubishi Tensei 1K Red RIP 45",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Lite - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Lite - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Regular - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Regular - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Regular - Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / X-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / TX-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Regular -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / X-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / TX-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / X-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / TX-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Lite - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Regular - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Regular - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Lady - Mitsubishi Tensei 1K Red RIP 45",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Lite - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Lite - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Regular - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Regular - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Regular - Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / X-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / TX-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Regular -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / X-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / TX-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / X-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / TX-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / Lite - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / Regular - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / Regular - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+]
+]
+},
+{
+"k": "A",
+"a": "titleist-gts-4",
+"nimi": "Titleist GTS 4",
+"tyyppi": "Draiverit",
+"tagit": "2026 new",
+"v": [
+[
+"Oikea / 8.0 / Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Lite - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Regular - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Regular - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Lady - Mitsubishi Tensei 1K Red RIP 45",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Lite - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Lite - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Regular - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Regular - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Regular - Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / X-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / TX-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Regular -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / X-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / TX-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / X-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 8.0 / TX-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Lite - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Regular - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Regular - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Lady - Mitsubishi Tensei 1K Red RIP 45",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Lite - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Lite - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Regular - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Regular - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Regular - Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / X-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / TX-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Regular -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / X-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / TX-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / X-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 9.0 / TX-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Lite - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Regular - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Regular - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Lady - Mitsubishi Tensei 1K Red RIP 45",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Lite - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Lite - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Regular - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Regular - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Regular - Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / X-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / TX-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Regular -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / X-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / TX-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / X-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 10.0 / TX-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Lite - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Regular - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Regular - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Lady - Mitsubishi Tensei 1K Red RIP 45",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Lite - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Lite - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Regular - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Regular - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Regular - Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / X-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / TX-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Regular -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / X-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / TX-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / X-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Oikea / 11.0 / TX-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Lite - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Regular - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Regular - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Lady - Mitsubishi Tensei 1K Red RIP 45",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Lite - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Lite - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Regular - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Regular - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Regular - Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / X-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / TX-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Regular -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / X-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / TX-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / X-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Vasen / 8.0 / TX-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Lite - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Regular - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Regular - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / TX-Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Lady - Mitsubishi Tensei 1K Red RIP 45",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Lite - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Lite - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Regular - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Regular - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff - Mitsubishi Tensei 1K Red RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff - Mitsubishi Tensei 1K Red RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Regular - Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / X-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / TX-Stiff -  Project X Titan Black 60",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Regular -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / X-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / TX-Stiff -  Project X Titan Black 70",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / X-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Vasen / 9.0 / TX-Stiff -  Project X Titan Black 80",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / X-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / TX-Stiff - Mitsubishi Tensei 1K White RIP 85",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / Lite - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / Regular - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / Regular - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 65",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / Stiff - Mitsubishi Tensei 1K Blue RIP 75",
+699.0,
+699.0
+],
+[
+"Vasen / 10.0 / X-Stiff - Mitsubishi Tensei 1K Blue RIP 55",
+699.0,
+699.0
+]
+]
+},
+{
+"k": "A",
+"a": "srixon-zxir",
+"nimi": "Srixon ZXiR",
+"tyyppi": "Rautamailat",
+"tagit": "2026 new",
+"v": [
+[
+"Oikea / Regular - KBS Tour Lite / 5-PW",
+999.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "odyssey-square-2-square-tri-hot-jailbird-sb",
+"nimi": "Odyssey Square 2 Square TRI-HOT Jailbird SB",
+"tyyppi": "Putterit",
+"tagit": "new",
+"v": [
+[
+"Oikea / 35 Tuumaa",
+399.0,
+599.0
+]
+]
+},
+{
+"k": "A",
+"a": "titleist-scotty-cameron-phantom-5-2-2026",
+"nimi": "Titleist Scotty Cameron Phantom 5.2 2026",
+"tyyppi": "Putterit",
+"tagit": "new",
+"v": [
+[
+"Oikea / 35 Tuumaa",
+449.0,
+499.0
+]
+]
+},
+{
+"k": "A",
+"a": "odyssey-damascus-milled-two-ch",
+"nimi": "Odyssey Damascus Milled Two CH",
+"tyyppi": "Putterit",
+"tagit": "new",
+"v": [
+[
+"Oikea / 35 Tuumaa",
+399.0,
+629.0
+]
+]
+},
+{
+"k": "A",
+"a": "cobra-baffler-2026",
+"nimi": "Cobra Women´s Baffler",
+"tyyppi": "Draiverit",
+"tagit": "2026 new",
+"v": [
+[
+"Oikea / Lady - Cobra Ultralite 40 / 15.0",
+399.0,
+0.0
+],
+[
+"Vasen / Lady - Cobra Ultralite 40 / 15.0",
+399.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "mizuno-m-craft-nagoya",
+"nimi": "Mizuno M.Craft Nagoya",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 34 tuumaa",
+259.0,
+389.0
+]
+]
+},
+{
+"k": "A",
+"a": "cobra-mim-stingray",
+"nimi": "Cobra MIM Stingray",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 34 Tuumaa",
+249.0,
+339.0
+]
+]
+},
+{
+"k": "A",
+"a": "cobra-mim-nova-30-slant-kopio",
+"nimi": "Cobra MIM Nova Single Bend",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 34 tuumaa",
+249.0,
+339.0
+]
+]
+},
+{
+"k": "A",
+"a": "taylormade-kalea-gold-women-s",
+"nimi": "Taylormade Kalea Gold Women´s",
+"tyyppi": "Draiverit",
+"tagit": "naisten new",
+"v": [
+[
+"Oikea / Lady - Kalea Gold Ultralight Graphite 40 / 11.5",
+599.0,
+0.0
+],
+[
+"Oikea / Lady - Kalea Gold Ultralight Graphite 40 / 13.5",
+599.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "cobra-dpd-supernova-sb",
+"nimi": "Cobra 3DP Tour Supernova SB",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 34 tuumaa",
+329.0,
+429.0
+],
+[
+"Oikea / 35 tuumaa",
+329.0,
+429.0
+]
+]
+},
+{
+"k": "A",
+"a": "ping-gle-4-louise",
+"nimi": "Ping GLe 4 Louise",
+"tyyppi": "Putterit",
+"tagit": "2026 new",
+"v": [
+[
+"Oikea / 33 tuumaa",
+390.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "ping-gle-7",
+"nimi": "Ping GLe 4 Anser 2D",
+"tyyppi": "Putterit",
+"tagit": "2026 new",
+"v": [
+[
+"Oikea / 33 tuumaa",
+299.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "scotty-cameron-phantom-5-oc",
+"nimi": "Titleist Scotty Cameron Phantom 5 OC",
+"tyyppi": "Putterit",
+"tagit": "new",
+"v": [
+[
+"Oikea / 34 Tuumaa",
+499.0,
+569.0
+],
+[
+"Oikea / 35 Tuumaa",
+499.0,
+569.0
+]
+]
+},
+{
+"k": "A",
+"a": "ping-gle4",
+"nimi": "Ping GLe4",
+"tyyppi": "Rautamailat",
+"tagit": "new rautamailat",
+"v": [
+[
+"Oikea / Lady - Alta Le Lite 50g / 7-PW + SW",
+1199.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "ping-scottsdale-tec-ally-blue-h",
+"nimi": "Ping Scottsdale TEC Ally Blue H",
+"tyyppi": "Putterit",
+"tagit": "2026 new",
+"v": [
+[
+"Oikea / 35 tuumaa",
+449.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "ping-scottsdale-tec-ketsch",
+"nimi": "Ping Scottsdale TEC Ketsch 4",
+"tyyppi": "Putterit",
+"tagit": "2026 new",
+"v": [
+[
+"Oikea / 34 tuumaa",
+449.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "callaway-quantum-mini-driver",
+"nimi": "Callaway Quantum Mini Driver",
+"tyyppi": "Minidraiverit",
+"tagit": "2026 new",
+"v": [
+[
+"Oikea / Regular - Denali Silver 50 / 13.5",
+499.0,
+549.0
+],
+[
+"Oikea / X-Stiff - Fujikura Ventus 7 / 11.5",
+499.0,
+549.0
+]
+]
+},
+{
+"k": "A",
+"a": "ping-scottsdale-tec-onset-ketsch",
+"nimi": "Ping Scottsdale TEC Onset Ketsch",
+"tyyppi": "Putterit",
+"tagit": "2026 new",
+"v": [
+[
+"Oikea / 34 tuumaa",
+449.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "wilson-staff-infinite-r-bucktown-putter",
+"nimi": "Wilson Staff Infinite® Bucktown™ Putter",
+"tyyppi": "Putterit",
+"tagit": "new",
+"v": [
+[
+"Oikea / 34 Tuumaa",
+139.0,
+0.0
+],
+[
+"Vasen / 34 Tuumaa",
+139.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "wilson-staff-infinite-r-west-loop-putter",
+"nimi": "Wilson Staff Infinite® West Loop™ Putter",
+"tyyppi": "Putterit",
+"tagit": "new",
+"v": [
+[
+"Oikea / 34 Tuumaa",
+139.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "wilson-staff-infinite-r-infinite-buckingham-putter",
+"nimi": "Wilson Staff Infinite® Infinite Buckingham Putter",
+"tyyppi": "Putterit",
+"tagit": "new",
+"v": [
+[
+"Oikea / 34 Tuumaa",
+149.0,
+0.0
+],
+[
+"Vasen / 34 Tuumaa",
+149.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "wilson-staff-infinite-zero-torque-lakeview",
+"nimi": "Wilson Staff Infinite Zero Torque Lakeview",
+"tyyppi": "Putterit",
+"tagit": "new",
+"v": [
+[
+"Oikea / 34 Tuumaa",
+199.0,
+0.0
+],
+[
+"Vasen / 34 Tuumaa",
+199.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "wilson-staff-infinite-zero-torque-the-606",
+"nimi": "Wilson Staff Infinite Zero Torque The 606",
+"tyyppi": "Putterit",
+"tagit": "new",
+"v": [
+[
+"Oikea / 34 Tuumaa",
+199.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "mizuno-jpx-one",
+"nimi": "Mizuno JPX One",
+"tyyppi": "Draiverit",
+"tagit": "new",
+"v": [
+[
+"Oikea / Lite - Project X Denali Frost 50 / 10.5",
+489.9,
+659.0
+],
+[
+"Oikea / Stiff - Tensei 1K Blue 55 / 10.5",
+489.9,
+659.0
+]
+]
+},
+{
+"k": "A",
+"a": "titleist-scotty-cameron-phantom-5-2026",
+"nimi": "Titleist Scotty Cameron Phantom 5 2026",
+"tyyppi": "Putterit",
+"tagit": "new",
+"v": [
+[
+"Oikea / 34 Tuumaa",
+449.0,
+499.0
+]
+]
+},
+{
+"k": "A",
+"a": "titleist-scotty-cameron-phantom-7-2026",
+"nimi": "Titleist Scotty Cameron Phantom 7 2026",
+"tyyppi": "Putterit",
+"tagit": "new",
+"v": [
+[
+"Vasen / 34 Tuumaa",
+449.0,
+499.0
+]
+]
+},
+{
+"k": "A",
+"a": "titleist-scotty-cameron-fastback-2-ld-2026",
+"nimi": "Titleist Scotty Cameron Fastback 2 LD 2026",
+"tyyppi": "Putterit",
+"tagit": "new",
+"v": [
+[
+"Oikea / 38 Tuumaa",
+499.0,
+569.0
+],
+[
+"Vasen / 38 Tuumaa",
+499.0,
+569.0
+]
+]
+},
+{
+"k": "A",
+"a": "cobra-king-max-kopio",
+"nimi": "Cobra King Steel",
+"tyyppi": "Rautamailat",
+"tagit": "",
+"v": [
+[
+"Oikea / Regular - KBS TOUR LITE / 5-PW",
+799.0,
+999.0
+]
+]
+},
+{
+"k": "A",
+"a": "cobra-king-max-lady",
+"nimi": "Cobra King Max Women´s",
+"tyyppi": "Rautamailat",
+"tagit": "",
+"v": [
+[
+"Oikea / Lady -  KBS PGI BK SV 55 / 6-PW+SW",
+999.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "cobra-king-max",
+"nimi": "Cobra King Max",
+"tyyppi": "Rautamailat",
+"tagit": "",
+"v": [
+[
+"Oikea / Regular - KBS PGI 75 Grafiitti / 5-PW",
+699.0,
+999.0
+],
+[
+"Oikea / Regular - KBS TOUR LITE / 5-PW",
+699.0,
+999.0
+]
+]
+},
+{
+"k": "A",
+"a": "wilson-staff-dynapower-forged",
+"nimi": "Wilson Staff Dynapower Forged",
+"tyyppi": "Rautamailat",
+"tagit": "",
+"v": [
+[
+"Oikea / Regular - KBS Tour Lite / 5-PW",
+599.0,
+960.0
+],
+[
+"Oikea / Stiff - KBS Tour Lite / 5-PW",
+599.0,
+960.0
+],
+[
+"Vasen / Regular - KBS Tour Lite / 5-PW",
+599.0,
+960.0
+]
+]
+},
+{
+"k": "A",
+"a": "wilson-staff-blade",
+"nimi": "Wilson Staff Model Blade",
+"tyyppi": "Rautamailat",
+"tagit": "new",
+"v": [
+[
+"Oikea / Regular - True Temper Dynamic Gold Mid 115 / 4-PW",
+1330.0,
+0.0
+],
+[
+"Oikea / Stiff - Nippon Modus Tour 110 / 4-PW",
+1330.0,
+0.0
+],
+[
+"Oikea / X-Stiff - True Temper Dynamic Gold Mid 115 / 4-PW",
+1330.0,
+0.0
+],
+[
+"Vasen / Regular - True Temper Dynamic Gold Mid 115 / 4-PW",
+1330.0,
+0.0
+],
+[
+"Vasen / Stiff - Nippon Modus Tour 110 / 4-PW",
+1330.0,
+0.0
+],
+[
+"Vasen / X-Stiff - True Temper Dynamic Gold Mid 115 / 4-PW",
+1330.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "wilson-staff-cb",
+"nimi": "Wilson Staff Model CB",
+"tyyppi": "Rautamailat",
+"tagit": "new",
+"v": [
+[
+"Oikea / Regular - True Temper Dynamic Gold Mid 115 / 5-PW",
+1140.0,
+0.0
+],
+[
+"Oikea / Stiff - Nippon Modus Tour 110 / 5-PW",
+1140.0,
+0.0
+],
+[
+"Oikea / X-Stiff - True Temper Dynamic Gold Mid 115 / 5-PW",
+1140.0,
+0.0
+],
+[
+"Vasen / Regular - True Temper Dynamic Gold Mid 115 / 5-PW",
+1140.0,
+0.0
+],
+[
+"Vasen / Stiff - Nippon Modus Tour 110 / 5-PW",
+1140.0,
+0.0
+],
+[
+"Vasen / X-Stiff - True Temper Dynamic Gold Mid 115 / 5-PW",
+1140.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "odyssey-dfx-one-one-wide",
+"nimi": "Odyssey DFX ONE CH",
+"tyyppi": "Putterit",
+"tagit": "new",
+"v": [
+[
+"Oikea / 33 Tuumaa",
+99.0,
+169.0
+]
+]
+},
+{
+"k": "A",
+"a": "odyssey-ai-dual-seven",
+"nimi": "Odyssey AI DUAL SEVEN S",
+"tyyppi": "Putterit",
+"tagit": "new",
+"v": [
+[
+"Oikea / 34 Tuumaa",
+199.0,
+329.0
+]
+]
+},
+{
+"k": "A",
+"a": "odyssey-ai-dual-half-ball-seven",
+"nimi": "Odyssey AI DUAL ½ BALL SEVEN S",
+"tyyppi": "Putterit",
+"tagit": "new",
+"v": [
+[
+"Oikea / 35 Tuumaa",
+209.0,
+329.0
+]
+]
+},
+{
+"k": "A",
+"a": "odyssey-ai-dual-half-ball-dw",
+"nimi": "Odyssey AI DUAL ½ Ball Double Wide",
+"tyyppi": "Putterit",
+"tagit": "new",
+"v": [
+[
+"Oikea / 34 Tuumaa",
+199.0,
+329.0
+],
+[
+"Oikea / 35 Tuumaa",
+199.0,
+329.0
+]
+]
+},
+{
+"k": "A",
+"a": "mizuno-pro-s-3",
+"nimi": "Mizuno Pro S-3",
+"tyyppi": "Rautamailat",
+"tagit": "new",
+"v": [
+[
+"Oikea / Regular - True Temper Project X / 4-PW",
+1859.0,
+0.0
+],
+[
+"Oikea / Stiff - True Temper Project X / 4-PW",
+1859.0,
+0.0
+],
+[
+"Oikea / X-Stiff - True Temper Project X / 4-PW",
+1859.0,
+0.0
+],
+[
+"Vasen / Regular - True Temper Project X / 4-PW",
+1859.0,
+0.0
+],
+[
+"Vasen / Stiff - True Temper Project X / 4-PW",
+1859.0,
+0.0
+],
+[
+"Vasen / X-Stiff - True Temper Project X / 4-PW",
+1859.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "mizuno-pro-s-1",
+"nimi": "Mizuno Pro S-1",
+"tyyppi": "Rautamailat",
+"tagit": "new",
+"v": [
+[
+"Oikea / Regular - KBS Tour / 4-PW",
+1859.0,
+0.0
+],
+[
+"Oikea / Stiff - KBS Tour / 4-PW",
+1859.0,
+0.0
+],
+[
+"Oikea / X-Stiff - KBS Tour / 4-PW",
+1859.0,
+0.0
+],
+[
+"Vasen / Regular - KBS Tour / 4-PW",
+1859.0,
+0.0
+],
+[
+"Vasen / Stiff - KBS Tour / 4-PW",
+1859.0,
+0.0
+],
+[
+"Vasen / X-Stiff - KBS Tour / 4-PW",
+1859.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "mizuno-pro-m-13",
+"nimi": "Mizuno Pro M-13",
+"tyyppi": "Rautamailat",
+"tagit": "new",
+"v": [
+[
+"Oikea / Regular - KBS Tour / 6-PW+GW",
+1769.0,
+0.0
+],
+[
+"Oikea / Regular - KBS Tour / 5-PW",
+1769.0,
+0.0
+],
+[
+"Oikea / Stiff - KBS Tour / 6-PW+GW",
+1769.0,
+0.0
+],
+[
+"Oikea / Stiff - KBS Tour / 5-PW",
+1769.0,
+0.0
+],
+[
+"Oikea / X-Stiff - KBS Tour / 6-PW+GW",
+1769.0,
+0.0
+],
+[
+"Oikea / X-Stiff - KBS Tour / 5-PW",
+1769.0,
+0.0
+],
+[
+"Vasen / Regular - KBS Tour / 6-PW+GW",
+1769.0,
+0.0
+],
+[
+"Vasen / Regular - KBS Tour / 5-PW",
+1769.0,
+0.0
+],
+[
+"Vasen / Stiff - KBS Tour / 6-PW+GW",
+1769.0,
+0.0
+],
+[
+"Vasen / Stiff - KBS Tour / 5-PW",
+1769.0,
+0.0
+],
+[
+"Vasen / X-Stiff - KBS Tour / 6-PW+GW",
+1769.0,
+0.0
+],
+[
+"Vasen / X-Stiff - KBS Tour / 5-PW",
+1769.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "mizuno-pro-m-15",
+"nimi": "Mizuno Pro M-15",
+"tyyppi": "Rautamailat",
+"tagit": "new",
+"v": [
+[
+"Oikea / Regular - KBS Tour / 6-PW+GW",
+1769.0,
+0.0
+],
+[
+"Oikea / Regular - KBS Tour / 5-PW",
+1769.0,
+0.0
+],
+[
+"Oikea / Stiff - KBS Tour / 6-PW+GW",
+1769.0,
+0.0
+],
+[
+"Oikea / Stiff - KBS Tour / 5-PW",
+1769.0,
+0.0
+],
+[
+"Oikea / X-Stiff - KBS Tour / 6-PW+GW",
+1769.0,
+0.0
+],
+[
+"Oikea / X-Stiff - KBS Tour / 5-PW",
+1769.0,
+0.0
+],
+[
+"Vasen / Regular - KBS Tour / 6-PW+GW",
+1769.0,
+0.0
+],
+[
+"Vasen / Regular - KBS Tour / 5-PW",
+1769.0,
+0.0
+],
+[
+"Vasen / Stiff - KBS Tour / 6-PW+GW",
+1769.0,
+0.0
+],
+[
+"Vasen / Stiff - KBS Tour / 5-PW",
+1769.0,
+0.0
+],
+[
+"Vasen / X-Stiff - KBS Tour / 6-PW+GW",
+1769.0,
+0.0
+],
+[
+"Vasen / X-Stiff - KBS Tour / 5-PW",
+1769.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "taylormade-qi-max",
+"nimi": "Taylormade Qi Max",
+"tyyppi": "Rautamailat",
+"tagit": "new",
+"v": [
+[
+"Oikea / Regular - KBS Max MT Teräs / 6-PW",
+915.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "taylormade-qi-max-hl",
+"nimi": "Taylormade Qi Max HL",
+"tyyppi": "Rautamailat",
+"tagit": "",
+"v": [
+[
+"Oikea / Lady - Reax 45 Grafiitti / 5-PW",
+1199.0,
+0.0
+],
+[
+"Oikea / Lady - Reax 45 Grafiitti / 6-PW",
+999.0,
+0.0
+],
+[
+"Oikea / Lady - Reax 45 Grafiitti / 6-GW",
+1199.0,
+0.0
+],
+[
+"Oikea / Lite - Reax 55 Grafiitti / 5-PW",
+1199.0,
+0.0
+],
+[
+"Oikea / Lite - Reax 55 Grafiitti / 6-PW",
+999.0,
+0.0
+],
+[
+"Oikea / Lite - Reax 55 Grafiitti / 6-GW",
+1199.0,
+0.0
+],
+[
+"Oikea / Regular - Reax 65 Grafiitti / 5-PW",
+1199.0,
+0.0
+],
+[
+"Oikea / Regular - Reax 65 Grafiitti / 6-PW",
+999.0,
+0.0
+],
+[
+"Oikea / Regular - Reax 65 Grafiitti / 6-GW",
+1199.0,
+0.0
+],
+[
+"Oikea / Regular - KBS Max Lite Teräs / 5-PW",
+1098.0,
+0.0
+],
+[
+"Oikea / Regular - KBS Max Lite Teräs / 6-PW",
+915.0,
+0.0
+],
+[
+"Oikea / Regular - KBS Max Lite Teräs / 6-GW",
+1098.0,
+0.0
+],
+[
+"Oikea / Stiff - Reax 75 Grafiitti / 5-PW",
+1199.0,
+0.0
+],
+[
+"Oikea / Stiff - Reax 75 Grafiitti / 6-PW",
+999.0,
+0.0
+],
+[
+"Oikea / Stiff - Reax 75 Grafiitti / 6-GW",
+1199.0,
+0.0
+],
+[
+"Oikea / Stiff - KBS Max Lite Teräs / 5-PW",
+1098.0,
+0.0
+],
+[
+"Oikea / Stiff - KBS Max Lite Teräs / 6-PW",
+915.0,
+0.0
+],
+[
+"Oikea / Stiff - KBS Max Lite Teräs / 6-GW",
+1098.0,
+0.0
+],
+[
+"Vasen / Lady - Reax 45 Grafiitti / 5-PW",
+1199.0,
+0.0
+],
+[
+"Vasen / Lady - Reax 45 Grafiitti / 6-PW",
+999.0,
+0.0
+],
+[
+"Vasen / Lady - Reax 45 Grafiitti / 6-GW",
+1199.0,
+0.0
+],
+[
+"Vasen / Lite - Reax 55 Grafiitti / 5-PW",
+1199.0,
+0.0
+],
+[
+"Vasen / Lite - Reax 55 Grafiitti / 6-PW",
+999.0,
+0.0
+],
+[
+"Vasen / Lite - Reax 55 Grafiitti / 6-GW",
+1199.0,
+0.0
+],
+[
+"Vasen / Regular - Reax 65 Grafiitti / 5-PW",
+1199.0,
+0.0
+],
+[
+"Vasen / Regular - Reax 65 Grafiitti / 6-PW",
+999.0,
+0.0
+],
+[
+"Vasen / Regular - Reax 65 Grafiitti / 6-GW",
+1199.0,
+0.0
+],
+[
+"Vasen / Regular - KBS Max Lite Teräs / 5-PW",
+1098.0,
+0.0
+],
+[
+"Vasen / Regular - KBS Max Lite Teräs / 6-PW",
+915.0,
+0.0
+],
+[
+"Vasen / Regular - KBS Max Lite Teräs / 6-GW",
+1098.0,
+0.0
+],
+[
+"Vasen / Stiff - Reax 75 Grafiitti / 5-PW",
+1199.0,
+0.0
+],
+[
+"Vasen / Stiff - Reax 75 Grafiitti / 6-PW",
+999.0,
+0.0
+],
+[
+"Vasen / Stiff - Reax 75 Grafiitti / 6-GW",
+1199.0,
+0.0
+],
+[
+"Vasen / Stiff - KBS Max Lite Teräs / 5-PW",
+1098.0,
+0.0
+],
+[
+"Vasen / Stiff - KBS Max Lite Teräs / 6-PW",
+915.0,
+0.0
+],
+[
+"Vasen / Stiff - KBS Max Lite Teräs / 6-GW",
+1098.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "cobra-king-tec-mini-driver",
+"nimi": "Cobra King Tec Mini Driver",
+"tyyppi": "Minidraiverit",
+"tagit": "",
+"v": [
+[
+"Oikea / Regular - Kai´li Dark Waves Blue / 13.5",
+449.0,
+499.0
+]
+]
+},
+{
+"k": "A",
+"a": "callaway-quantum-max-2",
+"nimi": "Callaway Quantum Max",
+"tyyppi": "Rautamailat",
+"tagit": "2026 new",
+"v": [
+[
+"Oikea / Regular - Denali 26 Silver 60 / 6-PW",
+799.0,
+915.0
+],
+[
+"Oikea / Regular - KBS Max 90 / 6-PW",
+799.0,
+915.0
+],
+[
+"Oikea / Stiff - KBS Max 90 / 5-PW",
+799.0,
+1099.0
+],
+[
+"Vasen / Regular - KBS Max 90 / 5-PW",
+799.0,
+1099.0
+]
+]
+},
+{
+"k": "A",
+"a": "scotty-cameron-studio-style-phantom-11-oc",
+"nimi": "Titleist Scotty Cameron Phantom 11R OC 2026",
+"tyyppi": "Putterit",
+"tagit": "new",
+"v": [
+[
+"Oikea / 34 Tuumaa",
+499.0,
+569.0
+],
+[
+"Vasen / 34 Tuumaa",
+499.0,
+569.0
+],
+[
+"Vasen / 35 Tuumaa",
+499.0,
+569.0
+]
+]
+},
+{
+"k": "A",
+"a": "odyssey-tri-hot-jailbird-square-2-square",
+"nimi": "Odyssey Tri-Hot Jailbird Square 2 Square",
+"tyyppi": "Putterit",
+"tagit": "new",
+"v": [
+[
+"Oikea / 35 Tuumaa",
+399.0,
+599.0
+]
+]
+},
+{
+"k": "A",
+"a": "odyssey-tri-hot-rossie-square-2-square",
+"nimi": "Odyssey Tri-Hot Rossie Square 2 Square",
+"tyyppi": "Putterit",
+"tagit": "new",
+"v": [
+[
+"Oikea / 34 Tuumaa",
+399.0,
+599.0
+]
+]
+},
+{
+"k": "A",
+"a": "odyssey-tri-hot-7-square-2-square-kopio",
+"nimi": "Odyssey Tri-Hot #7 Square 2 Square",
+"tyyppi": "Putterit",
+"tagit": "new",
+"v": [
+[
+"Oikea / 34 Tuumaa",
+399.0,
+599.0
+]
+]
+},
+{
+"k": "A",
+"a": "scotty-cameron-limited-studio-experimental-fastback-2",
+"nimi": "Scotty Cameron Limited Studio Experimental Fastback 2",
+"tyyppi": "Putterit",
+"tagit": "new",
+"v": [
+[
+"Oikea / 34 Tuumaa",
+799.0,
+999.0
+],
+[
+"Oikea / 35 Tuumaa",
+799.0,
+999.0
+]
+]
+},
+{
+"k": "A",
+"a": "titleist-t250-4g-1",
+"nimi": "Titleist T250* Launch Spec 4G - Teräs/Grafiitti",
+"tyyppi": "Rautamailat",
+"tagit": "new rautamailat",
+"v": [
+[
+"Oikea / Stiff - Nippon Pro GH NEO 750 / 5-PW",
+1199.0,
+1495.0
+],
+[
+"Oikea / Regular - Nippon Pro GH NEO 750 / 5-PW",
+1199.0,
+1495.0
+]
+]
+},
+{
+"k": "A",
+"a": "ping-g430-max-vaylapuu",
+"nimi": "Ping G430 Max",
+"tyyppi": "väyläpuut",
+"tagit": "new väyläpuut",
+"v": [
+[
+"Vasen / Regular - Alta CB 65 Black / #3 / 15",
+299.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "odyssey-chipper",
+"nimi": "Odyssey Chipper",
+"tyyppi": "Wedget",
+"tagit": "new Wedget",
+"v": [
+[
+"Vasen / Men´s - 35.5 tuumaa",
+169.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "callaway-apex-ai150",
+"nimi": "Callaway Apex Ai150",
+"tyyppi": "Rautamailat",
+"tagit": "new rautamailat",
+"v": [
+[
+"Oikea / Stiff - True Temper Dynamic Gold S300 Mid 115 / 5-PW",
+999.0,
+1449.0
+]
+]
+},
+{
+"k": "A",
+"a": "titleist-t350-4g",
+"nimi": "Titleist T350 4G",
+"tyyppi": "Rautamailat",
+"tagit": "new rautamailat",
+"v": [
+[
+"Oikea / Regular - Mitsubishi MMT 65 / 6-PW+48",
+1199.0,
+1495.0
+]
+]
+},
+{
+"k": "A",
+"a": "titleist-t250-4g",
+"nimi": "Titleist T250 4G",
+"tyyppi": "Rautamailat",
+"tagit": "new rautamailat",
+"v": [
+[
+"Oikea / Regular - AMT BLACK R300 / 5-PW",
+1199.0,
+1495.0
+]
+]
+},
+{
+"k": "A",
+"a": "titleist-t100-4g",
+"nimi": "Titleist T100 4G",
+"tyyppi": "Rautamailat",
+"tagit": "new rautamailat",
+"v": [
+[
+"Oikea / Stiff - AMT WHITE TOUR S300 / 5-PW",
+1495.0,
+1380.0
+]
+]
+},
+{
+"k": "A",
+"a": "ping-i240",
+"nimi": "Ping i240",
+"tyyppi": "Rautamailat",
+"tagit": "new rautamailat",
+"v": [
+[
+"Oikea / Soft Regular - PING ALTA CB Blue Grafiitti / 5-PW",
+1395.0,
+0.0
+],
+[
+"Oikea / Regular - Nippon N.S. Pro Modus Tour 115 / 5-PW",
+1345.0,
+0.0
+],
+[
+"Oikea / Regular - PING ALTA CB Blue Grafiitti / 5-PW",
+1395.0,
+0.0
+],
+[
+"Oikea / Stiff - PING ALTA CB Blue Grafiitti / 5-PW",
+1395.0,
+0.0
+],
+[
+"Oikea / Stiff - Nippon N.S. Pro Modus Tour 115 / 5-PW",
+1345.0,
+0.0
+],
+[
+"Oikea / X-Stiff - Nippon N.S. Pro Modus Tour 115 / 5-PW",
+1345.0,
+0.0
+],
+[
+"Vasen / Soft Regular - PING ALTA CB Blue Grafiitti / 5-PW",
+1395.0,
+0.0
+],
+[
+"Vasen / Regular - Nippon N.S. Pro Modus Tour 115 / 5-PW",
+1345.0,
+0.0
+],
+[
+"Vasen / Regular - PING ALTA CB Blue Grafiitti / 5-PW",
+1395.0,
+0.0
+],
+[
+"Vasen / Stiff - PING ALTA CB Blue Grafiitti / 5-PW",
+1395.0,
+0.0
+],
+[
+"Vasen / Stiff - Nippon N.S. Pro Modus Tour 115 / 5-PW",
+1345.0,
+0.0
+],
+[
+"Vasen / X-Stiff - Nippon N.S. Pro Modus Tour 115 / 5-PW",
+1345.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "ping-g430-rautasetti-bluedot-teras",
+"nimi": "Ping G430 Rautasetti BlueDot Teräs",
+"tyyppi": "Rautamailat",
+"tagit": "new rautamailat",
+"v": [
+[
+"Oikea / Stiff - AMT 2.0 / 6-PW",
+799.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "ping-g430-max-draiveri",
+"nimi": "Ping G430 Max",
+"tyyppi": "Draiverit",
+"tagit": "Draiverit new",
+"v": [
+[
+"Vasen / 10.5 / Regular-Alta CB 55 Black",
+469.0,
+679.0
+]
+]
+},
+{
+"k": "A",
+"a": "cobra-agera-rs-counter-balance-1",
+"nimi": "Cobra Agera RS Counter Balance",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 38 tuumaa",
+259.0,
+449.0
+]
+]
+},
+{
+"k": "A",
+"a": "callaway-reva-rise-ladies",
+"nimi": "Callaway Reva Rise Ladies",
+"tyyppi": "Draiverit",
+"tagit": "Draiverit2025 new",
+"v": [
+[
+"Oikea / Lady - UST Mamiya Linq 40 / 12.5",
+499.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "srixon-zx7-mkii-9-5",
+"nimi": "Srixon ZX7 MKII 9.5",
+"tyyppi": "Draiverit",
+"tagit": "Draiverit2025 new",
+"v": [
+[
+"Oikea / Stiff- Graphite Desing Tour AD HD-6 / 9.5",
+399.0,
+849.0
+]
+]
+},
+{
+"k": "A",
+"a": "odyssey-ai-one-square-2-square-max-1",
+"nimi": "Odyssey Ai-ONE Square 2 Square Max 1",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 33 tuumaa",
+249.0,
+379.0
+]
+]
+},
+{
+"k": "A",
+"a": "odyssey-ai-one-square-2-square-max-stripe",
+"nimi": "Odyssey Ai-ONE Square 2 Square Max Stripe",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 33 tuumaa",
+249.0,
+379.0
+]
+]
+},
+{
+"k": "A",
+"a": "odyssey-dfx-10-kopio",
+"nimi": "Odyssey DFX #1 Wide CH",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 32 tuumaa / Slim Pistol",
+99.0,
+169.0
+],
+[
+"Oikea / 33 tuumaa / Pistol",
+99.0,
+169.0
+],
+[
+"Oikea / 35 tuumaa / Pistol",
+99.0,
+169.0
+]
+]
+},
+{
+"k": "A",
+"a": "odyssey-dfx-v-line-fang",
+"nimi": "Odyssey DFX V-Line Fang",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 35 tuumaa / Slim Pistol",
+119.0,
+169.0
+]
+]
+},
+{
+"k": "A",
+"a": "odyssey-ai-one-silver-milled-seven-t-db",
+"nimi": "Odyssey Ai One Silver Milled Seven T DB",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 34 tuumaa",
+279.0,
+499.0
+]
+]
+},
+{
+"k": "A",
+"a": "cobra-agera-rs-counter-balance",
+"nimi": "Cobra Agera RS Counter Balance",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 38 tuumaa / Super Stroke Tour 3.0-17",
+249.0,
+449.0
+]
+]
+},
+{
+"k": "A",
+"a": "titleist-gt280-mini-driver",
+"nimi": "Titleist GT280 Mini Driver",
+"tyyppi": "Minidraiverit",
+"tagit": "Draiverit new",
+"v": [
+[
+"Oikea / Regular - Tensei 1K Blue 65 / 13",
+399.0,
+549.0
+],
+[
+"Oikea / Stiff - Tensei 1K Blue 65 / 13",
+399.0,
+549.0
+]
+]
+},
+{
+"k": "A",
+"a": "callaway-cb-wedge",
+"nimi": "Callaway CB Wedge",
+"tyyppi": "Wedget",
+"tagit": "new Wedget",
+"v": [
+[
+"Oikea / Wedge Grafiiti Catalyst 65 / 52",
+99.0,
+199.0
+]
+]
+},
+{
+"k": "A",
+"a": "ping-bunkr-wedge",
+"nimi": "Ping BUNKR Wedge",
+"tyyppi": "Wedget",
+"tagit": "new Wedget",
+"v": [
+[
+"Oikea / Ping Z-Z115 Wedge",
+199.0,
+219.0
+]
+]
+},
+{
+"k": "A",
+"a": "ping-g425-1",
+"nimi": "Ping G425",
+"tyyppi": "hybridit",
+"tagit": "Hybridit new",
+"v": [
+[
+"Oikea / Stiff -Ping  Alta Cb 70 / #3 / 19",
+199.0,
+349.0
+]
+]
+},
+{
+"k": "A",
+"a": "callaway-opus-wedge",
+"nimi": "Callaway Opus Chrome Wedge",
+"tyyppi": "Wedget",
+"tagit": "new Wedget",
+"v": [
+[
+"Oikea / Wedge / 58 / 10S",
+139.0,
+199.0
+],
+[
+"Oikea / Wedge / 60 / 10S",
+139.0,
+199.0
+],
+[
+"Vasen / Wedge / 60 / 10S",
+139.0,
+199.0
+]
+]
+},
+{
+"k": "A",
+"a": "callaway-jaws-fulltoe",
+"nimi": "Callaway Jaws Raw",
+"tyyppi": "Wedget",
+"tagit": "new Wedget",
+"v": [
+[
+"Oikea / Wedge / 60 / 08Z",
+99.0,
+199.0
+]
+]
+},
+{
+"k": "A",
+"a": "mizuno-st-max",
+"nimi": "Mizuno ST-Max",
+"tyyppi": "Draiverit",
+"tagit": "Draiverit Draiverit2025 new",
+"v": [
+[
+"Oikea / Lite / 12.0",
+249.0,
+399.0
+]
+]
+},
+{
+"k": "A",
+"a": "cobra-king-tour-black-edition",
+"nimi": "Cobra King Tour Black Edition",
+"tyyppi": "Rautamailat",
+"tagit": "new",
+"v": [
+[
+"Oikea / Stiff - KBS $-Taper 120 / 5-PW",
+999.0,
+1390.0
+]
+]
+},
+{
+"k": "A",
+"a": "mizuno-jpx925-pro-t-1",
+"nimi": "Mizuno Pro T-1",
+"tyyppi": "Wedget",
+"tagit": "new Wedget",
+"v": [
+[
+"Blue ION / Oikea / 52/10S",
+149.0,
+229.0
+],
+[
+"Soft White Satin / Oikea / 52/10S",
+149.0,
+229.0
+],
+[
+"Soft White Satin / Oikea / 54/10P",
+149.0,
+229.0
+],
+[
+"Soft White Satin / Oikea / 56/10M",
+149.0,
+229.0
+],
+[
+"Soft White Satin / Oikea / 58/10V",
+149.0,
+229.0
+],
+[
+"Soft White Satin / Oikea / 60/10C",
+149.0,
+229.0
+]
+]
+},
+{
+"k": "A",
+"a": "ping-s159",
+"nimi": "Ping S159",
+"tyyppi": "Wedget",
+"tagit": "new Wedget",
+"v": [
+[
+"Oikea / Chrome / Wedge - Z-115 / 46S/12",
+129.0,
+199.0
+],
+[
+"Oikea / Chrome / Wedge - Z-115 / 54S/12",
+129.0,
+199.0
+],
+[
+"Oikea / Midnight / Wedge - Z-115 / 54S/12",
+129.0,
+199.0
+],
+[
+"Vasen / Chrome / Wedge - Z-115 / 50S/12",
+129.0,
+199.0
+],
+[
+"Vasen / Chrome / Wedge - Z-115 / 56S/12",
+129.0,
+199.0
+],
+[
+"Vasen / Chrome / Wedge - Z-115 / 60S/10",
+129.0,
+199.0
+],
+[
+"Vasen / Midnight / Wedge - Z-115 / 46S/12",
+129.0,
+199.0
+],
+[
+"Vasen / Midnight / Wedge - Z-115 / 52S/12",
+129.0,
+199.0
+],
+[
+"Vasen / Midnight / Wedge - Z-115 / 56S/12",
+129.0,
+199.0
+]
+]
+},
+{
+"k": "A",
+"a": "titleist-scotty-cameron-newport-1",
+"nimi": "Titleist Scotty Cameron Newport + 2025",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 34 tuumaa / Scotty Cameron Full Contact Paddle",
+389.0,
+529.0
+]
+]
+},
+{
+"k": "A",
+"a": "titleist-scotty-cameron-fastback",
+"nimi": "Titleist Scotty Cameron Fastback SS 2025",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 34 tuumaa / Scotty Cameron Full Contact Paddle",
+429.0,
+529.0
+]
+]
+},
+{
+"k": "A",
+"a": "titleist-scotty-cameron-newport-5",
+"nimi": "Titleist Scotty Cameron Newport 2 + 2025",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 35 tuumaa / Scotty Cameron Full Contact Paddle",
+389.0,
+529.0
+]
+]
+},
+{
+"k": "A",
+"a": "titleist-scotty-cameron-squreback-2",
+"nimi": "Titleist Scotty Cameron Squreback 2 2025",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 35 tuumaa / Scotty Cameron Full Contact Paddle",
+449.0,
+529.0
+]
+]
+},
+{
+"k": "A",
+"a": "titleist-scotty-cameron-squreback",
+"nimi": "Titleist Scotty Cameron Squreback SS 2025",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 35 tuumaa / Scotty Cameron Full Contact Paddle",
+449.0,
+529.0
+]
+]
+},
+{
+"k": "A",
+"a": "ping-scottsdale-prime-tyne-4",
+"nimi": "Ping Scottsdale Prime Tyne 4",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 34 tuumaa",
+239.0,
+339.0
+]
+]
+},
+{
+"k": "A",
+"a": "ping-scottsdale-craz-e",
+"nimi": "Ping Scottsdale CRAZ-E",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 34 tuumaa",
+229.0,
+329.0
+]
+]
+},
+{
+"k": "A",
+"a": "ping-scottsdale-anser",
+"nimi": "Ping Scottsdale Anser",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 34 tuumaa",
+239.0,
+339.0
+]
+]
+},
+{
+"k": "A",
+"a": "ping-scottsdale-anser-2d",
+"nimi": "Ping Scottsdale Anser 2D",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 34 tuumaa",
+239.0,
+339.0
+]
+]
+},
+{
+"k": "A",
+"a": "mizuno-jpx-hot-metal-925",
+"nimi": "Mizuno JPX925 Hot Metal Teräs / Grafiitti",
+"tyyppi": "Rautamailat",
+"tagit": "new Rautamailat",
+"v": [
+[
+"Oikea / Regular - Mitsubishi MMT 65 Grafiitti / 5-PW",
+777.0,
+1099.0
+],
+[
+"Vasen / Regular - True Temper Dynamic Gold 95 R300 / 5-PW",
+777.0,
+1099.0
+]
+]
+},
+{
+"k": "A",
+"a": "callaway-elyte-td-vaylapuu",
+"nimi": "Callaway Elyte",
+"tyyppi": "väyläpuut",
+"tagit": "new väyläpuut",
+"v": [
+[
+"Oikea / Lady -Mitsubishi Chemical 40 / #5 / 18",
+299.0,
+399.0
+],
+[
+"Oikea / Lady -Mitsubishi Chemical 40 / #7 / 21",
+299.0,
+399.0
+],
+[
+"Oikea / Regular -Project X Denali Charcoal 60g / #5 / 18",
+299.0,
+399.0
+],
+[
+"Oikea / Regular -Project X Denali Charcoal 60g / #Heavenwood / 20",
+299.0,
+399.0
+],
+[
+"Oikea / Regular -Project X Denali Charcoal 60g / #7 / 21",
+299.0,
+399.0
+],
+[
+"Oikea / Regular -Project X Denali Charcoal 60g / #9 / 24",
+299.0,
+399.0
+],
+[
+"Oikea / Stiff - Project X Denali Charcoal 60g / #5 / 18",
+299.0,
+399.0
+]
+]
+},
+{
+"k": "A",
+"a": "callaway-paradym-ai-smoke-max-vaylapuu-kopio",
+"nimi": "Callaway Elyte Triple Diamond",
+"tyyppi": "väyläpuut",
+"tagit": "new väyläpuut",
+"v": [
+[
+"Oikea / Stiff - Mitsubishi Chemical Tensei 1K Black 75g / #3 / 15",
+319.0,
+429.0
+],
+[
+"Oikea / Stiff - Mitsubishi Chemical Tensei 1K Black 75g / #5 / 18",
+319.0,
+429.0
+]
+]
+},
+{
+"k": "A",
+"a": "titleist-gt3-vaylapuu",
+"nimi": "Titleist GT3",
+"tyyppi": "väyläpuut",
+"tagit": "mailat2023 new väyläpuut",
+"v": [
+[
+"Oikea / Stiff - Tensei 1K Black 75 / #3",
+279.0,
+389.0
+]
+]
+},
+{
+"k": "A",
+"a": "titleist-gt2-vaylapuu",
+"nimi": "Titleist GT2",
+"tyyppi": "väyläpuut",
+"tagit": "mailat2023 new väyläpuut",
+"v": [
+[
+"Vasen / Stiff - Tensei 1K Black 75 / #3",
+279.0,
+369.0
+]
+]
+},
+{
+"k": "A",
+"a": "ping-gle3-vaylapuu",
+"nimi": "Ping GLe3",
+"tyyppi": "väyläpuut",
+"tagit": "new väyläpuut",
+"v": [
+[
+"Oikea / Light / #5",
+319.0,
+0.0
+],
+[
+"Oikea / Light / #7",
+319.0,
+0.0
+],
+[
+"Oikea / Light / #9",
+319.0,
+0.0
+],
+[
+"Oikea / Ultralight / #5",
+319.0,
+0.0
+],
+[
+"Oikea / Ultralight / #7",
+319.0,
+0.0
+]
+]
+},
+{
+"k": "A",
+"a": "cobra-air-x-2024-women-s",
+"nimi": "Cobra Air-X Lady",
+"tyyppi": "väyläpuut",
+"tagit": "new väyläpuut",
+"v": [
+[
+"Oikea / Lady / #3",
+199.0,
+299.0
+]
+]
+},
+{
+"k": "A",
+"a": "callaway-apex-uw-2024",
+"nimi": "Callaway Apex Utility Wood",
+"tyyppi": "väyläpuut",
+"tagit": "new väyläpuut",
+"v": [
+[
+"Vasen / Stiff - Mitsubishi MMT 70 / #3",
+239.0,
+379.0
+]
+]
+},
+{
+"k": "A",
+"a": "kopio-taylormade-stealth-2-hd-vaylapuu",
+"nimi": "Kalea Premier Väyläpuu",
+"tyyppi": "väyläpuut",
+"tagit": "new väyläpuut2023",
+"v": [
+[
+"Oikea / Lady - Taylormade 40 / #5",
+229.0,
+329.0
+]
+]
+},
+{
+"k": "A",
+"a": "ping-g440-max-vaylapuu",
+"nimi": "Ping G440 Max",
+"tyyppi": "väyläpuut",
+"tagit": "new väyläpuut",
+"v": [
+[
+"Oikea / Stiff - Ping Alta Cb 62g / #7 / 21",
+325.0,
+425.0
+],
+[
+"Oikea / Stiff - Denali Red 70g / #3 / 15",
+325.0,
+425.0
+],
+[
+"Vasen / Regular -Ping  Alta Cb 65 / #5 / 19",
+325.0,
+425.0
+]
+]
+},
+{
+"k": "A",
+"a": "ping-g440-sft-draiver-1",
+"nimi": "Ping G440 SFT",
+"tyyppi": "Draiverit",
+"tagit": "Draiverit new",
+"v": [
+[
+"Oikea / Regular - Ping Alta CB Blue 51g / 9.0",
+499.0,
+685.0
+],
+[
+"Oikea / Regular - Ping Alta CB Blue 51g / 10.5",
+499.0,
+685.0
+]
+]
+},
+{
+"k": "A",
+"a": "taylormade-kalea-premier-rautasetti",
+"nimi": "Taylormade Kalea Gold Women's",
+"tyyppi": "Rautamailat",
+"tagit": "new rautamailat",
+"v": [
+[
+"Oikea / Lady - Kalea Gold Ultralight 40 / 7-PW+AW+SW",
+1155.0,
+899.0
+]
+]
+},
+{
+"k": "A",
+"a": "cobra-king-forged-tec-x-rautasetti-2022",
+"nimi": "Cobra King Forged Tec X",
+"tyyppi": "Rautamailat",
+"tagit": "new rautamailat",
+"v": [
+[
+"Oikea / Regular - KBS Tour Lite / 5-PW",
+799.0,
+1199.0
+]
+]
+},
+{
+"k": "A",
+"a": "titleist-scotty-cameron-golo-6-5",
+"nimi": "Titleist Scotty Cameron Golo 6.5",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 35 tuumaa / Scotty Cameron Pistolini Plus",
+399.0,
+529.0
+]
+]
+},
+{
+"k": "A",
+"a": "kopio-ping-tyne-g",
+"nimi": "Ping Tyne G",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 34 tuumaa",
+229.0,
+399.0
+]
+]
+},
+{
+"k": "A",
+"a": "ping-prime-tyne-4",
+"nimi": "Ping Prime Tyne 4",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 34 tuumaa",
+219.0,
+399.0
+]
+]
+},
+{
+"k": "A",
+"a": "ping-gle3-anser",
+"nimi": "Ping GLe3 Anser",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 33 tuumaa",
+259.0,
+349.0
+]
+]
+},
+{
+"k": "A",
+"a": "scotty-cameron-phantom-12-0",
+"nimi": "Titleist Scotty Cameron Phantom X 12.0",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Vasen / 33 tuumaa",
+349.0,
+529.0
+]
+]
+},
+{
+"k": "A",
+"a": "cobra-vintage-nova-30-slant",
+"nimi": "Cobra Vintage Nova-30 Slant",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 34 tuumaa",
+199.0,
+339.0
+]
+]
+},
+{
+"k": "A",
+"a": "cobra-air-x-2025",
+"nimi": "Cobra Air-X",
+"tyyppi": "Rautamailat",
+"tagit": "new rautamailat",
+"v": [
+[
+"Oikea / Regular -Cobra Ultralite 115 / 5-PW",
+499.0,
+699.0
+]
+]
+},
+{
+"k": "A",
+"a": "callaway-paradym-ai-smoke",
+"nimi": "Callaway Paradym Ai Smoke",
+"tyyppi": "Rautamailat",
+"tagit": "new rautamailat",
+"v": [
+[
+"Vasen / Regular - Cypher Sixty Regular / 6-PW",
+666.0,
+899.0
+]
+]
+},
+{
+"k": "A",
+"a": "cobra-king-forged-tec4-rautasetti-2022",
+"nimi": "Cobra King Forged Tec",
+"tyyppi": "Rautamailat",
+"tagit": "new rautamailat",
+"v": [
+[
+"Oikea / Stiff - KBS $-Taper Lite / 5-PW",
+799.0,
+1150.0
+]
+]
+},
+{
+"k": "A",
+"a": "cobra-ds-adapt-ls",
+"nimi": "Cobra DS-ADAPT LS",
+"tyyppi": "Draiverit",
+"tagit": "Draiverit new",
+"v": [
+[
+"Oikea / X-Stiff / 9.0",
+399.0,
+629.0
+]
+]
+},
+{
+"k": "A",
+"a": "cobra-ds-adapt-x",
+"nimi": "Cobra DS-ADAPT X",
+"tyyppi": "Draiverit",
+"tagit": "Draiverit new",
+"v": [
+[
+"Oikea / Stiff - Denali Red 50g / 10.5",
+399.0,
+629.0
+]
+]
+},
+{
+"k": "A",
+"a": "callaway-elyte-x-kopio",
+"nimi": "Callaway Elyte Triple Diamond",
+"tyyppi": "Draiverit",
+"tagit": "Draiverit new",
+"v": [
+[
+"Oikea / 9.0 / Stiff - Tensei Black 65G",
+499.0,
+699.0
+]
+]
+},
+{
+"k": "A",
+"a": "titleist-gt-draiver",
+"nimi": "Titleist GT2",
+"tyyppi": "Draiverit",
+"tagit": "Draiverit mailat2023 new",
+"v": [
+[
+"Vasen / Regular - Tensei 1K Blue 55 / 10.0",
+499.0,
+699.0
+]
+]
+},
+{
+"k": "A",
+"a": "cobra-air-x-2024-women-s-1",
+"nimi": "Cobra Air-X Lady",
+"tyyppi": "Draiverit",
+"tagit": "Draiverit new",
+"v": [
+[
+"Oikea / Lady / 11.5",
+299.0,
+399.0
+]
+]
+},
+{
+"k": "A",
+"a": "odyssey-ai-one-double-wide-db-kopio-1",
+"nimi": "Odyssey Ai One Double Wide DB Chrome",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 34 tuumaa",
+199.0,
+349.0
+]
+]
+},
+{
+"k": "H",
+"a": "taylormade-spider-tour-w-tp-db-putter",
+"nimi": "Taylormade Spider Tour w/TP DB Putter",
+"tyyppi": "",
+"tagit": "D Golfschläger & Ausrüstung Golfschläger-Putter Putter",
+"v": [
+[
+"Rechtshänder / 35\"",
+399.0,
+0.0
+],
+[
+"Rechtshänder / 33\"",
+399.0,
+0.0
+]
+]
+}
+]
