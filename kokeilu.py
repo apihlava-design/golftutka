@@ -13,50 +13,24 @@ def smap(k,u):
             except Exception as e:print('sm',x,e)
         return o
     return [html.unescape(x) for x in l]
+J=json.load(open('raaka.json'))
 def aja(a):
-    nimi,os,lk,_=H.KAUPAT[a];o=[];l=''
-    try:
-        k=L.Kauppa(os)
-        if a=='N':
-            for s in('golf-balls','golf-balls/all','balls'):
-                n=0
-                for i in range(1,8):
-                    t=k.lataa(f'{os}/{s}?page={i}') or '';c=re.findall(r'"customStockLabel":"([^"]*)","name":"((?:[^"\\]|\\.)*)"((?:(?!customStockLabel).)*?)"href":"(https://www\.nordicagolf\.com/[^"]+)"',t)
-                    for s1,n1,x,u in c:
-                        e=[float(y) for y in re.findall(r'"currency":"EUR","number":"([\d.]+)"',x)]
-                        if e:o.append(dict(u=u,n=n1,t=s1,v=[[e[0],max(e),1 if s1.startswith('In stock') else 2,'']]));n+=1
-                    if not c or f'page={i+1}' not in t:break
-                l+=f' {s}:{n}'
-            h=k.lataa(os+'/') or '';l+=' '.join(sorted(set(re.findall(r'href="([^"]*ball[^"]*)"',h)))[:20])
-        elif lk in(L.shopify,L.woo):
-            _,uu=lk(k,[])
-            for t in uu:
-                s=' '.join((t['nimi'],t['tagit'],t['tyyppi'],t['a']))
-                if B.search(s) and not NO.search(t['nimi']):o.append(dict(u=os+'/products/'+t['a'] if lk is L.shopify else t['a'],n=t['nimi'],t=t['tagit'][:150]+'|'+t['tyyppi'],v=t['v']))
-        else:
-            U=[]
-            if a=='E':
-                h=k.lataa(os+'/fi/') or '';C=sorted({x for x in re.findall(r'href="([^"#?]+)"',h) if re.search('pallot|baelle|balls',x)});l+=' '.join(C)
-                for c in C[:25]:
-                    c=c if c[0]!='/' else os+c
-                    for i in range(1,8):
-                        t=k.lataa(c+(f'?p={i}' if i>1 else '')) or '';n=[x if x[0]!='/' else os+x for x in re.findall(r'href="((?:https://www\.all4golf\.com)?/fi/[^"#?]+-\d{6,7})"',t)];z=[x for x in dict.fromkeys(n) if x not in U]
-                        if not z:break
-                        U+=z
-            else:
-                r=k.lataa(os+'/robots.txt') or ''
-                for s in (re.findall(r'(?im)^sitemap:\s*(\S+)',r) or [os+'/sitemap.xml'])[:6]:
-                    try:U+=smap(k,s)
-                    except Exception as e:l+=repr(e)
-                l+=f' {len(U)}';U=[u for u in dict.fromkeys(U) if (B.search(u) if a in 'GBU' else RE.search(u.split('/fi/')[-1]) or B.search(u)) and not NO.search(u.split('/')[-1] if a!='G' else u) and not(a=='D' and '/fi/' not in u)]
-                if a=='T':U=[u for u in U if '/product/' in u]
-            l+=f' | {len(U)}'
-            for u in U[:190]:
-                try:
-                    h=k.lataa(u) or '';m=re.search(r'<title>([^<]*)',h);d=re.search(r'data-gb-price>([^<]+)<',h);s=[re.sub(r'\s+',' ',re.sub('<[^>]+>',' ',y)) for y in re.findall(r'<(?:s|del)\b[^>]*>(.*?)</(?:s|del)>',h,re.S)][:1]
-                    o.append(dict(u=u,n=html.unescape(m[1].strip()) if m else '',v=L.ld(h),s=s,d=d and d[1]))
-                except Exception as e:l+=' '+str(e)[:40]
-    except Exception as e:l+=' VIRHE '+repr(e);traceback.print_exc()
-    print(a,nimi,len(o),l[:900],flush=True);return a,o
-with ThreadPoolExecutor(13) as x:d=dict(x.map(aja,H.KAUPAT))
-json.dump(d,open('raaka.json','w'),ensure_ascii=False)
+    os=H.KAUPAT[a][1];k=L.Kauppa(os);U=[];o=[]
+    r=k.lataa(os+'/robots.txt') or ''
+    for s in (re.findall(r'(?im)^sitemap:\s*(\S+)',r) or [os+'/sitemap.xml'])[:6]:
+        try:U+=smap(k,s)
+        except Exception as e:print(a,repr(e))
+    on={x['u'] for x in J.get(a,[])};U=[u for u in dict.fromkeys(U) if u not in on]
+    if a=='G':U=[u for u in U if '/fi/product/' in u and RE.search(u.split('/product/')[1].split('/')[0]) and not NO.search(u.split('/product/')[1].split('/')[0])]
+    elif a=='U':U=[u for u in U if 'Ball' in u.split('/')[-1] and not NO.search(u.split('/')[-1])]
+    else:U=[u for u in U if re.search('dozen|-dz|balls',u) and '/product/' in u and not re.search('logo|glove|gift|practice',u)]
+    print(a,len(U),flush=True)
+    for u in U[:170]:
+        try:
+            h=k.lataa(u) or '';m=re.search(r'<title>([^<]*)',h);s=[re.sub(r'\s+',' ',re.sub('<[^>]+>',' ',y)) for y in re.findall(r'<(?:s|del)\b[^>]*>(.*?)</(?:s|del)>',h,re.S)][:1]
+            o.append(dict(u=u,n=html.unescape(m[1].strip()) if m else '',v=L.ld(h),s=s))
+        except Exception as e:print(a,u,e)
+    return a,o
+with ThreadPoolExecutor(3) as x:
+    for a,o in x.map(aja,'GUL'):J[a]=J.get(a,[])+o
+json.dump(J,open('raaka.json','w'),ensure_ascii=False)
