@@ -140,6 +140,7 @@ input[type=range]{width:100%;height:44px;accent-color:light-dark(#0e4a33,#8fd6ae
 .row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:11px 0;border-top:1px solid var(--line);align-items:center}
 .row a{color:var(--link);font-weight:650;text-underline-offset:3px}
 .empty{background:var(--soft);border-radius:18px;padding:28px}
+.ms{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}#kaikki{text-align:center}#kaikki a{display:inline-block;padding:12px;color:var(--link);font-weight:650}
 #more{display:block;margin:22px auto 0}
 </style>
   <main>
@@ -148,6 +149,7 @@ input[type=range]{width:100%;height:44px;accent-color:light-dark(#0e4a33,#8fd6ae
     <select id="sort" aria-label="Järjestys"><option value="p">Halvin ensin</option><option value="t">Halvin hinta sis. toimituskulut</option><option value="d">Suurin alennus</option><option value="y">Uusin ensin</option><option value="n">Nimi A–Ö</option></select></div></div>
    <div id="out"></div>
    <button class="btn" id="more" hidden>Näytä lisää</button>
+   <p id="kaikki" hidden><a href="mailat/">Kaikki mailat luettelona</a></p>
   </main>
  </div>
 </div>
@@ -5553,9 +5555,12 @@ const cmp={t:(a,b)=>cmp.p(a,b),p:(a,b)=>rk(a.o[0])-rk(b.o[0])||(a.o[0]?val(a.o[0
 const meta=m=>[m.y,m.w?'Naiset':'Miehet'].filter(Boolean).join(', ');
 const ship=o=>{const k=frt(o);return k==null?'Toimituskulut: tarkista kassalta':'Toimituskulut alk. '+eur(k)+(S.sort=='t'?'</small><small class="sh"><b>'+eur(o.p+k)+'</b> sis. toimituskulut':'')};
 const price=o=>`${o.o>o.p?`<s>${eur(o.o)}</s>`:''}${eur(o.p)}<small class="sh">${ship(o)}</small><small class="sh">Tarkistettu ${chk(o.s)}</small>`;
+const LKS={};{const sl=s=>s.toLowerCase().replace(/½/g,' 1-2 ').normalize('NFD').replace(/[\u0300-\u036f']/g,'').replace(/\+/g,'-plus').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''),n={};
+for(const m of ALL){const a=sl(CT[m.c])+'/'+sl(BR[m.b]+' '+m.n);let u=a;if(n[u]&&m.y)u=a+'-'+m.y;for(let i=2;n[u];i++)u=a+'-'+i;n[u]=1;m.sl=u+'.html'}}
+const slug=m=>m.sl;let MS=false;
 function card({m,o},best){
  const ok=top0({o}),sure=o[0]&&rk0(o[0])<2,gap=ok.length>1?val(ok.at(-1))-val(o[0]):0,vi=o.findIndex(vrm),ch=vi>0&&val(o[vi])>val(o[0])?vi:-1;
- return`<article class="card${best?' best':''}"><header>${ic(m.c)}<div><h3>${BR[m.b]} ${m.n}</h3><p class="meta">${meta(m)}</p></div></header>${o.length?`<ul class="off">${o.map((x,i)=>`<li><span><a href="${x.u}" target="_blank" rel="noopener">${SH[x.s][0]}</a>${i==0&&sure&&(best||o.length>1&&o.slice(1).some(y=>val(y)>val(o[0]))&&!ok.slice(1).some(y=>val(y)<=val(o[0])))?`<span class="tag">${best?'Halvin kaikista':'Halvin'}</span>`:i==ch?'<span class="tag">Halvin varmistettu</span>':''}</span><span class="p">${price(x)}</span><small>${[SH[x.s][2],x.vs?x.note.replace(/,? ?alkaen/,''):x.note,x.deep?'':'linkki kaupan listaukseen'].filter(Boolean).join(', ')}</small>${pct(x)?`<span class="pc${pct(x)>=50?' big':''}">−${pct(x)} %</span>`:'<span></span>'}<small class="st${x.vs?'':' no'}">${stock(x)}</small></li>`).join('')}</ul>`:`<ul class="off"><li><small>Ei hintaa seuratuissa kaupoissa.</small><a href="https://www.google.com/search?q=${encodeURIComponent(BR[m.b]+' '+m.n+' '+CT[m.c]+' hinta')}" target="_blank" rel="noopener">Etsi verkosta</a></li></ul>`}${gap>=1?`<p class="save">Halvimman ja kalleimman ero <b>${eur(Math.round(gap*100)/100)}</b></p>`:''}</article>`}
+ return`<article class="card${best?' best':''}"><header>${ic(m.c)}<div><h3>${MS?`<a class="ms" href="mailat/${slug(m)}">${BR[m.b]} ${m.n}</a>`:BR[m.b]+' '+m.n}</h3><p class="meta">${meta(m)}</p></div></header>${o.length?`<ul class="off">${o.map((x,i)=>`<li><span><a href="${x.u}" target="_blank" rel="noopener">${SH[x.s][0]}</a>${i==0&&sure&&(best||o.length>1&&o.slice(1).some(y=>val(y)>val(o[0]))&&!ok.slice(1).some(y=>val(y)<=val(o[0])))?`<span class="tag">${best?'Halvin kaikista':'Halvin'}</span>`:i==ch?'<span class="tag">Halvin varmistettu</span>':''}</span><span class="p">${price(x)}</span><small>${[SH[x.s][2],x.vs?x.note.replace(/,? ?alkaen/,''):x.note,x.deep?'':'linkki kaupan listaukseen'].filter(Boolean).join(', ')}</small>${pct(x)?`<span class="pc${pct(x)>=50?' big':''}">−${pct(x)} %</span>`:'<span></span>'}<small class="st${x.vs?'':' no'}">${stock(x)}</small></li>`).join('')}</ul>`:`<ul class="off"><li><small>Ei hintaa seuratuissa kaupoissa.</small><a href="https://www.google.com/search?q=${encodeURIComponent(BR[m.b]+' '+m.n+' '+CT[m.c]+' hinta')}" target="_blank" rel="noopener">Etsi verkosta</a></li></ul>`}${gap>=1?`<p class="save">Halvimman ja kalleimman ero <b>${eur(Math.round(gap*100)/100)}</b></p>`:''}</article>`}
 function draw(){
  try{localStorage.setItem('gmv1',JSON.stringify(S))}catch{}
  document.querySelectorAll('[data-r]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r==S.reg));
@@ -5605,7 +5610,7 @@ $('max').oninput=e=>{const v=+e.target.value;S.max=v>=+e.target.max?null:v;$('ma
 $('max').onchange=draw;
 for(const i of['sale','multi'])$(i).onchange=e=>{S[i]=e.target.checked;go()};
 $('unk').onchange=e=>{S.unk=e.target.checked;go()};
-draw();window._all=ALL;
+draw();fetch('mailat/',{method:'HEAD'}).then(r=>{if(!r.ok)return;MS=true;results();$('kaikki').hidden=false}).catch(()=>{});
 }
 </script>
 <script>
@@ -5661,6 +5666,7 @@ Vain alennetut|Endast nedsatta|On sale only
 Myynnissä vähintään 2 kaupassa|Säljs i minst 2 butiker|Sold by at least 2 shops
 Tervetuloa tutustumaan golfmailojen hintavertailuun! Sivusto on testivaiheessa ja palaute enemmän kuin tervetullutta!|Välkommen att utforska prisjämförelsen för golfklubbor! Webbplatsen är i testfas och feedback är mer än välkommen!|Welcome to the golf club price comparison! The site is in testing, and feedback is more than welcome!
 Hinnat saattavat päivittyä viiveellä.|Priserna kan uppdateras med fördröjning.|Prices may update with a delay.
+Kaikki mailat luettelona|Alla klubbor i en lista|All clubs as a list
 alfa|alfa|alpha
 Näytä myös mailat, joiden ominaisuudet epäselvät|Visa även klubbor med oklara egenskaper|Also show clubs with unclear specs
 Vaikuttaa, kun kätisyys, loft tai jäykkyys on valittu.|Gäller när hand, loft eller flex är vald.|Applies when a hand, loft or flex is selected.

@@ -24,6 +24,8 @@ jobs:
           mkdir /tmp/tulos; cp hinnat.json uudet.json raportti.md /tmp/tulos/
           git fetch -q; git reset -q --hard origin/main; cp /tmp/tulos/* .
           python3 hae_hinnat.py --upota
+          node sivut.js
+          git add -A mailat sitemap.xml robots.txt
           git add index.html hinnat.json uudet.json raportti.md
           git commit -m "Automaattinen hintahaku" || exit 0
           git push
