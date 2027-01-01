@@ -205,6 +205,20 @@
 },
 {
 "k": "R",
+"a": "https://golfproffa.fi/tuote/tarvikkeet/golfkellot/garmin-approach-ct1-mailanseuranta-anturit/",
+"nimi": "Garmin Approach CT1 Mailanseuranta-anturit",
+"tyyppi": "",
+"tagit": "Golfkellot Tarvikkeet",
+"v": [
+[
+"simple osto 1 varastossa Lisää ostoskoriin",
+94.5,
+105.0
+]
+]
+},
+{
+"k": "R",
 "a": "https://golfproffa.fi/tuote/yleinen/pxg-0311-black-ops-hybrid-4-22/",
 "nimi": "Pxg 0311 Black Ops Hybrid 4/22°",
 "tyyppi": "",
@@ -312,6 +326,132 @@
 "In stock - Delivery 3-4 days",
 265.0,
 330.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/garmin-approach-ct10",
+"nimi": "Garmin Approach CT10",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+76.9,
+85.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/shot-scope-pro-l5-rangefinder-black",
+"nimi": "Shot Scope PRO L5 Rangefinder - Black",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock - Delivery 3-4 days",
+249.99,
+0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/precision-pro-nx10-slope-john-daly-smoke-edition",
+"nimi": "Precision Pro NX10 Slope - John Daly Smoke Edition",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock - Delivery 3-4 days",
+259.0,
+369.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/precision-pro-nx10-custom-skins-trap-golf",
+"nimi": "Precision Pro NX10 Custom Skins - Trap Golf",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+2.66,
+13.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/precision-pro-nx10-custom-skins-color-block-green",
+"nimi": "Precision Pro NX10 Custom Skins - Color Block Green",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+2.66,
+13.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/precision-pro-nx10-custom-skins-jd-smoke-pack",
+"nimi": "Precision Pro NX10 Custom Skins - JD Smoke Pack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock - Delivery 3-4 days",
+2.66,
+13.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/precision-pro-nx10-custom-skins-colorblock-brown",
+"nimi": "Precision Pro NX10 Custom Skins - Colorblock Brown",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock - Delivery 3-4 days",
+6.5,
+13.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/rapsodo-mlm2-pro-callaway-rpt-bundle-12-pcs",
+"nimi": "Rapsodo MLM2 Pro - Callaway RPT",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock - Delivery 3-4 days",
+819.0,
+899.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/skytrak-st-pro-protective-case",
+"nimi": "SkyTrak ST PRO - Protective Shield",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock - Delivery 3-4 days",
+239.0,
+0
 ]
 ]
 }

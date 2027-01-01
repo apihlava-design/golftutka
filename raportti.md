@@ -1,27 +1,27 @@
 # Hintahaun raportti
 
-Aloitettu 1.1.2027 klo 17.30
+Aloitettu 1.1.2027 klo 22.14
 
 | Kauppa | Tarkistettu | Hinta muuttui | Loppunut | Taas varastossa |
 |---|---|---|---|---|
-| Sippula Pro Shop | 34 | 0 | 0 | 0 |
-| Golf Balata | 226 | 0 | 4 | 0 |
-| Golfshop.de | 147 | 0 | 12 | 0 |
-| Golfproffa | 155 | 0 | 0 | 0 |
-| Golf Plus | 99 | 0 | 0 | 0 |
-| GolfLifeShop | 118 | 36 | 0 | 0 |
-| NordicaGolf | 351 | 1 | 1 | 0 |
-| Golf Center | 411 | 0 | 0 | 0 |
-| Suomen Golftalo | 178 | 3 | 3 | 0 |
-| Golf Brothers | 192 | 0 | 10 | 0 |
-| Dormy | 121 | 0 | 0 | 0 |
-| all4golf | 409 | 0 | 0 | 0 |
-| Clubhouse Golf | 200 | 0 | 0 | 0 |
+| Sippula Pro Shop | 40 | 0 | 0 | 0 |
+| Golf Balata | 234 | 0 | 4 | 0 |
+| Golfshop.de | 166 | 0 | 12 | 0 |
+| Golfproffa | 160 | 0 | 6 | 0 |
+| Golf Plus | 103 | 0 | 0 | 0 |
+| GolfLifeShop | 136 | 36 | 0 | 0 |
+| NordicaGolf | 379 | 1 | 1 | 0 |
+| Golf Center | 438 | 0 | 0 | 0 |
+| Suomen Golftalo | 187 | 3 | 3 | 0 |
+| Golf Brothers | 218 | 0 | 10 | 0 |
+| Dormy | 155 | 0 | 0 | 0 |
+| all4golf | 437 | 0 | 0 | 0 |
+| Clubhouse Golf | 256 | 0 | 0 | 0 |
 | Golf-rea | ei haeta: kauppa estää automaattisen haun | | | |
 
 ## Sippula Pro Shop
 
-Tarkistettu 34 hintaa.
+Tarkistettu 40 hintaa.
 
 ### Ei vielä sivulla (8)
 
@@ -36,7 +36,7 @@ Tarkistettu 34 hintaa.
 
 ## Golf Balata
 
-Tarkistettu 226 hintaa.
+Tarkistettu 234 hintaa.
 
 ### Loppunut tai vain jälkitoimituksena (4)
 
@@ -52,7 +52,7 @@ Tarkistettu 226 hintaa.
 
 ## Golfshop.de
 
-Tarkistettu 147 hintaa.
+Tarkistettu 166 hintaa.
 
 ### Loppunut tai vain jälkitoimituksena (12)
 
@@ -75,20 +75,30 @@ Tarkistettu 147 hintaa.
 
 ## Golfproffa
 
-Tarkistettu 155 hintaa.
+Tarkistettu 160 hintaa.
+
+### Loppunut tai vain jälkitoimituksena (6)
+
+- G Le4 Louise Women's (pu), 390 €
+- G Le4 Oslo Women's (pu), 390 €
+- G Le4 Women's (dr), 520 €
+- G440 (hy), 255.5 €
+- S259 Chrome (we), 189 €
+- Scottsdale Anser 2D (pu), 209 €
 
 ### Jokin versio on halvempi kuin sivulla (1)
 
 - Air-X 24 Offset (dr, vasen): 299 €, sivulla 320 €
 
-### Ei vielä sivulla (2)
+### Ei vielä sivulla (3)
 
 - Cobra 3D Printed Agera Armlock Putteri, 299 €
+- Garmin Approach CT1 Mailanseuranta-anturit, 94.5 €
 - Pxg 0311 Black Ops Hybrid 4/22°, 279 €
 
 ## Golf Plus
 
-Tarkistettu 99 hintaa.
+Tarkistettu 103 hintaa.
 
 ### Ehkä taas varastossa, tarkista käsin (5)
 
@@ -100,7 +110,7 @@ Tarkistettu 99 hintaa.
 
 ## GolfLifeShop
 
-Tarkistettu 118 hintaa.
+Tarkistettu 136 hintaa.
 
 ### Hinta muuttui (36)
 
@@ -148,14 +158,9 @@ Tarkistettu 118 hintaa.
 - SYSTM2 Ardmore 72 (pu, vasen), https://golflifeshop.eu/product/taylormade-system2-ardmore-72-putter/
 - Smart Sole Full-Face (we), https://golflifeshop.eu/product/cleveland-smart-sole-full-face-wedge/
 
-### Iso muutos, vanha hinta jäi voimaan (2)
-
-- HB Soft Milled 14 (pu): 229.9 € → 114.95 €, https://golflifeshop.eu/product/cleveland-hb-soft-milled-ust-putter-14/
-- HB Soft Milled 5 (pu): 229.9 € → 114.95 €, https://golflifeshop.eu/product/cleveland-hb-soft-milled-ust-putter-5/
-
 ## NordicaGolf
 
-Tarkistettu 351 hintaa.
+Tarkistettu 379 hintaa.
 
 ### Hinta muuttui (1)
 
@@ -165,22 +170,31 @@ Tarkistettu 351 hintaa.
 
 - 3DP Agera Single Bend (pu), 299 € (poistettu kaupasta)
 
-### Ei vielä sivulla (6)
+### Ei vielä sivulla (15)
 
 - Cobra KING Wedge 3 Pack, 340 €
 - Cobra Tour Trusty Wedge 3 Pack, 252 €
+- Garmin Approach CT10, 76.9 €
 - Ping Shea, 265 €
+- Precision Pro NX10 Custom Skins - Color Block Green, 2.66 €
+- Precision Pro NX10 Custom Skins - Colorblock Brown, 6.5 €
+- Precision Pro NX10 Custom Skins - JD Smoke Pack, 2.66 €
+- Precision Pro NX10 Custom Skins - Trap Golf, 2.66 €
+- Precision Pro NX10 Slope - John Daly Smoke Edition, 259 €
+- Rapsodo MLM2 Pro - Callaway RPT, 819 €
+- Shot Scope PRO L5 Rangefinder - Black, 249.99 €
+- SkyTrak ST PRO - Protective Shield, 239 €
 - TaylorMade Distance+, 21.89 €
 - TaylorMade Spider Tour X DB, 359 €
 - Titleist Vokey SM11 Wedge 3 Pack, 502 €
 
 ## Golf Center
 
-Tarkistettu 411 hintaa.
+Tarkistettu 438 hintaa.
 
 ## Suomen Golftalo
 
-Tarkistettu 178 hintaa.
+Tarkistettu 187 hintaa.
 
 ### Ehkä taas varastossa, tarkista käsin (12)
 
@@ -211,7 +225,7 @@ Tarkistettu 178 hintaa.
 
 ## Golf Brothers
 
-Tarkistettu 192 hintaa.
+Tarkistettu 218 hintaa.
 
 ### Loppunut tai vain jälkitoimituksena (10)
 
@@ -232,15 +246,15 @@ Tarkistettu 192 hintaa.
 
 ## Dormy
 
-Tarkistettu 121 hintaa.
+Tarkistettu 155 hintaa.
 
 ## all4golf
 
-Tarkistettu 409 hintaa.
+Tarkistettu 437 hintaa.
 
 ## Clubhouse Golf
 
-Tarkistettu 200 hintaa.
+Tarkistettu 256 hintaa.
 
 ### Ehkä taas varastossa, tarkista käsin (1)
 
