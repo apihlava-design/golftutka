@@ -60,6 +60,7 @@ def vertaa(k, rivit, T, uudet_tuotteet):
         n += 1; vasen = x['h'] == 'L'; avain = x['u'] + ('#L' if vasen else '')
         kuka = f"{x['n']} ({x['c']}{', vasen' if vasen else ''})"; vs = T[x['u']]; p, o = x['p'], x['o']
         poistettu = vs is None; vs = vs or []
+        if x['c'] == 'pa': vs = [v for v in vs if not re.search(r'\b(3|4|6) ?(palloa|ball|er)', v[3])]  # hinta on tusinalta, ei 3 pallon pakkaukselta
         if not poistettu and not vs: r['Hintaa ei löytynyt sivulta'].append(f"{kuka}, {x['u']}"); continue
         omat = [v for v in vs if not (OIKEA if vasen else VASEN).search(v[3])]; vs = omat if vasen and any(OIKEA.search(v[3]) for v in vs) else omat or vs
         varasto = [v for v in vs if v[2] == 1]; tietoa = any(v[2] >= 0 for v in vs) and not (k == 'B' and x['b'] == 'P')
