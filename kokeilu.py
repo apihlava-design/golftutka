@@ -1,14 +1,7 @@
-import json,subprocess,collections,time
-from concurrent.futures import ThreadPoolExecutor
-import lukijat as L
-K={'S':L.shopify,'A':L.shopify,'H':L.shopify,'R':L.woo,'P':L.woo,'L':L.woo,'N':L.nordica,**{k:L.tuotesivut for k in 'DTEUGBQ'}}
-U=collections.defaultdict(dict)
-for x in json.loads(subprocess.check_output(['node','rivit.js','index.html'])):U[x['s']][x['u']]=1
-def aja(k):
-    a=time.time()
-    try:
-        u=list(U[k]);q='/'.join(u[0].split('/')[:3]);r,uu=K[k](L.Kauppa(q),u);return k,round(time.time()-a),r,len(uu),[[t['nimi'],t['a'],t['v'][:3]] for t in uu][:400]
-    except Exception as e:return k,round(time.time()-a),repr(e),0,[]
-with ThreadPoolExecutor(14) as x:T=list(x.map(aja,[k for k in K if k not in 'SAH']))
-json.dump({k:dict(s=s,r=r,n=n,uu=uu) for k,s,r,n,uu in T},open('raaka.json','w'),ensure_ascii=False)
-for k,s,r,n,_ in T:print(k,s,'s',r if isinstance(r,str) else (len(r),sum(v is None for v in r.values()),sum(v==[] for v in r.values())),n)
+import re,lukijat as L
+k=L.Kauppa('https://www.nordicagolf.com');t=k.lataa('https://www.nordicagolf.com/golf-clubs/putters?page=1');print(len(t),t.count('In stock'),t.count('odyssey-trtl-ch-putter'),'page=2' in t)
+for s in('odyssey-trtl-ch-putter','In stock','358'):
+    for m in list(re.finditer(s,t))[:2]:print('@@',s,re.sub(r'\s+',' ',t[max(0,m.start()-500):m.end()+700]))
+g=L.Kauppa('https://golflifeshop.eu')
+for u in('cobra-optm-max-k-mrh-driver','taylormade-hi-toe-5-ats-wedge'):
+    t=g.lataa('https://golflifeshop.eu/product/'+u+'/');print(u,L.ld(t),re.findall(r'display_price&quot;:([\d.]+)',t)[:4],re.sub(r'<[^>]+>',' ',(re.search(r'<p class="price">.*?</p>',t,re.S)or[''])[0])[:200])
