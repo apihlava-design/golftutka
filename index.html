@@ -175,7 +175,7 @@ q('#fbm').onclick=q('#fbc').onclick=async e=>{const x=q('#fbt'),s=q('#fbs');if(!
  try{await navigator.clipboard.writeText(m);ok=true}catch{const a=document.createElement('textarea');a.value=m;a.style.cssText='position:fixed;opacity:0';document.body.append(a);a.select();try{ok=document.execCommand('copy')}catch{}a.remove()}
  if(ok)s.textContent='Palaute kopioitu. Liitä se viestiin.';else{x.value=m;x.focus();x.select();s.textContent='Kopiointi ei onnistunut. Valitse teksti ja kopioi se itse.'}}}
 </script>
-<footer><div class="wrap"><p>Hinnat haettu kauppojen sivuilta 31.12.2026. Loppuneet mailat on piilotettu. Halvin ensin. Jos varastosta ei ole varmuutta, hinta on viimeisenä ja sen alla lukee ”Tarkasta varastotilanne”.</p>
+<footer><div class="wrap"><p>Hinnat haettu kauppojen sivuilta 31.12.2026. Loppuneet mailat on piilotettu. Halvin ensin. Jos varastosta ei ole varmuutta, hinnan alla lukee ”Tarkasta varastotilanne”.</p>
  <div><h2>Mistä hinnat tulevat</h2><p>Suomi: Golf Center, Sippula Pro Shop, Golf Balata, Golfproffa, Suomen Golftalo ja Golf Plus. Muu EU: ruotsalaiset Dormy ja NordicaGolf, Golf Brothers, saksalainen all4golf ja virolainen GolfLifeShop. Hinnat ovat 31.12.2026 näkyneitä euromääräisiä hintoja ilman toimituskuluja, eivätkä ne päivity itsestään. Hinnan alla on kaupan halvin toimitus Suomeen, kun ostat vain sen mailan (tarkistettu 1.1.2027).</p></div>
  <div><h2>Tilaaminen Englannista</h2><p>Mukana on Clubhouse Golf, joka ilmoittaa sisällyttävänsä tullit ja verot EU-tilausten hintoihin. Toimitus Suomeen on ilmainen yli 120 euron tilauksille. Tarkista loppusumma kassalla ennen maksamista.</p></div>
  <div><h2>Varastotilanne</h2><p>Varastot tarkistettiin 31.12.2026. Golfproffasta, Golf Plussasta ja GolfLifeShopista tiedetään jokaisen tilattavan version kätisyys, ja useimmista myös loft ja varsi. NordicaGolfista, Golf Brothersista, Golf Balatasta, Sippulasta ja osasta Golftaloa tiedetään vain, että maila on varastossa. Viimeinen kappale voi mennä päivän aikana, joten tarkista versio vielä kassalla.</p></div>
@@ -3995,54 +3995,26 @@ T|SIM2 Max|?9 ?10.5 ?12
 T|SIM2 Max Women's|?12
 @E fw
 O|DS-Adapt X|?15 ?16.5 ?18 ?21
-C|Elyte|?
 P|G430 Max|?15 ?18
 P|G440 Max|?15 ?19 ?21 ?24
-C|Big Bertha Reva Women's|?
 C|Paradym Ai Smoke Max|?15 ?18 ?21
 I|GTS2|?15 ?16.5 ?18
-T|Qi10|?
-T|Qi4D|?
-C|Rogue ST Max 24|?
-T|Qi4D Max|?
-C|Quantum Max|?
-T|Qi10 Max|?
 I|GT3|?15
 M|ST-Max 230|?21
 O|Darkspeed Max|?18.5 ?21.5
 W|Dynapwr Max|?15 ?18
 O|DS-Adapt Max Women's|?15.5 ?21.5
 O|DS-Adapt Max|?21.5
-M|JPX One|?
-P|G Le4 Women's|?
-T|Qi4D Tour|?
-O|OPTM Max|?
-C|Quantum Max D|?
-X|Lightning|?
 W|Dynapwr Max Women's|?15 ?18 ?21
-C|Quantum Max Fast|?
 P|G440 SFT|?16 ?19 ?22
-C|Quantum Ti|?
 P|G430 SFT|?16
-C|Reva Rise Women's|?
 S|ZXi|?15 ?18
-C|Quantum Triple Diamond|?
 W|Dynapwr|?18.5
 S|ZXi RKT|?15 ?18 ?21
-P|G440 HL Women's|?
-P|G440 HL SFT|?
 T|Kalea Gold Women's|?16 ?24
 I|GTS3|?15 ?18
-T|Qi4D Max Lite|?
-O|OPTM X|?
 W|Dynapwr Carbon|?16.5
-O|Baffler|?
-P|G440 HL|?
-P|G440 HL SFT Women's|?
-O|OPTM Max Women's|?
 M|ST-Z 230|?15
-O|Baffler Women's|?
-M|JPX One Tour Spoon|?
 C|Apex UW|?17 ?19 ?21
 T|SIM2 Max|?15 ?18 ?21
 T|SIM2 Max Women's|?16.5 ?18 ?21
@@ -4061,11 +4033,8 @@ C|Paradym Ai Smoke Max Fast|?21 ?24 ?27
 W|Dynapwr|?17 ?19 ?22 ?25 ?28
 T|Qi4D|?19 ?22 ?25
 T|Qi10 Max|?23 ?27 ?31
-O|OPTM Women's|?
 I|GT3|?19
 T|Qi4D Max Lite|?23 ?26 ?30 ?34
-M|JPX One|?
-P|G Le4 Women's|?
 I|GT2|?18 ?21 ?24
 C|Quantum Max OS|?18 ?26
 M|ST-Max 230|?22 ?25
@@ -4075,73 +4044,18 @@ W|Dynapwr Women's|?22 ?25 ?28
 M|ST-Z 230|?19
 T|Kalea Gold Women's|?23 ?27 ?31 ?35
 C|Quantum Max Fast|?22 ?25 ?31 ?34
-O|OPTM|?
 P|G440 HL|?20 ?26 ?34
 S|ZXi RKT|?19 ?22 ?25
 I|GT1|?23 ?26 ?29
 X|Lightning|?17 ?19 ?22 ?25
-M|Pro Fli-Hi|?
 P|G440 HL Women's|?26
 C|Reva Rise Women's|?38
-O|King Tec|?
 T|SIM2 Max|?19 ?22 ?25
 T|SIM2 Max Women's|?22 ?25 ?28
 @E ir
-M|MX Speedmetal|?
-W|Dynapwr Forged|?
-I|T250 (2025)|?
-C|Rogue ST Max 24|?
-I|T350 (2025)|?
-W|D7 XS|?
-O|DS-Adapt|?
-C|Paradym Ai Smoke|?
-T|Stealth|?
-M|JPX 925 Hot Metal|?
-P|G430|?
-M|JPX 925 Forged Black|?
-W|Dynapwr Max|?
-T|SIM2 Max (grafiitti)|?
-T|SIM2 Max (teräs)|?
-X|GEN7 0311 XP|?
-W|Dynapwr Max Women's|?
-M|JPX 925 Forged|?
-M|JPX 925 Hot Metal HL|?
-M|JPX 923 Hot Metal|?
-C|Quantum Max|?
-T|P790|?
-T|Qi Max HL|?
-O|Darkspeed|?
-X|GEN7 0311 P|?
-C|Paradym Ai Smoke Max Fast|?
-M|JPX 925 Hot Metal Pro|?
-P|G440|?
-S|ZXi5 (2026)|?
-C|Quantum Max OS|?
-O|DS-Adapt Max Women's|?
-T|Qi Max|?
-I|T150 Oil Can Limited|?
-X|GEN8 0311 P|?
-O|King Tec X|?
-P|G Le4 Women's|?
-C|Reva Rise Women's|?
-X|0311 Black Ops|?
-C|Apex Ti Fusion 250 Plated|?
-C|Apex Ti Fusion Plated|?
-O|King Max Women's|?
-O|King Max|?
-O|King|?
-X|GEN8 0311 XP|?
-X|GEN8 0311 T|?
-M|Pro S-1|?
-S|ZXi5+ (2026)|?
-S|ZXi7 (2026)|?
-M|Pro M-15|?
-M|Pro M-13|?
-M|Pro S-4|?
-X|GEN6 0311 P|?
-P|i540|?
-I|T250 Launch Spec|?
-I|T100 (2025)|?
+T|SIM2 Max (grafiitti)|RA RR
+T|SIM2 Max (teräs)|RR RS
+M|JPX 925 Hot Metal Pro|RS
 @E we
 V|RTX 6 Tour Satin|?50 ?52 ?54 ?56 ?58 ?60
 M|T24|?52 ?54 ?56 ?58 ?60
@@ -4159,7 +4073,6 @@ W|Harmonized|?52 ?56 ?60
 T|Hi-Toe 5|?50 ?52 ?54 ?56 ?58 ?60
 P|BunkR|?64
 I|Vokey SM11 Jet Black|?44 ?48 ?54 ?56 ?58 ?60
-V|588 Tour Limited (3 kpl)|?
 C|Opus SP Black|?
 T|Hi-Toe 3|?58
 P|S259 Chrome|?46 ?52 ?58 ?60
@@ -4180,70 +4093,7 @@ O|King-X Silver|?52
 O|King Silver|?52
 T|Milled Grind 4|?52
 I|Vokey SM11 Black Vapor|?56
-M|Pro T-1 Blue|?
-M|Pro T-3 Black|?
-M|Pro T-1 Black|?
-@E pu
-C|Odyssey S2S Ai-Dual Max ½-Ball|?
-T|Spider Tour X L-Neck|?
-T|Spider White|?
-T|Spider Red #3|?
-C|Odyssey TRTL Slant|?
-T|Spider ZT Black CB|?
-W|Infinite Buckingham|?
-C|Odyssey O-Works Black #1|?
-C|Odyssey S2S Ai-Dual Jailbird|?
-T|Spider Tour X Torched SL #3|?
-W|Infinite Zero Torque 606|?
-C|Odyssey Ai-One Silver #1 CH|?
-T|TP Black Juno 1|?
-I|Scotty Cameron Studio Style Newport 2|?
-C|Odyssey Ai-One Silver Double Wide DB|?
-C|Odyssey S2S Ai-Dual Seven|?
-I|Scotty Cameron Phantom 11R OC Spec III|?
-T|Spider Tour X L-Neck Black|?
-C|Odyssey TRTL Max S2S|?
-P|Scottsdale TEC Ketsch 4|?
-V|HB Soft 2 Black #11|?
-I|Scotty Cameron Studio Style Newport 2.5 Plus|?
-I|Scotty Cameron Studio Style Squareback 2|?
-T|Spider Tour Torched True Path DB|?
-T|Spider Tour X Slant Neck Black|?
-O|3DP Supernova|?
-W|Infinite Bucktown|?
-C|Odyssey TRTL Double Bend|?
-I|Scotty Cameron Studio Style Newport 2 Plus|?
-T|Spider Tour X Torched True Path #1|?
-T|Spider Tour X Slant|?
-W|Infinite Zero Torque 606 Women's|?
-T|Spider Tour X Torched True Path DB|?
-C|Odyssey Ai-Dual 2-Ball Double Bend|?
-T|Spider Tour V|?
-O|Vintage Widesport|?
-I|Scotty Cameron Phantom 5.5 (2024)|?
-O|3DP Supernova 20|?
-C|Odyssey TRTL Crank Hosel|?
-W|Harmonized X5|?
-T|TP Black Del Monte 1|?
-W|Infinite Zero Torque Lakeview|?
-C|Odyssey DFX Ten, Pistol|?
-I|Scotty Cameron Studio Style Fastback 1.5|?
-I|Scotty Cameron Phantom 5 OC|?
-I|Scotty Cameron Phantom 5|?
-T|Spider Tour Torched True Path #3|?
-C|Odyssey Ai-One Square 2 Square Max 1|?
-T|Spider Tour X DB Ice Mint|?
-C|Odyssey S2S Tri-Hot Jailbird Black|?
-C|Odyssey DFX V-Line Fang, Pistol|?
-W|Harmonized X1|?
-O|Vintage Sport 60|?
-P|Scottsdale TEC Ally Blue H|?
-T|Spider ZT Black|?
-C|Odyssey Ai-One Milled One T CH|?
-T|Spider ZT Max|?
-I|Scotty Cameron Phantom 11 Long Design (2024)|?
-I|Scotty Cameron Phantom OC|?
-C|Odyssey Ai-Dual Double Wide DB|?`;
+@E pu`;
 {let s,c;for(const l of STOCK.split('\n')){if(l[0]=='@'){[s,c]=l.slice(1).split(' ');continue}
  const[b,n,t]=l.split('|'),m=ALL.find(z=>z.c==c&&z.b==b&&z.n==n);if(!m)continue;const os=m.offs.filter(o=>o.s==s),sep=os.some(o=>o.h=='L');
  const v=t=='-'?[]:t.split(' ').map(x=>{const[,h,lo,f,x1]=x.match(/^([RL?])([\d.]*)([LARSX]?)(!?)$/);return{h,lo,f,full:!!x1}});
@@ -4279,9 +4129,9 @@ const rk0=o=>!o?3:!o.vs?2:o.unk?1:0;
 const SHIP={D:[99],G:[100,7.9],S:[100],A:[100],R:[150,7.89],T:[1e9,9.9],P:[200],N:[175],B:[99],L:[200,15],E:[130,19.95],U:[120]};
 const frt=o=>{const[f,h]=SHIP[o.s];return o.p>f?0:h};
 // Järjestys "sis. toimituksen": hinta + toimitus; jos toimituskulua ei tiedetä, hinta tulee tunnettujen jälkeen
-const val=o=>o.p+(S.sort=='t'?frt(o)||0:0),rk=o=>rk0(o)+(o&&S.sort=='t'&&frt(o)==null?.5:0);
+const val=o=>o.p+(S.sort=='t'?frt(o)||0:0),rk=o=>!o?3:S.sort=='t'&&frt(o)==null?1:0,vrm=o=>!!o&&rk0(o)==0;
 const offers=m=>m.offs.flatMap(o=>{if(!inReg(o)||S.shop.length&&!S.shop.includes(o.s))return[];if(!o.v)return open_(o)?[o]:[];
- let vs=o.v.filter(x=>fit(m,x)),unk=false;if(!vs.length&&S.unk){vs=o.v.filter(x=>maybe(m,x));unk=true}if(!vs.length)return[];return[vs.every(x=>x.full)&&o.o?{...o,vs,unk,p:o.o,o:0}:{...o,vs,unk}]}).sort((a,b)=>rk(a)-rk(b)||val(a)-val(b));
+ let vs=o.v.filter(x=>fit(m,x)),unk=false;if(!vs.length&&S.unk){vs=o.v.filter(x=>maybe(m,x));unk=true}if(!vs.length)return[];return[vs.every(x=>x.full)&&o.o?{...o,vs,unk,p:o.o,o:0}:{...o,vs,unk}]}).sort((a,b)=>rk(a)-rk(b)||val(a)-val(b)||rk0(a)-rk0(b));
 const FN=Object.fromEntries([['L','Lady'],['A','Light/Senior'],['R','Regular'],['S','Stiff'],['X','X-Stiff']]);
 const stock=o=>{if(!o.vs)return'Tarkasta varastotilanne';const g=k=>[...new Set(o.vs.filter(x=>x.h==k).map(x=>[x.lo&&dg(+x.lo),FN[x.f]].filter(Boolean).join(' ')).filter(Boolean))].sort((a,b)=>parseFloat(a.replace(',','.'))-parseFloat(b.replace(',','.'))).join(', '),has=k=>o.vs.some(x=>x.h==k);
  const p=[];if(has('R'))p.push(('oikea '+g('R')).trim());if(has('L'))p.push(('vasen '+g('L')).trim());if(has('?')&&!p.length)p.push(g('?')||'valitse versio kaupassa');return'Tilattavissa: '+p.join('; ')+(o.unk?' (ominaisuudet epäselvät)':'')};
@@ -4300,13 +4150,13 @@ function list(skip){
   if(!o.length||S.multi&&o.length<2)continue;r.push({m,o})}
  return r}
 const top0=x=>x.o.filter(o=>rk(o)==rk(x.o[0])),bp=x=>Math.max(0,...top0(x).map(pct));
-const cmp={t:(a,b)=>cmp.p(a,b),p:(a,b)=>rk(a.o[0])-rk(b.o[0])||(a.o[0]?val(a.o[0]):1e9)-(b.o[0]?val(b.o[0]):1e9),d:(a,b)=>rk(a.o[0])-rk(b.o[0])||bp(b)-bp(a),y:(a,b)=>b.m.y-a.m.y||cmp.p(a,b),n:(a,b)=>(BR[a.m.b]+a.m.n).localeCompare(BR[b.m.b]+b.m.n,'fi',{numeric:true})};
+const cmp={t:(a,b)=>cmp.p(a,b),p:(a,b)=>rk(a.o[0])-rk(b.o[0])||(a.o[0]?val(a.o[0]):1e9)-(b.o[0]?val(b.o[0]):1e9)||rk0(a.o[0])-rk0(b.o[0]),d:(a,b)=>rk(a.o[0])-rk(b.o[0])||bp(b)-bp(a),y:(a,b)=>b.m.y-a.m.y||cmp.p(a,b),n:(a,b)=>(BR[a.m.b]+a.m.n).localeCompare(BR[b.m.b]+b.m.n,'fi',{numeric:true})};
 const meta=m=>[m.y,m.w?'Naiset':'Miehet'].filter(Boolean).join(', ');
 const ship=o=>{const k=frt(o);return k==null?'Toimituskulut: tarkista kassalta':'Toimituskulut alk. '+eur(k)+(S.sort=='t'?'</small><small class="sh"><b>'+eur(o.p+k)+'</b> sis. toimituskulut':'')};
 const price=o=>`${o.o>o.p?`<s>${eur(o.o)}</s>`:''}${eur(o.p)}<small class="sh">${ship(o)}</small>`;
 function card({m,o},best){
- const ok=top0({o}),sure=o[0]&&rk(o[0])<2,gap=sure&&ok.length>1?val(ok.at(-1))-val(o[0]):0,ch=sure&&o.some(x=>val(x)<val(o[0]));
- return`<article class="card${best?' best':''}"><header>${ic(m.c)}<div><h3>${BR[m.b]} ${m.n}</h3><p class="meta">${meta(m)}</p></div></header>${o.length?`<ul class="off">${o.map((x,i)=>`<li><span><a href="${x.u}" target="_blank" rel="noopener">${SH[x.s][0]}</a>${i==0&&sure&&(best||o.length>1&&o.slice(1).some(y=>val(y)>val(o[0]))&&!ok.slice(1).some(y=>val(y)<=val(o[0])))?`<span class="tag">${ch?'Halvin varmistettu':best?'Halvin kaikista':'Halvin'}</span>`:''}</span><span class="p">${price(x)}</span><small>${[SH[x.s][2],x.vs?x.note.replace(/,? ?alkaen/,''):x.note,x.deep?'':'linkki kaupan listaukseen'].filter(Boolean).join(', ')}</small>${pct(x)?`<span class="pc">−${pct(x)} %</span>`:'<span></span>'}<small class="st${x.vs?'':' no'}">${stock(x)}</small></li>`).join('')}</ul>`:`<ul class="off"><li><small>Ei hintaa seuratuissa kaupoissa.</small><a href="https://www.google.com/search?q=${encodeURIComponent(BR[m.b]+' '+m.n+' '+CT[m.c]+' hinta')}" target="_blank" rel="noopener">Etsi verkosta</a></li></ul>`}${gap>=1?`<p class="save">Halvimman ja kalleimman ero <b>${eur(Math.round(gap*100)/100)}</b></p>`:''}</article>`}
+ const ok=top0({o}),sure=o[0]&&rk0(o[0])<2,gap=ok.length>1?val(ok.at(-1))-val(o[0]):0,vi=o.findIndex(vrm),ch=vi>0&&val(o[vi])>val(o[0])?vi:-1;
+ return`<article class="card${best?' best':''}"><header>${ic(m.c)}<div><h3>${BR[m.b]} ${m.n}</h3><p class="meta">${meta(m)}</p></div></header>${o.length?`<ul class="off">${o.map((x,i)=>`<li><span><a href="${x.u}" target="_blank" rel="noopener">${SH[x.s][0]}</a>${i==0&&sure&&(best||o.length>1&&o.slice(1).some(y=>val(y)>val(o[0]))&&!ok.slice(1).some(y=>val(y)<=val(o[0])))?`<span class="tag">${best?'Halvin kaikista':'Halvin'}</span>`:i==ch?'<span class="tag">Halvin varmistettu</span>':''}</span><span class="p">${price(x)}</span><small>${[SH[x.s][2],x.vs?x.note.replace(/,? ?alkaen/,''):x.note,x.deep?'':'linkki kaupan listaukseen'].filter(Boolean).join(', ')}</small>${pct(x)?`<span class="pc">−${pct(x)} %</span>`:'<span></span>'}<small class="st${x.vs?'':' no'}">${stock(x)}</small></li>`).join('')}</ul>`:`<ul class="off"><li><small>Ei hintaa seuratuissa kaupoissa.</small><a href="https://www.google.com/search?q=${encodeURIComponent(BR[m.b]+' '+m.n+' '+CT[m.c]+' hinta')}" target="_blank" rel="noopener">Etsi verkosta</a></li></ul>`}${gap>=1?`<p class="save">Halvimman ja kalleimman ero <b>${eur(Math.round(gap*100)/100)}</b></p>`:''}</article>`}
 function draw(){
  try{localStorage.setItem('gmv1',JSON.stringify(S))}catch{}
  document.querySelectorAll('[data-r]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r==S.reg));
@@ -4321,7 +4171,7 @@ function draw(){
  const ao=ALL.filter(m=>m.c==S.cat).flatMap(m=>m.offs).filter(inReg),un=ao.filter(o=>!o.v).length;
  $('handhint').textContent=S.hand&&!S.unk?'Näkyvissä vain mailat, joiden '+(S.hand=='L'?'vasenkätinen':'oikeakätinen')+' versio on varmistettu tilattavaksi.':'';
  
- $('unvh').textContent=un?`Tässä mailatyypissä on ${un} hintaa, joiden varastosta ei ole varmuutta. Ne näkyvät listan lopussa merkinnällä ”Tarkasta varastotilanne”.`:'';
+ $('unvh').textContent=un?`Tässä mailatyypissä on ${un} hintaa, joiden varastosta ei ole varmuutta. Niissä on merkintä ”Tarkasta varastotilanne”.`:'';
  const mx=top_(S.cat);$('max').max=mx;$('max').value=S.max||mx;$('maxv').textContent=S.max?eur(S.max):'ei rajaa';
  for(const i of['sale','multi'])$(i).checked=S[i];$('unk').checked=S.unk;$('sort').value=S.sort;if(document.activeElement!=$('q'))$('q').value=S.q;
  const n=['mk','flex','loft','who','lvl','mat','yr','shop'].reduce((a,k)=>a+S[k].length,0)+!!S.hand+S.sale+S.multi+S.unk+!!S.max;
@@ -4330,10 +4180,10 @@ function draw(){
 function results(){
  const r=list().sort((a,b)=>cmp[S.sort](a,b)||cmp.p(a,b));
  $('count').textContent=r.length==1?'1 malli':r.length+' mallia';$('showr').textContent=`Näytä ${r.length} tulosta`;
- const pr=r.filter(x=>x.o.length&&rk(x.o[0])<2),low=pr.length>1?Math.min(...pr.map(x=>val(x.o[0]))):0;let h='';
+ const pr=r.filter(x=>x.o.length&&rk(x.o[0])<1),low=pr.length>1?Math.min(...pr.map(x=>val(x.o[0]))):0;let h='';
  if(!r.length){const lh=false;h=`<div class="empty"><h3>${lh?'Vasenkätisten tieto puuttuu':'Ei tuloksia'}</h3><p>${lh?`Katso vasenkätiset <a href="https://golfcenter.fi/fi/category/${GC[S.cat]}?a=210-337261&s=0" target="_blank" rel="noopener">Golf Centerin listauksesta</a>.`:'Poista jokin suodatin tai vaihda alueeksi EU + Englanti.'}</p><button class="btn" data-clear>Tyhjennä suodattimet</button></div>`}
- else if(S.view=='m')h=`<div class="grid">${r.slice(0,lim).map(x=>card(x,low&&'pt'.includes(S.sort)&&x.o[0]&&rk(x.o[0])<2&&val(x.o[0])==low)).join('')}</div>`;
- else h=Object.keys(SH).map(s=>{const l=r.flatMap(x=>x.o.filter(o=>o.s==s).map(o=>({m:x.m,o:[o],b:x.o.length>1&&x.o[0]==o&&rk(o)<2&&x.o.slice(1).every(y=>val(y)>val(o))}))).sort((a,b)=>cmp[S.sort](a,b)||cmp.p(a,b));if(!l.length)return'';
+ else if(S.view=='m')h=`<div class="grid">${r.slice(0,lim).map(x=>card(x,low&&'pt'.includes(S.sort)&&x.o[0]&&rk0(x.o[0])<2&&val(x.o[0])==low)).join('')}</div>`;
+ else h=Object.keys(SH).map(s=>{const l=r.flatMap(x=>x.o.filter(o=>o.s==s).map(o=>({m:x.m,o:[o],b:x.o.length>1&&x.o[0]==o&&rk0(o)<2&&x.o.slice(1).every(y=>val(y)>val(o))}))).sort((a,b)=>cmp[S.sort](a,b)||cmp.p(a,b));if(!l.length)return'';
   return`<section class="shop"><h3>${SH[s][0]} <small>${SH[s][2]}, ${l.length} ${l.length==1?'malli':'mallia'}</small></h3>${l.slice(0,lim).map(({m,o:[o],b})=>`<div class="row"><span><a href="${o.u}" target="_blank" rel="noopener">${BR[m.b]} ${m.n}</a>${b?'<span class="tag">Halvin kauppa</span>':''}<br><small class="meta">${meta(m)}${o.note?', '+o.note:''}<br>${stock(o)}</small></span><span class="p">${price(o)}</span></div>`).join('')}</section>`}).join('');
  $('out').innerHTML=h;$('more').hidden=r.length<=lim}
 const go=()=>{lim=36;draw()};
@@ -4495,18 +4345,18 @@ Golftutka – golfmailojen hintavertailu|Golftutka – prisjämförelse för gol
 Senior-varsi|seniorskaft|senior shaft`.split('\n').map(l=>l.split('|'));
 const M=new Map(D.map(r=>[r[0],r])),L=['fi','sv','en'];
 const X=D.filter(r=>!/[.]$/.test(r[0])&&r[0]!='Lady').sort((a,b)=>b[0].length-a[0].length).map(r=>[new RegExp('(?<![\\p{L}\\d-])'+r[0].replace(/[+.()]/g,'\\$&')+'(?![\\p{L}-])','gu'),r]);
-const F={sv:[['Var priserna kommer ifrån','Finland: Golf Center, Sippula Pro Shop, Golf Balata, Golfproffa, Suomen Golftalo och Golf Plus. Övriga EU: svenska Dormy och NordicaGolf, Golf Brothers, tyska all4golf och estniska GolfLifeShop. Priserna är i euro utan frakt och gäller leverans till Finland. De kontrollerades senast {0}. Under priset står butikens billigaste frakt till Finland om du bara köper den klubban.'],['Beställa från England','Clubhouse Golf uppger att tull och skatter ingår i priset för EU-beställningar. Frakten till Finland är gratis för beställningar över 120 euro. Kontrollera slutsumman i kassan innan du betalar.'],['Lagerstatus','Lagret kontrollerades senast {2}. För en del butiker är hand, loft och skaft kända för varje version, för andra bara att klubban finns i lager. Det sista exemplaret kan säljas under dagen, så kontrollera versionen i kassan.'],['Vad som saknas','Alla butikers sortiment och lager är inte genomgångna ännu. Priser vars lager inte har kontrollerats visas sist med märkningen ”Kontrollera lagret”. Modellåren är ungefärliga. Odyssey finns under Callaway och Scotty Cameron under Titleist.']],
-en:[['Where the prices come from','Finland: Golf Center, Sippula Pro Shop, Golf Balata, Golfproffa, Suomen Golftalo and Golf Plus. Rest of the EU: Dormy and NordicaGolf in Sweden, Golf Brothers, all4golf in Germany and GolfLifeShop in Estonia. Prices are in euros without shipping and apply to delivery to Finland. They were last checked on {0}. Below each price is the shop\'s cheapest delivery to Finland if you buy only that club.'],['Ordering from England','Clubhouse Golf says duties and taxes are included in its prices for EU orders. Delivery to Finland is free on orders over 120 euros. Check the total at checkout before you pay.'],['Stock','Stock was last checked on {2}. For some shops the hand, loft and shaft of every version are known, for others only that the club is in stock. The last one can sell during the day, so check the version at checkout.'],['What is missing','Not every shop\'s range and stock has been checked yet. Prices with unchecked stock come last, marked “Check stock”. Model years are approximate. Odyssey is listed under Callaway and Scotty Cameron under Titleist.']]};
+const F={sv:[['Var priserna kommer ifrån','Finland: Golf Center, Sippula Pro Shop, Golf Balata, Golfproffa, Suomen Golftalo och Golf Plus. Övriga EU: svenska Dormy och NordicaGolf, Golf Brothers, tyska all4golf och estniska GolfLifeShop. Priserna är i euro utan frakt och gäller leverans till Finland. De kontrollerades senast {0}. Under priset står butikens billigaste frakt till Finland om du bara köper den klubban.'],['Beställa från England','Clubhouse Golf uppger att tull och skatter ingår i priset för EU-beställningar. Frakten till Finland är gratis för beställningar över 120 euro. Kontrollera slutsumman i kassan innan du betalar.'],['Lagerstatus','Lagret kontrollerades senast {2}. För en del butiker är hand, loft och skaft kända för varje version, för andra bara att klubban finns i lager. Det sista exemplaret kan säljas under dagen, så kontrollera versionen i kassan.'],['Vad som saknas','Alla butikers sortiment och lager är inte genomgångna ännu. Priser vars lager inte har kontrollerats är märkta ”Kontrollera lagret”. Modellåren är ungefärliga. Odyssey finns under Callaway och Scotty Cameron under Titleist.']],
+en:[['Where the prices come from','Finland: Golf Center, Sippula Pro Shop, Golf Balata, Golfproffa, Suomen Golftalo and Golf Plus. Rest of the EU: Dormy and NordicaGolf in Sweden, Golf Brothers, all4golf in Germany and GolfLifeShop in Estonia. Prices are in euros without shipping and apply to delivery to Finland. They were last checked on {0}. Below each price is the shop\'s cheapest delivery to Finland if you buy only that club.'],['Ordering from England','Clubhouse Golf says duties and taxes are included in its prices for EU orders. Delivery to Finland is free on orders over 120 euros. Check the total at checkout before you pay.'],['Stock','Stock was last checked on {2}. For some shops the hand, loft and shaft of every version are known, for others only that the club is in stock. The last one can sell during the day, so check the version at checkout.'],['What is missing','Not every shop\'s range and stock has been checked yet. Prices with unchecked stock are marked “Check stock”. Model years are approximate. Odyssey is listed under Callaway and Scotty Cameron under Titleist.']]};
 // Oletuskieli maan mukaan (aikavyöhykkeestä): Suomi fi, Ruotsi sv, muut en. Oma valinta muistetaan.
 let G;try{G=localStorage.getItem('gmlang')}catch{}
 if(!L.includes(G)){let z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch{}
  G=/Helsinki|Mariehamn/.test(z)?'fi':/Stockholm/.test(z)?'sv':'en'}
 const day=s=>{const m=s&&s.match(/(\d+)\.(\d+)\.(\d{4})/);return!m?'':G=='sv'?`${m[3]}-${m[2].padStart(2,0)}-${m[1].padStart(2,0)}`:`${+m[1]} ${'January February March April May June July August September October November December'.split(' ')[m[2]-1]} ${m[3]}`};
-const P=[[/^Hinnat haettu kauppojen sivuilta ([\d.]+?)\. .*$/s,(m,d)=>['Priser hämtade från butikernas sidor '+day(d)+'. Slutsålda klubbor är dolda. Billigast först. Priser med osäkert lager visas sist med märkningen ”Kontrollera lagret”.','Prices taken from the shops\' own sites on '+day(d)+'. Sold-out clubs are hidden. Cheapest first. Prices with uncertain stock come last, marked “Check stock”.']],
+const P=[[/^Hinnat haettu kauppojen sivuilta ([\d.]+?)\. .*$/s,(m,d)=>['Priser hämtade från butikernas sidor '+day(d)+'. Slutsålda klubbor är dolda. Billigast först. Priser med osäkert lager är märkta ”Kontrollera lagret”.','Prices taken from the shops\' own sites on '+day(d)+'. Sold-out clubs are hidden. Cheapest first. Prices with uncertain stock are marked “Check stock”.']],
 [/^(\d+) valmistajaa$/,(m,n)=>[n+' tillverkare',n+' brands']],[/(\d+) mallia/g,(m,n)=>[n+' modeller',n+' models']],[/(\d+) malli(?!\p{L})/gu,(m,n)=>[n+' modell',n+' model']],
 [/^Näytä (\d+) tulosta$/,(m,n)=>[`Visa ${n} resultat`,`Show ${n} results`]],
 [/^Toimituskulut alk\. (.*)$/,(m,x)=>['Frakt från '+x,'Delivery from '+x]],
-[/^Tässä mailatyypissä on (\d+) hintaa, joiden.*$/s,(m,n)=>[`${n} priser i den här klubbtypen har osäkert lager. De visas sist med märkningen ”Kontrollera lagret”.`,`${n} prices in this club type have uncertain stock. They are listed last, marked “Check stock”.`]],
+[/^Tässä mailatyypissä on (\d+) hintaa, joiden.*$/s,(m,n)=>[`${n} priser i den här klubbtypen har osäkert lager. De är märkta ”Kontrollera lagret”.`,`${n} prices in this club type have uncertain stock. They are marked “Check stock”.`]],
 [/(\d)-(puu|hybridi|rauta)(?!\p{L})/gu,(m,n,w)=>[{puu:'trä',hybridi:'hybrid',rauta:'järn'}[w]+' '+n,n+'-'+{puu:'wood',hybridi:'hybrid',rauta:'iron'}[w]]]];
 const tr=s=>{if(G=='fi')return s;const i=L.indexOf(G),t=s.trim();if(!t)return s;const h=M.get(t);if(h)return s.replace(t,()=>h[i]);
  let o=s;for(const[r,f]of P)o=o.replace(r,(...a)=>f(...a)[i-1]);for(const[r,h]of X)o=o.replace(r,()=>h[i]);
