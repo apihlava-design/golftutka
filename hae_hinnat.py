@@ -138,7 +138,7 @@ def kasittele(k, rivit):
     for a, t in T.items():
         if t and a not in sivulla and any(v[1] for v in t['versiot']):
             s = ' '.join((t['merkki'], t['nimi'])).lower()
-            if any(m in s for m in MERKIT) and TYYPIT.search(t['tyyppi'] + ' ' + t['nimi']) and not POIS.search(' '.join((t['nimi'], t['tagit'], t['tyyppi'], a))):
+            if any(m in s for m in MERKIT) and TYYPIT.search(t['tyyppi'] + ' ' + t['nimi']) and not POIS.search(' '.join((t['nimi'], t['tagit'], t['tyyppi']))):
                 r['Ei vielä sivulla'].append(f"{t['nimi']}, {min(v[2] for v in t['versiot'] if v[1]):g} €, {osoite}/products/{a}")
                 UUDET.append(dict(k=k, a=a, nimi=t['nimi'], tyyppi=t['tyyppi'], tagit=t['tagit'], v=[[v[0], v[2], v[3]] for v in t['versiot'] if v[1]]))
     return uudet, r, len(rivit), len(T)
