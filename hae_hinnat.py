@@ -29,8 +29,11 @@ MASSA = 0.6            # jos näin suuri osa kaupan hinnoista muuttuisi, kauppa 
 MAX_YKSITTAISET = 60   # listalta puuttuvien tuotteiden tarkistuksia kauppaa kohti
 MERKIT = 'callaway odyssey taylormade titleist scotty ping cobra mizuno srixon cleveland wilson pxg'.split()
 TYYPIT = re.compile(r'draiver|driver|puumail|väyläpu|fairway|hybrid|rauta|iron|eisen|wedge|putter|holz|chipper', re.I)
-POIS = re.compile(r'used|käytet|demo|junior|gebraucht|kids|headcover|suojus|grip|varsi|shaft', re.I)
+POIS = re.compile(r'used|käytet|demo|junior|gebraucht|kids|headcover|huppu|bag\b|bägi|einzeleisen|griff|suojus|grip|varsi|shaft', re.I)
 ALKU, LOPPU = '/*AUTO*/', '/*LOPPU*/'
+
+
+UUDET = []  # varastossa olevat mailat, joita sivulla ei vielä ole (uudet.json)
 
 
 class Ohita(Exception):
@@ -137,6 +140,7 @@ def kasittele(k, rivit):
             s = ' '.join((t['merkki'], t['nimi'])).lower()
             if any(m in s for m in MERKIT) and TYYPIT.search(t['tyyppi'] + ' ' + t['nimi']) and not POIS.search(' '.join((t['nimi'], t['tagit'], t['tyyppi'], a))):
                 r['Ei vielä sivulla'].append(f"{t['nimi']}, {min(v[2] for v in t['versiot'] if v[1]):g} €, {osoite}/products/{a}")
+                UUDET.append(dict(k=k, a=a, nimi=t['nimi'], tyyppi=t['tyyppi'], tagit=t['tagit'], v=[[v[0], v[2], v[3]] for v in t['versiot'] if v[1]]))
     return uudet, r, len(rivit), len(T)
 
 
@@ -162,6 +166,7 @@ def main():
             for otsikko, rr in r.items(): ulos += ['', f'### {otsikko} ({len(rr)})', ''] + ['- ' + z for z in sorted(rr)]
         open('raportti.md', 'w', encoding='utf-8').write('\n'.join(ulos) + '\n'); print('\n'.join(ulos))
         json.dump(d, open('hinnat.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True)
+        json.dump(UUDET, open('uudet.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     open('index.html', 'w', encoding='utf-8', newline='').write(upota(t, d))
 
 
