@@ -1,5 +1,152 @@
 [
 {
+"k": "S",
+"a": "cleveland-hb-soft-milled-8-0",
+"nimi": "Cleveland HB Soft Milled 8.0",
+"tyyppi": "",
+"tagit": "maila putteri",
+"v": [
+[
+"Oikea / 34\"",
+149.0,
+249.0
+]
+]
+},
+{
+"k": "S",
+"a": "cleveland-hb-soft-milled-4-0",
+"nimi": "Cleveland HB Soft Milled 4.0",
+"tyyppi": "",
+"tagit": "maila putteri",
+"v": [
+[
+"Oikea / 34\"",
+149.0,
+249.0
+],
+[
+"Oikea / 35\"",
+149.0,
+249.0
+]
+]
+},
+{
+"k": "S",
+"a": "cleveland-hb-soft-milled-11-0-slant",
+"nimi": "Cleveland HB Soft Milled 11.0 Slant",
+"tyyppi": "",
+"tagit": "maila putteri",
+"v": [
+[
+"Oikea / 34\"",
+149.0,
+249.0
+]
+]
+},
+{
+"k": "S",
+"a": "vasen-cleveland-hb-soft-milled-11-0-sbend",
+"nimi": "VASEN - Cleveland HB Soft Milled 11.0 Sbend",
+"tyyppi": "",
+"tagit": "maila putteri vasen",
+"v": [
+[
+"Vasen / 34\"",
+149.0,
+249.0
+],
+[
+"Vasen / 35\"",
+149.0,
+249.0
+]
+]
+},
+{
+"k": "S",
+"a": "vasen-cleveland-hb-soft-milled-10-5",
+"nimi": "VASEN - Cleveland HB Soft Milled 10.5",
+"tyyppi": "",
+"tagit": "maila putteri vasen",
+"v": [
+[
+"Vasen / 34\"",
+149.0,
+249.0
+]
+]
+},
+{
+"k": "S",
+"a": "srixon-zxi-u-utility-tour-ad-varrella",
+"nimi": "Srixon ZXi U Utility - TOUR AD VARRELLA",
+"tyyppi": "",
+"tagit": "hybridi maila utility",
+"v": [
+[
+"Oikea / 3/20 / Graphite Design TOUR AD Orange 95 X-Stiff",
+199.0,
+399.0
+]
+]
+},
+{
+"k": "S",
+"a": "callaway-opus",
+"nimi": "OIKEA - Callaway Opus Chrome",
+"tyyppi": "",
+"tagit": "maila Omnibus: Compliant wedge",
+"v": [
+[
+"Oikea / Teräs/ TT DG MID 115 Wedge / 50/10 S-Grind",
+129.0,
+169.0
+],
+[
+"Oikea / Teräs/ TT DG MID 115 Wedge / 52/10 S-Grind",
+129.0,
+169.0
+],
+[
+"Oikea / Teräs/ TT DG MID 115 Wedge / 54/12 S-Grind",
+129.0,
+169.0
+],
+[
+"Oikea / Teräs/ TT DG MID 115 Wedge / 58/10 S-Grind",
+129.0,
+169.0
+],
+[
+"Oikea / Teräs/ TT DG MID 115 Wedge / 58/12 W-Grind",
+129.0,
+169.0
+],
+[
+"Oikea / Teräs/ TT DG MID 115 Wedge / 60/10 S-Grind",
+129.0,
+169.0
+]
+]
+},
+{
+"k": "S",
+"a": "vasen-callaway-opus-chrome",
+"nimi": "VASEN - Callaway Opus Chrome",
+"tyyppi": "",
+"tagit": "maila Omnibus: Compliant wedge",
+"v": [
+[
+"Vasen / Teräs/ TT DG MID 115 Wedge / 60/10 S-Grind",
+119.0,
+209.0
+]
+]
+},
+{
 "k": "A",
 "a": "cobra-agera-rs-counter-balance-1",
 "nimi": "Cobra Agera RS Counter Balance",
@@ -53,6 +200,118 @@
 "Rechtshänder / 33\"",
 399.0,
 0.0
+]
+]
+},
+{
+"k": "R",
+"a": "https://golfproffa.fi/tuote/yleinen/pxg-0311-black-ops-hybrid-4-22/",
+"nimi": "Pxg 0311 Black Ops Hybrid 4/22°",
+"tyyppi": "",
+"tagit": "Yleinen",
+"v": [
+[
+"simple osto 1 varastossa Lisää ostoskoriin",
+279.0,
+279.0
+]
+]
+},
+{
+"k": "R",
+"a": "https://golfproffa.fi/tuote/yleinen/cobra-3d-printed-agera-armlock-putteri/",
+"nimi": "Cobra 3D Printed Agera Armlock Putteri",
+"tyyppi": "",
+"tagit": "Yleinen",
+"v": [
+[
+"simple osto 1 varastossa Lisää ostoskoriin",
+299.0,
+399.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/taylormade-distance-v9948501",
+"nimi": "TaylorMade Distance+",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+21.89,
+29.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/cobra-king-wedge-3-pack",
+"nimi": "Cobra KING Wedge 3 Pack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+340.0,
+567.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/cobra-tour-trusty-wedge-3-pack",
+"nimi": "Cobra Tour Trusty Wedge 3 Pack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+252.0,
+417.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/titleist-vokey-sm11-wedge-3-pack",
+"nimi": "Titleist Vokey SM11 Wedge 3 Pack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+502.0,
+627.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/taylormade-spider-tour-x-db",
+"nimi": "TaylorMade Spider Tour X DB",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock - Delivery 3-4 days",
+359.0,
+399.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/ping-shea",
+"nimi": "Ping Shea",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock - Delivery 3-4 days",
+265.0,
+330.0
 ]
 ]
 }
