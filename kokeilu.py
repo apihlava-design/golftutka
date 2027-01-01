@@ -33,11 +33,13 @@ def aja(a):
                 h=k.lataa(u) or '';t=re.search(r'<title>([^<]*)',h);o.append(dict(u=u,n=t and t[1].strip(),v=L.ld(h)))
         if a=='U':
             U=[]
+            
             for c in('Golf-GPS-Watches','Golf-Handheld-GPS','Golf-Launch-Monitors','Golf-Rangefinders','Golf-GPS-And-Rangefinders'):
-                h=k.lataa(f'{k.osoite}/acatalog/{c}.html') or '';x=re.findall(r'href="([^"#?]+\.html)"',h);l+=f' {c}:{len(x)}'
+                h=k.lataa(f'{k.osoite}/acatalog/{c}.html') or '';x=[H.L.html.unescape(y) for y in re.findall(r'href="([^"?]+?(?:\.|&#46;)html)"',h)];l+=f' {c}:{len(x)}'
                 U+=[y for y in x if re.search(r'Rangefinder|GPS|Watch|Launch|Monitor|Laser|Garmin|Shot-Scope|Rapsodo|Bushnell|Blue-Tees',y)]
-            U=[('https://www.clubhousegolf.co.uk/'+x.lstrip('/')) if not x.startswith('http') else x for x in dict.fromkeys(U)];l+=f' | {len(U)}'
-            for u in U[:120]:
+            U=[('https://www.clubhousegolf.co.uk/'+(x.lstrip('/') if 'acatalog' in x else 'acatalog/'+x.lstrip('/'))) if not x.startswith('http') else x for x in dict.fromkeys(U)];l+=f' | {len(U)}'
+            U=[u for u in U if not re.search('And-Rangefinders|Trolle|Golf-Rangefinders.html|Golf-Launch-Monitors.html|Handheld-GPS.html|Golf-GPS-Watches.html|Golf-Golf|Bag|Holder',u)]
+            for u in U[:170]:
                 h=k.lataa(u) or '';t=re.search(r'<title>([^<]*)',h);o.append(dict(u=u,n=t and t[1].strip(),v=L.ld(h)))
             l+=' ESIM '+' '.join(re.findall(r'<script[^>]*ld\+json[^>]*>.*?</script>',h,re.S))[:1500]
         if a in 'BGTD':
@@ -50,5 +52,5 @@ def aja(a):
                 o.append(dict(u=x['u'],s=e,q=q))
     except Exception as e:l+=' VIRHE '+repr(e);traceback.print_exc()
     print(a,len(o),l[:2600],flush=True);return a,o
-with ThreadPoolExecutor(8) as x:d=dict(x.map(aja,'NEUBGTD'))
-json.dump({**json.load(open('raaka.json')),'2':d},open('raaka.json','w'),ensure_ascii=False)
+with ThreadPoolExecutor(8) as x:d=dict(x.map(aja,'U'))
+q=json.load(open('raaka.json'));q['2'].update(d);json.dump(q,open('raaka.json','w'),ensure_ascii=False)
