@@ -1,0 +1,12 @@
+name: Kokeilu
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  koe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 kokeilu.py
+      - run: true
