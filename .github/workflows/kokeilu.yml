@@ -1,0 +1,14 @@
+name: Kokeilu
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  koe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 kokeilu.py
+      - run: |
+          git config user.name "Golftutka-botti"; git config user.email "github-actions[bot]@users.noreply.github.com"
+          cp raaka.json /tmp/r.json; git fetch -q; git reset -q --hard origin/main; cp /tmp/r.json raaka.json; git add raaka.json; git commit -qm "Aineisto: mittarit"; git push -q
