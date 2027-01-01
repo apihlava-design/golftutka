@@ -28,7 +28,7 @@ KAUPAT = {
     'L': ('GolfLifeShop', 'https://golflifeshop.eu', L.tuotesivut, 'lt'),
     'N': ('NordicaGolf', 'https://www.nordicagolf.com', L.nordica, 'lt'),
     'G': ('Golf Center', 'https://golfcenter.fi', L.tuotesivut, 'l'),
-    'T': ('Suomen Golftalo', 'https://shop.suomengolftalo.fi', L.tuotesivut, 'l'),
+    'T': ('Suomen Golftalo', 'https://shop.suomengolftalo.fi', L.tuotesivut, 'lt'),
     'B': ('Golf Brothers', 'https://www.golfbrothers.eu', L.tuotesivut, 'l'),
     'D': ('Dormy', 'https://www.dormy.com', L.tuotesivut, 'lv'),
     'E': ('all4golf', 'https://www.all4golf.com', L.tuotesivut, 'l'),
@@ -47,6 +47,8 @@ ALKU, LOPPU = '/*AUTO*/', '/*LOPPU*/'
 
 # Kaupan tiedot eivät kerro lisähintaa (grafiittivarsi +100 €), joten hinta pidetään käsin luettuna
 KASIN = {('R', 'Qi Max (grafiitti)')}
+# Kaupan listassa varastossa, mutta jokainen versio on tuotesivulla "vain jälkitoimituksena" (tarkistettu 1.1.2027)
+KASIN |= {('P', n) for n in ('CB12', 'DS-Adapt X', 'DS-Adapt Max-K', 'Vintage Nova', 'Vintage Stingray')}
 
 
 def vertaa(k, rivit, T, uudet_tuotteet):
@@ -64,6 +66,7 @@ def vertaa(k, rivit, T, uudet_tuotteet):
         if poistettu or tietoa and not varasto:
             if x['v'] != 0 and 'l' in saannot: e[avain] = [p, o, 0]; r['Loppunut tai vain jälkitoimituksena'].append(f'{kuka}, {p:g} €' + (' (poistettu kaupasta)' if poistettu else ''))
             continue
+        if x['v'] == 0 and 't' not in saannot and not varasto: continue
         if x['v'] == 0 and 't' not in saannot:
             r['Ehkä taas varastossa, tarkista käsin'].append(f"{kuka}, {min(v[0] for v in varasto or vs):g} €, {x['u']}"); continue
         hinnat = {}
