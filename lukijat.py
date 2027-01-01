@@ -116,7 +116,7 @@ def tuotesivut(k, urlit):
     return r, []
 
 
-NL = 'drivers fairwaywoods hybrids iron-sets wedges putters utility-irons'.split()
+NL = 'drivers fairwaywoods hybrids iron-sets wedges putters utility-irons'.split() + ['/gps-tech/gps-watches', '/gps-tech/rangefinders', '/gps-tech/gps-systems', '/indoor-golf/launch-monitors']
 
 
 def nordica(k, urlit):
@@ -124,7 +124,7 @@ def nordica(k, urlit):
     L, N = {}, {}
     for c in NL:
         for sivu in range(1, 12):
-            t = k.lataa(f'{k.osoite}/golf-clubs/{c}?page={sivu}') or ''
+            t = k.lataa(f"{k.osoite}{c if c[0] == '/' else '/golf-clubs/' + c}?page={sivu}") or ''
             kortit = re.findall(r'"customStockLabel":"([^"]*)","name":"((?:[^"\\\\]|\\\\.)*)"((?:(?!customStockLabel).)*?)"href":"(https://www\.nordicagolf\.com/[^"]+)"', t)
             for tila, nimi, x, u in kortit:
                 e = [float(y) for y in re.findall(r'"currency":"EUR","number":"([\d.]+)"', x)]
