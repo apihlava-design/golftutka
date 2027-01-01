@@ -193,7 +193,7 @@ q('#fbm').onclick=q('#fbc').onclick=async e=>{const x=q('#fbt'),s=q('#fbs');if(!
 
 <script>
 {
-const BR={T:'TaylorMade',C:'Callaway',I:'Titleist',P:'Ping',O:'Cobra',M:'Mizuno',S:'Srixon',V:'Cleveland',W:'Wilson',X:'PXG',GA:'Garmin',BU:'Bushnell',SS:'Shot Scope',BT:'Blue Tees',NI:'Nikon',RA:'Rapsodo',SQ:'Square Golf',VC:'Voice Caddie',ZO:'Zoom',MI:'Mileseey',GB:'GolfBuddy',PP:'Precision Pro',FS:'FlightScope',FO:'Foresight',KT:'SkyTrak',IZ:'Izzo',SO:'SOG',SC:'SC59',PN:'Pinned',SU:'SureShot',CN:'Canon',P2:'Pure2Improve',CK:'CaddyTek',CD:'CaddyTalk',AR:'Arccos',PR:'PRGR',SL:'SwingLogic',OS:'OneSwing',BM:'Big Max',SK:'Skymax'};
+const BR={T:'TaylorMade',C:'Callaway',I:'Titleist',P:'Ping',O:'Cobra',M:'Mizuno',S:'Srixon',V:'Cleveland',W:'Wilson',X:'PXG',GA:'Garmin',BU:'Bushnell',SS:'Shot Scope',BT:'Blue Tees',NI:'Nikon',RA:'Rapsodo',SQ:'Square Golf',VC:'Voice Caddie',ZO:'Zoom',MI:'Mileseey',GB:'GolfBuddy',PP:'Precision Pro',FS:'FlightScope',FO:'Foresight',KT:'SkyTrak',IZ:'Izzo',SO:'SOG',SC:'SC59',PN:'Pinned',SU:'SureShot',CN:'Canon',P2:'Pure2Improve',CK:'CaddyTek',CD:'CaddyTalk',AR:'Arccos',PR:'PRGR',SL:'SwingLogic',OS:'OneSwing',BM:'Big Max',SK:'Skymax',BS:'Bridgestone',VI:'Vice',VO:'Volvik',PI:'Pinnacle'};
 const SH={D:['Dormy','eu','Ruotsi'],G:['Golf Center','fi','Suomi'],N:['NordicaGolf','eu','Ruotsi'],B:['Golf Brothers','eu','EU'],
 S:['Sippula Pro Shop','fi','Suomi'],A:['Golf Balata','fi','Suomi'],R:['Golfproffa','fi','Suomi'],T:['Suomen Golftalo','fi','Suomi'],P:['Golf Plus','fi','Suomi'],L:['GolfLifeShop','eu','Viro'],E:['all4golf','eu','Saksa'],Q:['Golf-rea','eu','Ruotsi'],H:['Golfshop.de','eu','Saksa'],U:['Clubhouse Golf','uk','Englanti, ei tullimaksuja']};
 const CT={dr:'Draiverit',fw:'Puumailat',hy:'Hybridit',di:'Driving ironit',ir:'Rautasetit',we:'Wedget',pu:'Putterit',pa:'Pallot',em:'Etäisyysmittarit',gp:'Kellot ja GPS',lm:'Lyöntitutkat'};
@@ -3356,7 +3356,372 @@ VC|SC200 Plus|||339/418/https://www.golfbrothers.eu/voice-caddie-swing-caddie-la
 PR|Launch Monitor|||249//https://www.golfbrothers.eu/superspeed-golf-prgr-black-portable-launch-monitor-2021
 VC|SC300i|||519/549.99/https://www.golfbrothers.eu/voice-caddie-swing-caddie-sc300i-launch-monitor
 SQ|Square Golf|||829//https://www.golfbrothers.eu/square-golf-simulator-golf-simulator
-SQ|Omni|||1850//https://www.golfbrothers.eu/square-golf-omni-edition-launch-monitor`;
+SQ|Omni|||1850//https://www.golfbrothers.eu/square-golf-omni-edition-launch-monitor
+@A pa
+S|Soft Feel|||25/32/https://golfbalata.fi/products/srixon-soft-feel-lady-passion-pink-trackline
+S|Soft Feel Lady|||25/32/https://golfbalata.fi/products/srixon-soft-feel-lady
+I|Pro V1x Left Dash|||49/65.9/https://golfbalata.fi/products/titleist-prov1-x-left-dash-2026#vuosimalli 2026
+I|Tour Soft|||23/44.9/https://golfbalata.fi/products/titleist-tour-soft
+I|Velocity|||26.9/39.9/https://golfbalata.fi/products/titleist-velocity-matte
+T|TP5x|||59/68/https://golfbalata.fi/products/taylormade-tp5x-pix-kopio
+C|Chrome Soft|||49/64/https://golfbalata.fi/products/callaway-chrome-soft-triple-track-360
+W|Duo Soft|||19.95/30/https://golfbalata.fi/products/wilson-duo-soft-kopio
+C|Chrome Tour|||45/64/https://golfbalata.fi/products/kopio-callawa-chrome-tour
+C|Chrome Tour Triple Diamond|||49/64/https://golfbalata.fi/products/callaway-chrome-tour-triple-diamond
+C|Supersoft|||19/32/https://golfbalata.fi/products/callaway-supersoft-matta-2025#vuosimalli 2025
+T|Tour Response|||50//https://golfbalata.fi/products/taylormade-tour-response-1
+T|TP5|||59/68/https://golfbalata.fi/products/taylormade-tp5x-pix
+I|AVX|||59.9//https://golfbalata.fi/products/titleist-avx-2026#vuosimalli 2026
+W|Triad|||45//https://golfbalata.fi/products/wilson-triad
+W|Staff Model|||59//https://golfbalata.fi/products/wilson-staff-model-1#vuosimalli 2026
+I|Pro V1|||58.5/65.9/https://golfbalata.fi/products/titleist-prov1-2025
+VI|Drive|||19.95/29.95/https://golfbalata.fi/products/vice-golf-drive
+VI|Pro Plus|||30/49.95/https://golfbalata.fi/products/vice-golf-pro-plus-shade
+I|Pro V1x|||49/65.9/https://golfbalata.fi/products/titleist-prov1x-enhanced-allignment
+VO|Power Soft|||10/20/https://golfbalata.fi/products/volvik-power-soft-keltainen
+T|Distance+|||17/34/https://golfbalata.fi/products/taylormade-distance-pallo
+VI|Pro|||34.95/49.95/https://golfbalata.fi/products/vice-golf-pro
+I|TruFeel|||19.9/34.9/https://golfbalata.fi/products/titleist-trufeel-pallo
+C|ERC Soft|||32.9/52/https://golfbalata.fi/products/callaway-erc-soft-truvis
+C|Chrome Tour X|||52.5/64/https://golfbalata.fi/products/callaway-tour-chrome-x
+T|SpeedSoft Ink|||41//https://golfbalata.fi/products/taylormade-speed-soft-ink-green
+T|SpeedSoft|||38//https://golfbalata.fi/products/taylormade-speed-soft
+@H pa
+S|Soft Feel|||20.75/25/https://golfshop.de/products/srixon-soft-feel-golfballe-12stk
+S|Soft Feel Lady|||23.24/28/https://golfshop.de/products/srixon-soft-feel-lady-golfballe-12stk
+I|Pro V1x Left Dash|||53.94/64.99/https://golfshop.de/products/titleist-pro-v1-leftdash-golfballe-12stk
+I|Tour Soft|||37.34/44.99/https://golfshop.de/products/titleist-toursoft-2026-golfballe-12stk#vuosimalli 2026
+I|Velocity|||32.37/39/https://golfshop.de/products/titleist-velocity26-golfballe-12stk#vuosimalli 2026
+T|TP5x|||53.95/65/https://golfshop.de/products/taylormade-tp5x-26-golfballe-12stk-weiss-weiss-new#vuosimalli 2026
+C|Chrome Soft|||53.95/65/https://golfshop.de/products/callaway-chrome-soft26-golfballe-12stk-new#vuosimalli 2026
+C|Chrome Tour|||53.95/65/https://golfshop.de/products/callaway-chrome-tour26-golfballe-12stk-new#vuosimalli 2026
+C|Supersoft|||29//https://golfshop.de/products/callaway-supersoft-splatter-2025-golfballe-12stk
+T|Tour Response|||41.5/50/https://golfshop.de/products/taylormade-tourresponse-26-golfballe-12stk-weiss-weiss-new#vuosimalli 2026
+T|TP5|||53.95/65/https://golfshop.de/products/taylormade-tp5-26-golfballe-12stk-weiss-weiss-new#vuosimalli 2026
+I|AVX|||49.79/59.99/https://golfshop.de/products/titleist-avx-2026-golfballe-12stk#vuosimalli 2026
+W|Staff Model|||42/60/https://golfshop.de/products/wilson-staffmodel-trk360-golfballe-12stk-new
+T|Distance+|||24.95/34/https://golfshop.de/products/taylormade-distance-multigolfballe-12stk
+I|TruFeel|||29.05/35/https://golfshop.de/products/titleist-trufeel-2026-golfballe-12stk#vuosimalli 2026
+C|Chrome Tour X|||53.95/65/https://golfshop.de/products/callaway-chrome-tour-x-26-golfballe-12stk-new#vuosimalli 2026
+T|SpeedSoft|||31.54/38/https://golfshop.de/products/taylormade-speedsoft-golfballe-12stk#vuosimalli 2026
+S|Q-Star Ultispeed|||29.05/35/https://golfshop.de/products/srixon-q-star-ultispeed-golfballe
+C|Warbird|||17.5/25/https://golfshop.de/products/callaway-warbird-distance-2025-golfballe-12stk
+W|Staff Model X|||35/50/https://golfshop.de/products/wilson-staffmodel-x-golfballe-12stk-new
+S|AD333|||27.39/33/https://golfshop.de/products/srixon-ad333-golfballe-12stk-1
+C|Reva|||29.05/35/https://golfshop.de/products/callaway-reva-2025-golfballe-12stk#vuosimalli 2025
+S|Q-Star Tour Divide|||29.4/42/https://golfshop.de/products/srixon-q-star-tour-divide-golfballe-12stk
+S|Q-Star Tour|||29.4/42/https://golfshop.de/products/srixon-q-star-tour-golfballe-12stk-1
+S|Distance|||19.92/24/https://golfshop.de/products/srixon-distance-golfballe-12stk
+S|Z-Star Divide|||48.97/59/https://golfshop.de/products/srixon-z-star-divide-golfballe-12stk
+S|Z-Star Diamond|||48.97/59/https://golfshop.de/products/srixon-z-star-diamond-golfballe-12stk
+S|Z-Star XV|||48.97/59/https://golfshop.de/products/srixon-z-star-xv-golfballe-12stk
+S|Z-Star|||48.97/59/https://golfshop.de/products/srixon-z-star-golfballe-12stk
+@R pa
+S|Soft Feel|||24.9/29.9/https://golfproffa.fi/tuote/golfpallot/srixon-soft-feel-golfpallot/
+S|Soft Feel Lady|||24.9/29.9/https://golfproffa.fi/tuote/golfpallot/srixon-soft-feel-lady-valkoinen/
+I|Tour Soft|||44.9//https://golfproffa.fi/tuote/golfpallot/titleist-tour-soft-aim-performance-punainen/
+T|TP5x|||59/64.9/https://golfproffa.fi/tuote/golfpallot/taylormade-tp5x-golfpallot/
+C|Chrome Soft|||59.9/64/https://golfproffa.fi/tuote/golfpallot/callaway-chrome-soft-triple-track/
+W|Duo Soft|||26/30/https://golfproffa.fi/tuote/golfpallot/wilson-duo-soft-trk360-golfpallot/
+C|Chrome Tour|||59.9/64/https://golfproffa.fi/tuote/golfpallot/callaway-chrome-tour/
+C|Chrome Tour Triple Diamond|||59.9/64/https://golfproffa.fi/tuote/golfpallot/callaway-chrome-tour-triple-diamond/
+C|Supersoft|||29/32/https://golfproffa.fi/tuote/golfpallot/callaway-supersoft-golfpallot/
+T|Tour Response|||44.9/49.9/https://golfproffa.fi/tuote/golfpallot/taylormade-tour-response-golfpallot/
+I|AVX|||59.9//https://golfproffa.fi/tuote/golfpallot/titleist-avx/
+W|Triad|||34.9/44.9/https://golfproffa.fi/tuote/golfpallot/wilson-triad/
+W|Staff Model|||54.9/60/https://golfproffa.fi/tuote/golfpallot/wilson-staff-model-trk360/
+I|Pro V1|||59/65.9/https://golfproffa.fi/tuote/golfpallot/titleist-pro-v1-keltainen/
+I|Pro V1x|||59/65.9/https://golfproffa.fi/tuote/golfpallot/titleist-pro-v1x-enhanced-alignment/
+I|TruFeel|||32.9//https://golfproffa.fi/tuote/golfpallot/titleist-trufeel-aim-360/
+C|Chrome Tour X|||59.9/64/https://golfproffa.fi/tuote/golfpallot/callaway-chrome-tour-x/
+T|SpeedSoft|||29.9/37.9/https://golfproffa.fi/tuote/golfpallot/taylormade-speedsoft-golfpallot/
+S|Q-Star Ultispeed|||34.9//https://golfproffa.fi/tuote/golfpallot/srixon-q-star-ultispeed-trackline/
+W|Staff Model X|||54.9/60/https://golfproffa.fi/tuote/golfpallot/wilson-staff-model-x-keltainen/
+S|Q-Star Tour Divide|||39.9//https://golfproffa.fi/tuote/golfpallot/srixon-q-star-tour-divide-yellow-orange/
+S|Q-Star Tour|||34.9/39.9/https://golfproffa.fi/tuote/golfpallot/srixon-q-star-tour-yellow/
+S|Z-Star Divide|||39.9//https://golfproffa.fi/tuote/golfpallot/srixon-z-star-divide-yellow-white/
+S|Z-Star XV|||39.9//https://golfproffa.fi/tuote/golfpallot/srixon-z-star-xv-white/
+S|Z-Star|||39.9//https://golfproffa.fi/tuote/golfpallot/srixon-z-star-yellow/
+BS|e9 Long Drive|||29/35/https://golfproffa.fi/tuote/golfpallot/bridgestone-e9-long-drive/
+BS|e6 Soft|||29/35/https://golfproffa.fi/tuote/golfpallot/bridgestone-e6-soft/
+BS|e12|||29/39/https://golfproffa.fi/tuote/golfpallot/bridgestone-e12-golfpallot/
+BS|Tour B RXS|||44.9/59/https://golfproffa.fi/tuote/golfpallot/bridgestone-tour-b-rxs/
+BS|Tour B RX|||44.9/59/https://golfproffa.fi/tuote/golfpallot/bridgestone-tour-b-rx/
+BS|Tour B X|||44.9/59/https://golfproffa.fi/tuote/golfpallot/bridgestone-tour-b-x/
+BS|Tour B XS|||44.9/59/https://golfproffa.fi/tuote/golfpallot/bridgestone-tour-b-xs/
+I|Pro V1x RCT|||69.9/79.9/https://golfproffa.fi/tuote/golfpallot/titleist-pro-v1x-rct/
+@N pa
+S|Soft Feel|||21.6/27/https://www.nordicagolf.com/srixon-soft-feel-10352300
+S|Soft Feel Lady|||19/27/https://www.nordicagolf.com/srixon-soft-feel-lady-10352307
+I|Pro V1x Left Dash|||53.38/59/https://www.nordicagolf.com/titleist-pro-v1x-left-dash-white
+I|Tour Soft|||35/41/https://www.nordicagolf.com/titleist-tour-soft-white-t4015s
+I|Velocity|||26.42/35/https://www.nordicagolf.com/titleist-velocity-2024-green
+T|TP5x|||50.43/59/https://www.nordicagolf.com/taylormade-tp5x-white
+C|Chrome Soft|||48/59.99/https://www.nordicagolf.com/callaway-chrome-soft-white
+W|Duo Soft|||24/32/https://www.nordicagolf.com/wilson-duo-soft-yellow
+C|Chrome Tour|||51.28/59.99/https://www.nordicagolf.com/callaway-chrome-tour-blue-red-trutrack
+C|Supersoft|||25.75/32/https://www.nordicagolf.com/callaway-supersoft-25-red-splatter#vuosimalli 2025
+T|Tour Response|||42.5/53/https://www.nordicagolf.com/taylormade-tour-response-stripe-neon-multi
+T|TP5|||50.43/59/https://www.nordicagolf.com/taylormade-tp5-yellow-m1039801
+I|AVX|||45.24/50/https://www.nordicagolf.com/titleist-avx-white-t9015s
+W|Triad|||34.72/46/https://www.nordicagolf.com/wilson-triad-yellow-wg2009002
+W|Staff Model|||51/60/https://www.nordicagolf.com/wilson-staff-model
+I|Pro V1|||51.25/59.95/https://www.nordicagolf.com/titleist-pro-v1-yellow#vuosimalli 2025
+I|Pro V1x|||47.87/56/https://www.nordicagolf.com/titleist-pro-v1x-high-numbers#vuosimalli 2025
+T|Distance+|||21.89/29/https://www.nordicagolf.com/taylormade-distance-v9948501
+C|ERC Soft|||44.45/52/https://www.nordicagolf.com/callaway-erc-soft-truvis-yellow
+C|Chrome Tour X|||51.28/59.99/https://www.nordicagolf.com/callaway-chrome-tour-x-white
+T|SpeedSoft Ink|||34/40/https://www.nordicagolf.com/taylormade-speedsoft-ink-yellow-blue
+T|SpeedSoft|||28.95/32/https://www.nordicagolf.com/taylormade-speedsoft-pink
+W|Staff Model X|||51/60/https://www.nordicagolf.com/wilson-staff-model-x
+S|AD333|||26/33/https://www.nordicagolf.com/srixon-ad333-tour-yellow
+C|Reva|||27.35/32/https://www.nordicagolf.com/callaway-reva
+S|Q-Star Tour Divide|||42.5/47/https://www.nordicagolf.com/srixon-q-star-tour-divide-6-white-pink
+S|Distance|||20/23.59/https://www.nordicagolf.com/srixon-distance
+S|Z-Star Divide|||47/59/https://www.nordicagolf.com/srixon-z-star-divide-white-yellow
+S|Z-Star Diamond|||41.5/59/https://www.nordicagolf.com/srixon-z-star-diamond-10360244
+S|Z-Star XV|||47/59/https://www.nordicagolf.com/srixon-z-star-xv-10360119
+S|Z-Star|||47/59/https://www.nordicagolf.com/srixon-z-star-10360111
+BS|Tour B RXS|||42/56/https://www.nordicagolf.com/bridgestone-tour-b330-rxs-white
+BS|Tour B X|||47.87/56/https://www.nordicagolf.com/bridgestone-tour-b330-x-white
+M|RB 566|||24.42/26.99/https://www.nordicagolf.com/mizuno-rb-566
+S|UltiSoft|||20.38/27/https://www.nordicagolf.com/srixon-ultisoft-10355893
+M|Pro X|||44.26/54.99/https://www.nordicagolf.com/mizuno-pro-x
+@G pa
+S|Soft Feel|||20.3/29/https://golfcenter.fi/fi/product/srixon-soft-feel-25-valkoinen/177681#vuosimalli 2025
+S|Soft Feel Lady|||20.3/29/https://golfcenter.fi/fi/product/srixon-soft-feel-lady-25-valkoinen/177686#vuosimalli 2025
+I|Pro V1x Left Dash|||59/65.9/https://golfcenter.fi/fi/product/titleist-2026-pro-v1x-left-dash-valkoinen/192452#vuosimalli 2026
+I|Tour Soft|||41/44.9/https://golfcenter.fi/fi/product/titleist-tour-soft-vihrea/98619
+I|Velocity|||35/39.9/https://golfcenter.fi/fi/product/titleist-velocity-vihrea/98626
+T|TP5x|||59/65/https://golfcenter.fi/fi/product/taylormade-tp5x-keltainen/99064
+C|Chrome Soft|||49/64/https://golfcenter.fi/fi/product/callaway-chrome-soft-26-valkoinen/190756#vuosimalli 2026
+W|Duo Soft|||18/30/https://golfcenter.fi/fi/product/wilson-duo-soft-25-valkoinen/137951#vuosimalli 2025
+C|Chrome Tour|||49/64/https://golfcenter.fi/fi/product/callaway-chrome-tour-26-valkoinen/190761#vuosimalli 2026
+C|Chrome Tour Triple Diamond|||59/64/https://golfcenter.fi/fi/product/callaway-chrome-tour-triple-diamond-26-triple-track-valkoinen/196646#vuosimalli 2026
+C|Supersoft|||19.2/32/https://golfcenter.fi/fi/product/callaway-supersoft-25-valkoinen/160923#vuosimalli 2025
+T|Tour Response|||45/52/https://golfcenter.fi/fi/product/taylormade-tour-response-stripe-valkoinen/135526
+T|TP5|||59/73/https://golfcenter.fi/fi/product/taylormade-tp5-heritage-valkoinen/180526
+I|AVX|||54/59.9/https://golfcenter.fi/fi/product/titleist-2026-avx-valkoinen/192449#vuosimalli 2026
+W|Triad|||29/45/https://golfcenter.fi/fi/product/wilson-triad-25-valkoinen/137949#vuosimalli 2025
+W|Staff Model|||27/30/https://golfcenter.fi/fi/product/wilson-staff-model-25/153769#vuosimalli 2025
+I|Pro V1|||59/66.9/https://golfcenter.fi/fi/product/titleist-pro-v1-25-valkoinen/147619#vuosimalli 2025
+I|Pro V1x|||59/66.9/https://golfcenter.fi/fi/product/titleist-pro-v1x-25-valkoinen/147626#vuosimalli 2025
+I|TruFeel|||29.9/34.9/https://golfcenter.fi/fi/product/titleist-2026-trufeel-valkoinen/192462#vuosimalli 2026
+C|ERC Soft|||43.9/52/https://golfcenter.fi/fi/product/callaway-erc-soft-triple-track-25-valkoinen/160919#vuosimalli 2025
+C|Chrome Tour X|||59/64/https://golfcenter.fi/fi/product/callaway-chrome-tour-x-26-valkoinen/190765#vuosimalli 2026
+T|SpeedSoft Ink|||31.9/41/https://golfcenter.fi/fi/product/taylormade-speedsoft-ink-valkoinen/99058
+T|SpeedSoft|||28.9/38/https://golfcenter.fi/fi/product/taylormade-speedsoft-pinkki/135530
+C|Warbird|||19.9/26/https://golfcenter.fi/fi/product/callaway-warbird-2-0-valkoinen/136757
+W|Staff Model X|||39/58/https://golfcenter.fi/fi/product/wilson-staff-model-x-valkoinen/166
+S|AD333|||25.9/32/https://golfcenter.fi/fi/product/srixon-ad333-valkoinen/122734
+C|Reva|||29.9/32/https://golfcenter.fi/fi/product/callaway-reva-valkoinen/160934
+S|Q-Star Tour|||34.9/42/https://golfcenter.fi/fi/product/srixon-q-star-tour-valkoinen/122736
+S|Z-Star Divide|||29.9/59/https://golfcenter.fi/fi/product/srixon-z-star-divide-25-valkoinen/177679#vuosimalli 2025
+S|Z-Star Diamond|||29.9/59/https://golfcenter.fi/fi/product/srixon-z-star-diamond-25-keltainen/177678#vuosimalli 2025
+S|Z-Star XV|||39.9/59/https://golfcenter.fi/fi/product/srixon-z-star-xv-spinskin-valkoinen/90275
+S|Z-Star|||39.9/59/https://golfcenter.fi/fi/product/srixon-z-star-25-valkoinen/177675#vuosimalli 2025
+BS|e6 Soft|||32/39/https://golfcenter.fi/fi/product/bridgestone-e6-25-keltainen/179279#vuosimalli 2025
+BS|Tour B RXS|||34.9/59/https://golfcenter.fi/fi/product/bridgestone-tour-b-rxs-mindset-valkoinen/130892
+BS|Tour B RX|||34.9/59/https://golfcenter.fi/fi/product/bridgestone-tour-b-rx-mindset-valkoinen/180475
+I|Pro V1x RCT|||79.9//https://golfcenter.fi/fi/product/titleist-pro-v1x-25-rct-valkoinen/147629#vuosimalli 2025
+I|Pro V1 RCT|||79.9//https://golfcenter.fi/fi/product/titleist-pro-v1-25-rct-valkoinen/147622#vuosimalli 2025
+BS|e12 Straight|||35/42/https://golfcenter.fi/fi/product/bridgestone-e12-straight-valkoinen/153794
+M|RB 566|||20/27/https://golfcenter.fi/fi/product/mizuno-25-rb-566/132637#vuosimalli 2025
+S|UltiSoft|||24.9/29/https://golfcenter.fi/fi/product/srixon-ultisoft-valkoinen/120096
+BS|Lady Precept|||29/34/https://golfcenter.fi/fi/product/bridgestone-lady-precept-valkoinen/85453
+VO|XT Soft|||39/49/https://golfcenter.fi/fi/product/volvik-xt-soft-valkoinen/119343
+W|Fifty Elite|||18/25/https://golfcenter.fi/fi/product/wilson-fifty-elite-valkoinen/137948
+M|RB Max|||29.9/39/https://golfcenter.fi/fi/product/mizuno-rb-max-valkoinen/179851
+@B pa
+S|Soft Feel|||19/29/https://www.golfbrothers.eu/srixon-soft-feel-golf-balls-12-balls-yellow
+S|Soft Feel Lady|||18/29/https://www.golfbrothers.eu/srixon-soft-feel-lady-womens-golf-balls-pink
+I|Pro V1x Left Dash|||53/64.99/https://www.golfbrothers.eu/titleist-pro-v1x-left-dash-1-4-golf-balls-2026-12-balls#vuosimalli 2026
+I|Tour Soft|||35/44.99/https://www.golfbrothers.eu/titleist-tour-soft-golf-balls-2026-12-balls#vuosimalli 2026
+I|Velocity|||27/39.99/https://www.golfbrothers.eu/titleist-velocity-aim-performance-golf-balls-2026#vuosimalli 2026
+T|TP5x|||60/68/https://www.golfbrothers.eu/taylormade-tp5x-pix-2026-golf-balls-12-balls#vuosimalli 2026
+C|Chrome Soft|||46/65/https://www.golfbrothers.eu/callaway-chrome-soft-26-triple-track-golf-balls#vuosimalli 2026
+W|Duo Soft|||15.2/32/https://www.golfbrothers.eu/wilson-duo-soft-golf-balls-pink
+C|Chrome Tour|||45/65/https://www.golfbrothers.eu/callaway-chrome-tour-trutrack-golf-balls-blue-red
+C|Chrome Tour Triple Diamond|||45.05/65/https://www.golfbrothers.eu/callaway-tour-triple-diamond-golf-balls-white
+C|Supersoft|||26.09/35/https://www.golfbrothers.eu/callaway-supersoft-golf-balls-12-balls
+T|Tour Response|||45/52/https://www.golfbrothers.eu/taylormade-tour-response-stripe-2026-golf-balls-12-balls-neon-multi#vuosimalli 2026
+T|TP5|||60/68/https://www.golfbrothers.eu/taylormade-tp5-pix-golf-balls-2026#vuosimalli 2026
+I|AVX|||46/60/https://www.golfbrothers.eu/titleist-avx-golf-balls-2024-yellow#vuosimalli 2024
+W|Triad|||34.2/47/https://www.golfbrothers.eu/wilson-triad-golf-balls-2025-12-balls#vuosimalli 2025
+W|Staff Model|||44/60/https://www.golfbrothers.eu/wilson-staff-model-golf-balls-2026-12-balls#vuosimalli 2026
+I|Pro V1|||44/49/https://www.golfbrothers.eu/titleist-pro-v1-2025-golf-balls#vuosimalli 2025
+I|Pro V1x|||52/65/https://www.golfbrothers.eu/titleist-pro-v1x-2025-golf-balls-enhanced-alignment#vuosimalli 2025
+VO|Power Soft|||16.52/19.9/https://www.golfbrothers.eu/volvik-power-soft-golf-balls-green
+T|Distance+|||19.97/34/https://www.golfbrothers.eu/taylormade-distance-golf-balls-12-balls-multi-pack
+I|TruFeel|||26/34.99/https://www.golfbrothers.eu/titleist-trufeel-golf-balls-2026#vuosimalli 2026
+C|ERC Soft|||40/50/https://www.golfbrothers.eu/callaway-erc-soft-truvis-blue-golf-balls
+C|Chrome Tour X|||46/65/https://www.golfbrothers.eu/callaway-chrome-tour-x-golf-balls-2026#vuosimalli 2026
+T|SpeedSoft Ink|||35/41/https://www.golfbrothers.eu/taylormade-speedsoft-ink-golf-balls-2026-blue-red#vuosimalli 2026
+T|SpeedSoft|||26/38/https://www.golfbrothers.eu/taylormade-speedsoft-golf-balls
+S|Q-Star Ultispeed|||26/35/https://www.golfbrothers.eu/srixon-q-star-ultispeed-trackline-golf-balls-2026#vuosimalli 2026
+C|Warbird|||17/22/https://www.golfbrothers.eu/callaway-warbird-2-0-golf-balls-yellow
+W|Staff Model X|||43/63/https://www.golfbrothers.eu/wilson-staff-model-x-golf-balls-2026#vuosimalli 2026
+S|AD333|||23/32/https://www.golfbrothers.eu/srixon-ad333-2024-golf-balls#vuosimalli 2024
+C|Reva|||22.95/35/https://www.golfbrothers.eu/callaway-reva-golf-balls
+S|Z-Star XV|||38/59/https://www.golfbrothers.eu/srixon-z-star-xv-golf-balls
+BS|e6 Soft|||33/38/https://www.golfbrothers.eu/bridgestone-e6-soft-golf-balls-2025-yellow#vuosimalli 2025
+BS|Tour B XS|||63/69/https://www.golfbrothers.eu/bridgestone-tour-b-xs-golf-balls-yellow
+VO|Vivid|||36/39.9/https://www.golfbrothers.eu/volvik-vivid-golf-balls-yellow
+BS|e12 Straight|||40/46/https://www.golfbrothers.eu/bridgestone-e12-straight-mindset-golf-balls
+M|RB 566|||19.99/27/https://www.golfbrothers.eu/mizuno-rb-566-golf-balls-orange
+S|UltiSoft|||20/29/https://www.golfbrothers.eu/srixon-ultisoft-golf-balls
+M|Pro X|||36/55/https://www.golfbrothers.eu/mizuno-pro-x-golf-balls-yellow
+BS|Lady Precept|||28/32/https://www.golfbrothers.eu/bridgestone-lady-precept-womens-golf-balls-pink
+VO|XT Soft|||42/51.9/https://www.golfbrothers.eu/volvik-xt-soft-golf-balls
+M|Pro S|||42/55/https://www.golfbrothers.eu/mizuno-pro-s-golf-balls
+PI|Distance|||16.9/24.99/https://www.golfbrothers.eu/pinnacle-distance-golf-balls
+@D pa
+S|Soft Feel|||19.99//https://www.dormy.com/fi/tuotemerkit/srixon/soft-feel-gron-08026145
+S|Soft Feel Lady|||19.99//https://www.dormy.com/fi/tuotemerkit/srixon/soft-feel-lady-rosa-08026146
+I|Pro V1x Left Dash|||64.99//https://www.dormy.com/fi/tuotemerkit/titleist/pro-v1x-left-dash-aim-perf-align-white-blue-08003a0g2
+I|Tour Soft|||44.99//https://www.dormy.com/fi/tuotemerkit/titleist/tour-soft-white-08003a0f4
+I|Velocity|||39.99//https://www.dormy.com/fi/tuotemerkit/titleist/velocity-green-08003a0f8
+T|TP5x|||59//https://www.dormy.com/fi/tuotemerkit/taylormade/tp5x-stripe-white-stripe-08007a0c9
+C|Chrome Soft|||36.99//https://www.dormy.com/fi/tuotemerkit/callaway/chrome-soft-2024-white-08005a0c2#vuosimalli 2024
+W|Duo Soft|||21.99//https://www.dormy.com/fi/tuotemerkit/wilson/duo-soft-green--08006a0a8
+C|Chrome Tour|||56.99//https://www.dormy.com/fi/tuotemerkit/callaway/chrome-tour-white-08005a0e7
+C|Chrome Tour Triple Diamond|||63.99//https://www.dormy.com/fi/tuotemerkit/callaway/chrome-tour-td-white-08005a0f6
+C|Supersoft|||22.99//https://www.dormy.com/fi/tuotemerkit/callaway/supersoft-2025-white-08005a0d1#vuosimalli 2025
+T|TP5|||64.99//https://www.dormy.com/fi/tuotemerkit/taylormade/tp5-white-08007a0c4
+I|AVX|||59.99//https://www.dormy.com/fi/tuotemerkit/titleist/avx-white-08003a0g0
+W|Triad|||32.99//https://www.dormy.com/fi/tuotemerkit/wilson/triad-yellow--08006a0a9
+W|Staff Model|||44.99//https://www.dormy.com/fi/tuotemerkit/wilson/staff-model-white-08006a0b2
+I|Pro V1|||64.99//https://www.dormy.com/fi/tuotemerkit/titleist/pro-v1-white-08003a0d6
+I|Pro V1x|||64.99//https://www.dormy.com/fi/tuotemerkit/titleist/pro-v1x-white-08003a0d7
+T|Distance+|||19.99//https://www.dormy.com/fi/tuotemerkit/taylormade/distance-white-08007a0c1
+I|TruFeel|||34.99//https://www.dormy.com/fi/tuotemerkit/titleist/trufeel-white-08003a0f6
+C|Chrome Tour X|||56.99//https://www.dormy.com/fi/tuotemerkit/callaway/chrome-tour-x-white-08005a0f0
+S|Q-Star Ultispeed|||34.99//https://www.dormy.com/fi/tuotemerkit/srixon/q-star-ultispeed-trackline-white-08026153
+C|Warbird|||14.99//https://www.dormy.com/fi/tuotemerkit/callaway/warbird-20-white-08005a0d8
+W|Staff Model X|||32.99//https://www.dormy.com/fi/tuotemerkit/wilson/staff-model-x-basic-yellow-08006a0a6
+S|Q-Star Tour Divide|||36.99//https://www.dormy.com/fi/tuotemerkit/srixon/q-star-tour-divide-multi-08026152
+S|Q-Star Tour|||27.99//https://www.dormy.com/fi/tuotemerkit/srixon/q-star-tour-vit-08026130
+S|Z-Star Diamond|||42.99//https://www.dormy.com/fi/tuotemerkit/srixon/z-star-diamond-vit-08026141
+S|Z-Star XV|||42.99//https://www.dormy.com/fi/tuotemerkit/srixon/z-star-xv-vit-08026139
+S|Z-Star|||42.99//https://www.dormy.com/fi/tuotemerkit/srixon/z-star-gul-08026140
+BS|Tour B RXS|||41.99//https://www.dormy.com/fi/tuotemerkit/bridgestone/tour-b-rxs-white-08045084
+BS|Tour B RX|||41.99//https://www.dormy.com/fi/tuotemerkit/bridgestone/tour-b-rx-white-08045083
+BS|Tour B X|||41.99//https://www.dormy.com/fi/tuotemerkit/bridgestone/tour-b-x-white-08045085
+BS|Tour B XS|||41.99//https://www.dormy.com/fi/tuotemerkit/bridgestone/tour-b-xs-white-08045087
+I|Pro V1x RCT|||49.99//https://www.dormy.com/fi/tuotemerkit/titleist/pro-v1x-wht-rct-white-08003a0d9
+I|Pro V1 RCT|||49.99//https://www.dormy.com/fi/tuotemerkit/titleist/pro-v1-rct-white-08003a0d8
+BS|e12 Straight|||29.99//https://www.dormy.com/fi/tuotemerkit/bridgestone/e12-straight-white-08045077
+S|UltiSoft|||21.99//https://www.dormy.com/fi/tuotemerkit/srixon/ultisoft-vit-08026144
+C|Hex Diablo|||17.99//https://www.dormy.com/fi/tuotemerkit/callaway/hex-diablo-white-08005a0e3
+T|Rocketballz|||17.99//https://www.dormy.com/fi/tuotemerkit/taylormade/rocketballz-white-08007a0d7
+BS|e12 HiLaunch|||29.99//https://www.dormy.com/fi/tuotemerkit/bridgestone/e12-hilaunch-white-08045078
+BS|e12 Speed|||24.99//https://www.dormy.com/fi/tuotemerkit/bridgestone/e12-speed-white-08045079
+@U pa
+S|Soft Feel|||26.99//https://www.clubhousegolf.co.uk/acatalog/Srixon-Soft-Feel-Golf-Balls-White.html
+I|Pro V1x Left Dash|||50.99//https://www.clubhousegolf.co.uk/acatalog/Titleist-Pro-V1x-Left-Dash-Golf-Balls-White.html
+I|Tour Soft|||37.99//https://www.clubhousegolf.co.uk/acatalog/Titleist-Tour-Soft-Golf-Balls-White.html
+I|Velocity|||31.99//https://www.clubhousegolf.co.uk/acatalog/Titleist-Velocity-Golf-Balls-White.html
+T|TP5x|||55.99//https://www.clubhousegolf.co.uk/acatalog/TaylorMade-TP5x-Golf-Balls-White.html
+W|Duo Soft|||18.49//https://www.clubhousegolf.co.uk/acatalog/Wilson-Duo-Soft-Golf-Balls-White.html
+C|Chrome Tour Triple Diamond|||51.99//https://www.clubhousegolf.co.uk/acatalog/Callaway-Chrome-Tour-Triple-Diamond-Golf-Balls-White.html
+C|Supersoft|||28.99//https://www.clubhousegolf.co.uk/acatalog/Callaway-Supersoft-Golf-Balls-White.html
+T|Tour Response|||43.99//https://www.clubhousegolf.co.uk/acatalog/TaylorMade-Tour-Response-Stripe-Golf-Balls-White-Multi.html
+T|TP5|||49.99//https://www.clubhousegolf.co.uk/acatalog/TaylorMade-2025-TP5-Stripe-Golf-Balls-White.html#vuosimalli 2025
+I|AVX|||49.99//https://www.clubhousegolf.co.uk/acatalog/Titleist-AVX-Golf-Balls-White.html
+W|Staff Model|||51.99//https://www.clubhousegolf.co.uk/acatalog/Wilson-Staff-Model-Golf-Balls-White.html
+VI|Pro Plus|||49.99//https://www.clubhousegolf.co.uk/acatalog/Vice-Pro-Plus-Golf-Balls-White.html
+I|Pro V1x|||50.99//https://www.clubhousegolf.co.uk/acatalog/Titleist-Pro-V1x-Golf-Balls-White.html
+I|TruFeel|||28.99//https://www.clubhousegolf.co.uk/acatalog/Titleist-TruFeel-Golf-Balls-White.html
+C|Chrome Tour X|||51.99//https://www.clubhousegolf.co.uk/acatalog/Callaway-2026-Chrome-Tour-X-Golf-Balls-White.html
+T|SpeedSoft Ink|||26.99//https://www.clubhousegolf.co.uk/acatalog/TaylorMade-SpeedSoft-Ink-Golf-Balls-White-Purple-Teal.html
+T|SpeedSoft|||27.99//https://www.clubhousegolf.co.uk/acatalog/TaylorMade-SpeedSoft-Golf-Balls-White.html
+S|Q-Star Ultispeed|||28.99//https://www.clubhousegolf.co.uk/acatalog/Srixon-Q-Star-Ultispeed-Trackline-Golf-Balls-White-Red.html
+W|Staff Model X|||28.99//https://www.clubhousegolf.co.uk/acatalog/Wilson-2024-Staff-Model-X-Golf-Balls-White.html#vuosimalli 2024
+S|AD333|||26.99//https://www.clubhousegolf.co.uk/acatalog/Srixon-AD333-Golf-Balls-White.html
+C|Reva|||28.99//https://www.clubhousegolf.co.uk/acatalog/Callaway-Ladies-Reva-Golf-Balls-White.html
+S|Q-Star Tour Divide|||36.99//https://www.clubhousegolf.co.uk/acatalog/Srixon-Q-Star-Tour-Divide-Golf-Balls-White-Lime-Green.html
+S|Q-Star Tour|||28.99//https://www.clubhousegolf.co.uk/acatalog/Srixon-2025-Q-Star-Tour-Golf-Balls-White.html
+S|Z-Star Diamond|||44.99//https://www.clubhousegolf.co.uk/acatalog/Srixon-2025-Z-Star-Diamond-Golf-Balls-White.html
+S|Z-Star|||44.99//https://www.clubhousegolf.co.uk/acatalog/Srixon-2025-Z-Star-Golf-Balls-White.html
+BS|Tour B RXS|||34.99//https://www.clubhousegolf.co.uk/acatalog/Bridgestone-Tour-B-RXS-Mindset-Golf-Balls-White.html#vuosimalli 2025
+BS|Tour B RX|||28.99//https://www.clubhousegolf.co.uk/acatalog/Bridgestone-2023-Tour-B-RX-Golf-Balls-White.html#vuosimalli 2023
+BS|Tour B X|||34.99//https://www.clubhousegolf.co.uk/acatalog/Bridgestone-2025-Tour-B-X-Golf-Balls-Yellow.html#vuosimalli 2025
+BS|Tour B XS|||34.99//https://www.clubhousegolf.co.uk/acatalog/Bridgestone-Tour-B-XS-Mindset-Golf-Balls-White.html#vuosimalli 2025
+M|RB Max|||20.99//https://www.clubhousegolf.co.uk/acatalog/Mizuno-RB-MAX-Golf-Balls-White.html
+BS|e12 HiLaunch|||22.99//https://www.clubhousegolf.co.uk/acatalog/Bridgestone-e12-HiLaunch-Mindset-Golf-Balls-White.html
+C|Hex Bite Soft|||22.99//https://www.clubhousegolf.co.uk/acatalog/Callaway-Hex-Bite-Soft-Golf-Balls-White.html
+@L pa
+S|Soft Feel Lady|||31.9//https://golflifeshop.eu/product/srixon-soft-feel-lady-pink-dozen/
+T|TP5x|||67.6//https://golflifeshop.eu/product/taylormade-tp5x-dozen/
+C|Chrome Soft|||63.9//https://golflifeshop.eu/product/callaway-chrome-soft-dozen/
+C|Chrome Tour|||63.9//https://golflifeshop.eu/product/callaway-chrome-tour-dozen/
+C|Supersoft|||42.9//https://golflifeshop.eu/product/callaway-supersoft-distressed-teal-dozen/
+T|Tour Response|||55.6//https://golflifeshop.eu/product/taylormade-tour-response-dozen/
+T|TP5|||67.6//https://golflifeshop.eu/product/taylormade-tp5-dozen/
+I|Pro V1|||55.2//https://golflifeshop.eu/product/titleist-prov1-dz/
+VI|Drive|||26.9//https://golflifeshop.eu/product/vice-drive-dozen/
+VI|Pro Plus|||49.9//https://golflifeshop.eu/product/vice-pro-plus-dozen/
+T|Distance+|||35.6//https://golflifeshop.eu/product/taylormade-distance-dozen/
+VI|Pro|||59.9//https://golflifeshop.eu/product/vice-pro-tan-dozen/
+C|ERC Soft|||55.9//https://golflifeshop.eu/product/callaway-erc-soft-dozen/
+T|SpeedSoft Ink|||43.6//https://golflifeshop.eu/product/taylormade-speedsoft-ink-pink-dozen/
+T|SpeedSoft|||39.6//https://golflifeshop.eu/product/taylormade-speedsoft-hi-vis-pink-dozen/
+S|Q-Star Ultispeed|||39.6//https://golflifeshop.eu/product/srixon-q-star-ultispeed-dozen/
+S|AD333|||35.6//https://golflifeshop.eu/product/srixon-ad333-dozen/
+S|Q-Star Tour Divide|||47.6//https://golflifeshop.eu/product/srixon-q-star-tour-divide-dozen/
+S|Q-Star Tour|||47.6//https://golflifeshop.eu/product/srixon-q-star-tour-dozen/
+S|Z-Star Divide|||63.6//https://golflifeshop.eu/product/srixon-z-star-divide-dozen/
+S|Z-Star Diamond|||63.6//https://golflifeshop.eu/product/srixon-z-star-diamond-dozen/
+S|Z-Star XV|||63.6//https://golflifeshop.eu/product/srixon-z-star-xv-dozen/
+S|Z-Star|||63.6//https://golflifeshop.eu/product/srixon-z-star-dozen/
+BS|e6 Soft|||31.6//https://golflifeshop.eu/product/bridgestone-e6-soft-dozen/
+BS|Tour B RXS|||59.6//https://golflifeshop.eu/product/bridgestone-tour-b-rxs-mindset-dozen/
+BS|Tour B RX|||59.6//https://golflifeshop.eu/product/bridgestone-tour-b-rx-dozen/
+BS|Tour B X|||59.6//https://golflifeshop.eu/product/bridgestone-tour-b-x-dozen/
+VO|Vimat|||23.6//https://golflifeshop.eu/product/volvik-vimat-yellow-dozen/
+VO|Vivid|||47.6//https://golflifeshop.eu/product/volvik-vivid-black-dozen/
+VI|Tour|||34.9//https://golflifeshop.eu/product/vice-tour-dozen/
+VI|Pro Air|||55.6//https://golflifeshop.eu/product/vice-pro-air-cotton-candy-dozen/
+BS|e12 Straight|||39.6//https://golflifeshop.eu/product/bridgestone-e12-straight-distance-dozen/
+@E pa
+S|Soft Feel Lady|||19.99//https://www.all4golf.com/fi/srixon-golfpallot-soft-feel-lady-12-kpl-n-pakkaus-valkoinen-5111485
+I|Tour Soft|||31.99//https://www.all4golf.com/fi/titleist-golfpallot-tour-soft-12-kpl-n-pakkaus-keltainen-5076524
+I|Velocity|||23.99//https://www.all4golf.com/fi/titleist-golfpallot-velocity-12-kpl-n-pakkaus-valkoinen-5076536
+T|TP5x|||59.99//https://www.all4golf.com/fi/taylormade-golfpallot-tp5x-pix-12-kpl-n-pakkaus-valkoinen-5132114
+C|Chrome Soft|||57.99//https://www.all4golf.com/fi/callaway-golfpallot-chrome-soft-triple-track-2026-12-kpl-n-pakkaus-valkoinen-5138973#vuosimalli 2026
+W|Duo Soft|||19.99//https://www.all4golf.com/fi/wilson-golfpallot-duo-soft-12-kpl-n-pakkaus-keltainen-5107711
+C|Supersoft|||29.99//https://www.all4golf.com/fi/callaway-golfpallot-supersoft-splatter-360-12-kpl-n-pakkaus-punainen-5108124
+T|Tour Response|||44.99//https://www.all4golf.com/fi/taylormade-golfpallot-tour-response-stripe-12-kpl-n-pakkaus-sininen-5132122
+T|TP5|||54.99//https://www.all4golf.com/fi/taylormade-golfpallot-tp5-12-kpl-n-pakkaus-keltainen-5132111
+I|AVX|||36.99//https://www.all4golf.com/fi/titleist-golfpallot-avx-12-kpl-n-pakkaus-keltainen-5076522
+I|Pro V1|||49.99//https://www.all4golf.com/fi/titleist-golfpallot-pro-v1-2025-12-kpl-n-pakkaus-keltainen-5106427#vuosimalli 2025
+I|Pro V1x|||44.99//https://www.all4golf.com/fi/titleist-pro-v1x-2023-golfpallot-12-kpl-n-pakkaus-keltainen-5041674#vuosimalli 2023
+T|Distance+|||18.99//https://www.all4golf.com/fi/taylormade-golfpallot-distance-plus-2025-12-kpl-n-pakkaus-vaerikaes-5092950#vuosimalli 2025
+I|TruFeel|||25.99//https://www.all4golf.com/fi/titleist-golfpallot-trufeel-2026-12-kpl-n-pakkaus-valkoinen-5131911#vuosimalli 2026
+C|ERC Soft|||44.99//https://www.all4golf.com/fi/callaway-golfpallot-erc-soft-triple-track-12-kpl-n-pakkaus-valkoinen-5108112
+T|SpeedSoft Ink|||34.99//https://www.all4golf.com/fi/taylormade-golfpallot-speedsoft-ink-12-kpl-n-pakkaus-keltainen-sininen-5132126
+T|SpeedSoft|||25.99//https://www.all4golf.com/fi/taylormade-golfpallot-speedsoft-12-kpl-n-pakkaus-vaaleanpunainen-5093023
+C|Warbird|||17.99//https://www.all4golf.com/fi/callaway-golfpallot-warbird-2-0-12-kpl-n-pakkaus-valkoinen-5082859
+BS|Tour B RX|||49.99//https://www.all4golf.com/fi/bridgestone-tour-b-rx-golfpallot-12-kpl-n-pakkaus-valkoinen-5153321
+M|RB 566|||19.99//https://www.all4golf.com/fi/mizuno-golfpallot-rb-566-12-kpl-n-pakkaus-valkoinen-5110105
+W|Fifty Elite|||16.99//https://www.all4golf.com/fi/wilson-golfpallot-fifty-elite-12-kpl-n-pakkaus-keltainen-5049994
+M|S332|||15.99//https://www.all4golf.com/fi/mizuno-s332-golfpallot-12-kpl-n-pakkaus-valkoinen-5140605
+@P pa
+I|Velocity|||20/39.9/https://golfplus.fi/tuote/titleist-velocity-a2024-golfpallot/#vuosimalli 2024
+W|Duo Soft|||19/30/https://golfplus.fi/tuote/wilson-duo-soft-golfpallot/
+C|Chrome Tour|||64//https://golfplus.fi/tuote/callaway-chrome-tour-triple-track-golfpallot/
+I|AVX|||59.9//https://golfplus.fi/tuote/titleist-avx-aim-360-a2026-golfpallot/#vuosimalli 2026
+W|Staff Model|||60//https://golfplus.fi/tuote/wilson-staff-model-a2026-golfpallot/#vuosimalli 2026
+I|Pro V1|||65.9//https://golfplus.fi/tuote/titleist-pro-v1-enhanced-alignment-a2025-golfpallot/#vuosimalli 2025
+I|Pro V1x|||65.9//https://golfplus.fi/tuote/titleist-pro-v1x-enhanced-alignment-a2025-golfpallot/#vuosimalli 2025
+T|Distance+|||20/28/https://golfplus.fi/tuote/taylormade-distance-golfpallot/
+I|TruFeel|||25/34.9/https://golfplus.fi/tuote/titleist-trufeel-aim-360-a2026-golfpallot/#vuosimalli 2026
+C|ERC Soft|||52//https://golfplus.fi/tuote/callaway-erc-soft-triple-track-golfpallot/
+C|Chrome Tour X|||64//https://golfplus.fi/tuote/callaway-chrome-tour-x-golfpallot/
+T|SpeedSoft|||25/38/https://golfplus.fi/tuote/taylormade-speedsoft-golfpallot/
+W|Staff Model X|||60//https://golfplus.fi/tuote/wilson-staff-model-x-a2026-golfpallot/#vuosimalli 2026
+I|Pro V1x RCT|||79//https://golfplus.fi/tuote/titleist-pro-v1x-rct-a2025-golfpallot/#vuosimalli 2025
+I|Pro V1 RCT|||79//https://golfplus.fi/tuote/titleist-pro-v1-rct-a2025-golfpallot/#vuosimalli 2025`;
 // Mallit, joille ei löytynyt hintaa seuratuista listauksista
 const OLD={dr:'T:Stealth 22,Stealth Plus 22,Stealth HD 22,Stealth 2 23,Stealth 2 Plus 23,Stealth 2 HD 23,Qi10 LS 24,Qi35 LS 25;C:Rogue ST Max 22,Rogue ST Max D 22,Paradym 23,Paradym X 23,Paradym Triple Diamond 23,Paradym Ai Smoke Max D 24,Elyte 25,Elyte X 25;I:TSR1 23,TSR2 22,TSR3 22,TSR4 22,GT3 24;P:G430 SFT 23,G430 LST 23;O:LTDx 22,LTDx LS 22,LTDx Max 22,Aerojet 23,Aerojet LS 23,Aerojet Max 23,Darkspeed Max 24,DS-Adapt X 25,DS-Adapt LS 25,DS-Adapt Max-K 25;M:ST-X 220 22,ST-Z 220 22,ST-X 230 23,ST-Z 230 23,ST-Max 230 24,ST-G 440 24;S:ZX5 Mk II 23,ZX7 Mk II 23,ZX5 LS Mk II 23,ZXi LS 25;V:Launcher XL2 24,HiBore XL 25;W:Dynapwr Titanium 23,Dynapwr Carbon 23;X:0311 GEN6 23',
 fw:'T:Stealth 22,Stealth 2 23,Qi10 Max 24;C:Rogue ST Max 22,Paradym 23,Elyte X 25;I:TSR1 23,TSR2 22,TSR3 22;P:G430 SFT 23,G430 LST 23;O:LTDx 22,DS-Adapt X 25;M:ST-X 220 22,ST-Z 230 23;S:ZX Mk II 23;V:Launcher XL2 24;W:Dynapwr 23;X:0311 GEN6 23,0311 Black Ops 24',
@@ -6008,7 +6373,315 @@ VC|SC200 Plus|-
 PR|Launch Monitor|-
 VC|SC300i|-
 SQ|Square Golf|?
-SQ|Omni|?`;
+SQ|Omni|?
+@A pa
+S|Soft Feel|?
+S|Soft Feel Lady|?
+I|Pro V1x Left Dash|?
+I|Tour Soft|?
+I|Velocity|?
+T|TP5x|?
+C|Chrome Soft|?
+W|Duo Soft|?
+C|Chrome Tour|?
+C|Chrome Tour Triple Diamond|?
+C|Supersoft|?
+T|Tour Response|?
+T|TP5|?
+I|AVX|?
+W|Triad|?
+W|Staff Model|?
+I|Pro V1|?
+VI|Drive|?
+VI|Pro Plus|?
+I|Pro V1x|?
+VO|Power Soft|?
+T|Distance+|?
+VI|Pro|?
+I|TruFeel|?
+C|ERC Soft|?
+C|Chrome Tour X|?
+T|SpeedSoft Ink|?
+T|SpeedSoft|?
+@H pa
+S|Soft Feel|?
+S|Soft Feel Lady|?
+I|Pro V1x Left Dash|?
+I|Tour Soft|?
+I|Velocity|?
+T|TP5x|?
+C|Chrome Soft|?
+C|Chrome Tour|?
+C|Supersoft|-
+T|Tour Response|?
+T|TP5|?
+I|AVX|?
+W|Staff Model|?
+T|Distance+|?
+I|TruFeel|?
+C|Chrome Tour X|?
+T|SpeedSoft|?
+S|Q-Star Ultispeed|?
+C|Warbird|?
+W|Staff Model X|?
+S|AD333|?
+C|Reva|?
+S|Q-Star Tour Divide|?
+S|Q-Star Tour|?
+S|Distance|?
+S|Z-Star Divide|?
+S|Z-Star Diamond|?
+S|Z-Star XV|?
+S|Z-Star|?
+@R pa
+S|Soft Feel|?
+S|Soft Feel Lady|?
+I|Tour Soft|?
+T|TP5x|?
+C|Chrome Soft|?
+W|Duo Soft|?
+C|Chrome Tour|?
+C|Chrome Tour Triple Diamond|?
+C|Supersoft|?
+T|Tour Response|?
+I|AVX|?
+W|Triad|?
+W|Staff Model|?
+I|Pro V1|?
+I|Pro V1x|?
+I|TruFeel|?
+C|Chrome Tour X|?
+T|SpeedSoft|?
+S|Q-Star Ultispeed|?
+W|Staff Model X|?
+S|Q-Star Tour Divide|?
+S|Q-Star Tour|?
+S|Z-Star Divide|?
+S|Z-Star XV|?
+S|Z-Star|?
+BS|e9 Long Drive|?
+BS|e6 Soft|?
+BS|e12|?
+BS|Tour B RXS|?
+BS|Tour B RX|?
+BS|Tour B X|?
+BS|Tour B XS|?
+I|Pro V1x RCT|?
+@N pa
+S|Soft Feel|?
+S|Soft Feel Lady|?
+I|Pro V1x Left Dash|?
+I|Tour Soft|?
+I|Velocity|?
+T|TP5x|?
+C|Chrome Soft|?
+W|Duo Soft|?
+C|Chrome Tour|?
+C|Supersoft|?
+T|Tour Response|?
+T|TP5|?
+I|AVX|?
+W|Triad|?
+W|Staff Model|?
+I|Pro V1|?
+I|Pro V1x|?
+T|Distance+|?
+C|ERC Soft|?
+C|Chrome Tour X|?
+T|SpeedSoft Ink|?
+T|SpeedSoft|?
+W|Staff Model X|?
+S|AD333|?
+C|Reva|?
+S|Q-Star Tour Divide|?
+S|Distance|?
+S|Z-Star Divide|?
+S|Z-Star Diamond|?
+S|Z-Star XV|?
+S|Z-Star|?
+BS|Tour B RXS|?
+BS|Tour B X|?
+M|RB 566|?
+S|UltiSoft|?
+M|Pro X|?
+@G pa
+S|Soft Feel|?
+S|Soft Feel Lady|?
+I|Pro V1x Left Dash|?
+I|Tour Soft|?
+I|Velocity|?
+T|TP5x|?
+C|Chrome Soft|?
+W|Duo Soft|?
+C|Chrome Tour|?
+C|Chrome Tour Triple Diamond|-
+C|Supersoft|?
+T|Tour Response|?
+T|TP5|?
+I|AVX|?
+W|Triad|?
+W|Staff Model|?
+I|Pro V1|?
+I|Pro V1x|?
+I|TruFeel|-
+C|ERC Soft|?
+C|Chrome Tour X|?
+T|SpeedSoft Ink|-
+T|SpeedSoft|?
+C|Warbird|?
+W|Staff Model X|?
+S|AD333|?
+C|Reva|?
+S|Q-Star Tour|?
+S|Z-Star Divide|?
+S|Z-Star Diamond|?
+S|Z-Star XV|?
+S|Z-Star|?
+BS|e6 Soft|-
+BS|Tour B RXS|-
+BS|Tour B RX|?
+I|Pro V1x RCT|?
+I|Pro V1 RCT|?
+BS|e12 Straight|-
+M|RB 566|?
+S|UltiSoft|-
+BS|Lady Precept|?
+VO|XT Soft|?
+W|Fifty Elite|?
+M|RB Max|?
+@B pa
+S|Soft Feel|?
+S|Soft Feel Lady|?
+I|Pro V1x Left Dash|?
+I|Tour Soft|?
+I|Velocity|?
+T|TP5x|?
+C|Chrome Soft|?
+W|Duo Soft|?
+C|Chrome Tour|?
+C|Chrome Tour Triple Diamond|?
+C|Supersoft|?
+T|Tour Response|?
+T|TP5|?
+I|AVX|?
+W|Triad|?
+W|Staff Model|?
+I|Pro V1|-
+I|Pro V1x|?
+VO|Power Soft|-
+T|Distance+|?
+I|TruFeel|?
+C|ERC Soft|?
+C|Chrome Tour X|-
+T|SpeedSoft Ink|?
+T|SpeedSoft|-
+S|Q-Star Ultispeed|?
+C|Warbird|?
+W|Staff Model X|?
+S|AD333|?
+C|Reva|?
+S|Z-Star XV|?
+BS|e6 Soft|?
+BS|Tour B XS|?
+VO|Vivid|?
+BS|e12 Straight|?
+M|RB 566|?
+S|UltiSoft|?
+M|Pro X|-
+BS|Lady Precept|?
+VO|XT Soft|-
+M|Pro S|?
+PI|Distance|?
+@D pa
+S|Soft Feel|?
+S|Soft Feel Lady|?
+I|Pro V1x Left Dash|-
+I|Tour Soft|-
+I|Velocity|-
+T|TP5x|-
+C|Chrome Soft|?
+W|Duo Soft|?
+C|Chrome Tour|?
+C|Chrome Tour Triple Diamond|?
+C|Supersoft|?
+T|TP5|?
+I|AVX|-
+W|Triad|-
+W|Staff Model|?
+I|Pro V1|?
+I|Pro V1x|-
+T|Distance+|?
+I|TruFeel|-
+C|Chrome Tour X|?
+S|Q-Star Ultispeed|?
+C|Warbird|?
+W|Staff Model X|?
+S|Q-Star Tour Divide|?
+S|Q-Star Tour|-
+S|Z-Star Diamond|?
+S|Z-Star XV|?
+S|Z-Star|?
+BS|Tour B RXS|?
+BS|Tour B RX|-
+BS|Tour B X|-
+BS|Tour B XS|?
+I|Pro V1x RCT|?
+I|Pro V1 RCT|?
+BS|e12 Straight|-
+S|UltiSoft|?
+C|Hex Diablo|?
+T|Rocketballz|?
+BS|e12 HiLaunch|?
+BS|e12 Speed|?
+@L pa
+S|Soft Feel Lady|?
+T|TP5x|?
+C|Chrome Soft|?
+C|Chrome Tour|?
+C|Supersoft|?
+T|Tour Response|?
+T|TP5|?
+I|Pro V1|-
+VI|Drive|?
+VI|Pro Plus|?
+T|Distance+|?
+VI|Pro|-
+C|ERC Soft|-
+T|SpeedSoft Ink|?
+T|SpeedSoft|?
+S|Q-Star Ultispeed|?
+S|AD333|?
+S|Q-Star Tour Divide|?
+S|Q-Star Tour|?
+S|Z-Star Divide|?
+S|Z-Star Diamond|?
+S|Z-Star XV|?
+S|Z-Star|?
+BS|e6 Soft|?
+BS|Tour B RXS|?
+BS|Tour B RX|?
+BS|Tour B X|?
+VO|Vimat|?
+VO|Vivid|?
+VI|Tour|?
+VI|Pro Air|?
+BS|e12 Straight|?
+@P pa
+I|Velocity|?
+W|Duo Soft|?
+C|Chrome Tour|-
+I|AVX|-
+W|Staff Model|?
+I|Pro V1|-
+I|Pro V1x|-
+T|Distance+|?
+I|TruFeel|?
+C|ERC Soft|-
+C|Chrome Tour X|-
+T|SpeedSoft|?
+W|Staff Model X|?
+I|Pro V1x RCT|-
+I|Pro V1 RCT|?`;
 {let s,c;for(const l of STOCK.split('\n')){if(l[0]=='@'){[s,c]=l.slice(1).split(' ');continue}
  const[b,n,t]=l.split('|'),m=ALL.find(z=>z.c==c&&z.b==b&&z.n==n);if(!m)continue;const os=m.offs.filter(o=>o.s==s),sep=os.some(o=>o.h=='L');
  const v=t=='-'?[]:t.split(' ').map(x=>{const[,h,lo,f,x1]=x.match(/^([RL?])([\d.]*)([LARSX]?)(!?)$/);return{h,lo,f,full:!!x1}});
@@ -6077,7 +6750,7 @@ function list(skip){
  return r}
 const top0=x=>x.o.filter(o=>rk(o)==rk(x.o[0])),bp=x=>Math.max(0,...top0(x).map(pct));
 const cmp={t:(a,b)=>cmp.p(a,b),p:(a,b)=>rk(a.o[0])-rk(b.o[0])||(a.o[0]?val(a.o[0]):1e9)-(b.o[0]?val(b.o[0]):1e9)||rk0(a.o[0])-rk0(b.o[0]),d:(a,b)=>rk(a.o[0])-rk(b.o[0])||bp(b)-bp(a),y:(a,b)=>b.m.y-a.m.y||cmp.p(a,b),n:(a,b)=>(BR[a.m.b]+a.m.n).localeCompare(BR[b.m.b]+b.m.n,'fi',{numeric:true})};
-const meta=m=>[m.y,m.c=='pa'?'12 palloa':LAI.includes(m.c)?'':m.w?'Naiset':'Miehet'].filter(Boolean).join(', ');
+const meta=m=>[m.y,m.c=='pa'?'12 palloa, väri ja kuviointi voivat vaihdella':LAI.includes(m.c)?'':m.w?'Naiset':'Miehet'].filter(Boolean).join(', ');
 const ship=o=>{const k=frt(o);return k==null?'Toimituskulut: tarkista kassalta':'Toimituskulut alk. '+eur(k)+(S.sort=='t'?'</small><small class="sh"><b>'+eur(o.p+k)+'</b> sis. toimituskulut':'')};
 const price=o=>`${o.o>o.p?`<s>${eur(o.o)}</s>`:''}${eur(o.p)}<small class="sh">${ship(o)}</small><small class="sh">Tarkistettu ${chk(o.s,o.g)}</small>`;
 const LKS={};{const sl=s=>s.toLowerCase().replace(/½/g,' 1-2 ').normalize('NFD').replace(/[\u0300-\u036f']/g,'').replace(/\+/g,'-plus').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''),n={};
@@ -6202,7 +6875,8 @@ Vertaa palloja|Jämför bollar|Compare balls
 Mailat|Klubbor|Clubs
 Muut välineet|Övrig utrustning|Other equipment
 Pallot|Bollar|Balls
-12 palloa|12 bollar|12 balls
+12 palloa, väri ja kuviointi voivat vaihdella|12 bollar, färg och mönster kan variera|12 balls, colour and alignment marks may vary
+vuosimalli|årsmodell|model year
 Suurimmat hinnanlaskut|Största prissänkningarna|Biggest price drops
 Viimeisen 7 päivän aikana.|Under de senaste 7 dagarna.|In the last 7 days.
 Etäisyysmittarit|Avståndsmätare|Rangefinders
