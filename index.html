@@ -133,7 +133,7 @@ input[type=range]{width:100%;height:44px;accent-color:light-dark(#0e4a33,#8fd6ae
 .p .sh{display:block;font-size:12.5px;font-weight:450;font-stretch:100%;line-height:1.35;color:var(--mut)}
 .p s{font-size:14px;font-weight:450;color:var(--mut);margin-inline-end:7px}
 .off small{color:var(--mut);font-size:13.5px}.off .st{grid-column:1/-1;color:var(--link);font-weight:550}.off .st.no{color:var(--mut)}
-.off .pc{color:var(--sale);font-weight:650;font-size:14px;text-align:end}
+.off .pc{color:var(--sale);font-weight:650;font-size:14px;text-align:end}.off .pc.big{font-size:26px;font-weight:800;font-stretch:108%;line-height:1.1}
 .tag{display:inline-block;background:var(--ball);color:#10231a;font-weight:750;font-size:13px;border-radius:6px;padding:2px 8px;margin-inline-start:8px}
 .save{margin:auto 0 0;background:var(--soft);border-radius:10px;padding:8px 12px;font-size:14.5px}
 .chip:disabled{opacity:.4;cursor:default}.shop{margin-bottom:34px}.shop>h3{font-size:22px;padding-bottom:10px}.shop>h3 small{font-size:15px;font-weight:450;color:var(--mut);font-stretch:100%}
@@ -5179,6 +5179,12 @@ S|ZX Mk II Utility|R23R R23S`;
  const[b,n,t]=l.split('|'),m=ALL.find(z=>z.c==c&&z.b==b&&z.n==n);if(!m)continue;const os=m.offs.filter(o=>o.s==s),sep=os.some(o=>o.h=='L');
  const v=t=='-'?[]:t.split(' ').map(x=>{const[,h,lo,f,x1]=x.match(/^([RL?])([\d.]*)([LARSX]?)(!?)$/);return{h,lo,f,full:!!x1}});
  for(const o of os)o.v=sep?v.filter(x=>x.h=='?'||(x.h=='L')==(o.h=='L')):v}}
+// Yöllinen hintahaku (hae_hinnat.py) täyttää tämän julkisella sivulla: h = {kauppa:{tuote:[hinta, ovh, saatavilla, epävarma]}}, t = {kauppa:päivä}
+/*AUTO*/const AUTO={"t":{},"h":{}};/*LOPPU*/
+for(const m of AUTO.h?ALL:[])for(const o of m.offs){const k=AUTO.h[o.s];if(!k)continue;const a=k[decodeURIComponent(o.u.split('/products/')[1]||'')+(o.h=='L'?'#L':'')];if(!a)continue;
+ o.p=a[0];o.o=a[1];if(!a[2])o.v=[];else if(o.v&&!o.v.length)o.v=[{h:o.h=='L'?'L':'?',lo:'',f:'',full:false}];if(a[3])o.note+=(o.note?', ':'')+'hinta tarkistettava'}
+// Päivä, jolloin kaupan hinnat on viimeksi tarkistettu. Automaattisen haun päivä menee edelle.
+const CHK={L:'1.1.2027',R:'1.1.2027',P:'1.1.2027'},chk=s=>(AUTO.t||{})[s]||CHK[s]||'31.12.2026';
 const dg=v=>String(v).replace('.',',')+'°',LC={};for(const c in CT)LC[c]=[...new Set(ALL.filter(m=>m.c==c).flatMap(m=>m.offs.flatMap(o=>(o.v||[]).map(x=>+x.lo).filter(Boolean))))].sort((a,b)=>a-b).map(v=>[String(v),dg(v)]);
 const OPT={loft:[],hand:[['R','Oikea'],['L','Vasen']],flex:[['L','Lady'],['A','Light/Senior'],['R','Regular'],['S','Stiff'],['X','X-Stiff']],who:[['m','Miehet'],['w','Naiset']],lvl:[['e','Anteeksiantava'],['y','Yleismalli'],['t','Kilpapelaaja']],mat:[['s','Teräs'],['g','Grafiitti']],yr:[2026,2025,2024,2023,2022].map(y=>[String(y),String(y)]),shop:Object.entries(SH).map(([k,v])=>[k,v[0]]),mk:Object.entries(BR)};
 const ICON={
@@ -5234,10 +5240,10 @@ const top0=x=>x.o.filter(o=>rk(o)==rk(x.o[0])),bp=x=>Math.max(0,...top0(x).map(p
 const cmp={t:(a,b)=>cmp.p(a,b),p:(a,b)=>rk(a.o[0])-rk(b.o[0])||(a.o[0]?val(a.o[0]):1e9)-(b.o[0]?val(b.o[0]):1e9)||rk0(a.o[0])-rk0(b.o[0]),d:(a,b)=>rk(a.o[0])-rk(b.o[0])||bp(b)-bp(a),y:(a,b)=>b.m.y-a.m.y||cmp.p(a,b),n:(a,b)=>(BR[a.m.b]+a.m.n).localeCompare(BR[b.m.b]+b.m.n,'fi',{numeric:true})};
 const meta=m=>[m.y,m.w?'Naiset':'Miehet'].filter(Boolean).join(', ');
 const ship=o=>{const k=frt(o);return k==null?'Toimituskulut: tarkista kassalta':'Toimituskulut alk. '+eur(k)+(S.sort=='t'?'</small><small class="sh"><b>'+eur(o.p+k)+'</b> sis. toimituskulut':'')};
-const price=o=>`${o.o>o.p?`<s>${eur(o.o)}</s>`:''}${eur(o.p)}<small class="sh">${ship(o)}</small>`;
+const price=o=>`${o.o>o.p?`<s>${eur(o.o)}</s>`:''}${eur(o.p)}<small class="sh">${ship(o)}</small><small class="sh">Tarkistettu ${chk(o.s)}</small>`;
 function card({m,o},best){
  const ok=top0({o}),sure=o[0]&&rk0(o[0])<2,gap=ok.length>1?val(ok.at(-1))-val(o[0]):0,vi=o.findIndex(vrm),ch=vi>0&&val(o[vi])>val(o[0])?vi:-1;
- return`<article class="card${best?' best':''}"><header>${ic(m.c)}<div><h3>${BR[m.b]} ${m.n}</h3><p class="meta">${meta(m)}</p></div></header>${o.length?`<ul class="off">${o.map((x,i)=>`<li><span><a href="${x.u}" target="_blank" rel="noopener">${SH[x.s][0]}</a>${i==0&&sure&&(best||o.length>1&&o.slice(1).some(y=>val(y)>val(o[0]))&&!ok.slice(1).some(y=>val(y)<=val(o[0])))?`<span class="tag">${best?'Halvin kaikista':'Halvin'}</span>`:i==ch?'<span class="tag">Halvin varmistettu</span>':''}</span><span class="p">${price(x)}</span><small>${[SH[x.s][2],x.vs?x.note.replace(/,? ?alkaen/,''):x.note,x.deep?'':'linkki kaupan listaukseen'].filter(Boolean).join(', ')}</small>${pct(x)?`<span class="pc">−${pct(x)} %</span>`:'<span></span>'}<small class="st${x.vs?'':' no'}">${stock(x)}</small></li>`).join('')}</ul>`:`<ul class="off"><li><small>Ei hintaa seuratuissa kaupoissa.</small><a href="https://www.google.com/search?q=${encodeURIComponent(BR[m.b]+' '+m.n+' '+CT[m.c]+' hinta')}" target="_blank" rel="noopener">Etsi verkosta</a></li></ul>`}${gap>=1?`<p class="save">Halvimman ja kalleimman ero <b>${eur(Math.round(gap*100)/100)}</b></p>`:''}</article>`}
+ return`<article class="card${best?' best':''}"><header>${ic(m.c)}<div><h3>${BR[m.b]} ${m.n}</h3><p class="meta">${meta(m)}</p></div></header>${o.length?`<ul class="off">${o.map((x,i)=>`<li><span><a href="${x.u}" target="_blank" rel="noopener">${SH[x.s][0]}</a>${i==0&&sure&&(best||o.length>1&&o.slice(1).some(y=>val(y)>val(o[0]))&&!ok.slice(1).some(y=>val(y)<=val(o[0])))?`<span class="tag">${best?'Halvin kaikista':'Halvin'}</span>`:i==ch?'<span class="tag">Halvin varmistettu</span>':''}</span><span class="p">${price(x)}</span><small>${[SH[x.s][2],x.vs?x.note.replace(/,? ?alkaen/,''):x.note,x.deep?'':'linkki kaupan listaukseen'].filter(Boolean).join(', ')}</small>${pct(x)?`<span class="pc${pct(x)>=50?' big':''}">−${pct(x)} %</span>`:'<span></span>'}<small class="st${x.vs?'':' no'}">${stock(x)}</small></li>`).join('')}</ul>`:`<ul class="off"><li><small>Ei hintaa seuratuissa kaupoissa.</small><a href="https://www.google.com/search?q=${encodeURIComponent(BR[m.b]+' '+m.n+' '+CT[m.c]+' hinta')}" target="_blank" rel="noopener">Etsi verkosta</a></li></ul>`}${gap>=1?`<p class="save">Halvimman ja kalleimman ero <b>${eur(Math.round(gap*100)/100)}</b></p>`:''}</article>`}
 function draw(){
  try{localStorage.setItem('gmv1',JSON.stringify(S))}catch{}
  document.querySelectorAll('[data-r]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r==S.reg));
@@ -5395,6 +5401,7 @@ Tilattavissa:|Kan beställas:|Available:
 oikea|höger|right
 vasen|vänster|left
 vasenkätinen|vänsterhänt|left-handed
+hinta tarkistettava|kontrollera priset|check the price
 tarjouspyynnöllä|på offertförfrågan|on request
 vain myymälästä|endast i fysisk butik|in store only
 alkaen|från-pris|from
@@ -5438,6 +5445,7 @@ const day=s=>{const m=s&&s.match(/(\d+)\.(\d+)\.(\d{4})/);return!m?'':G=='sv'?`$
 const P=[[/^Hinnat haettu kauppojen sivuilta ([\d.]+?)\. .*$/s,(m,d)=>['Priser hämtade från butikernas sidor '+day(d)+'. Slutsålda klubbor är dolda. Billigast först. Priser med osäkert lager är märkta ”Kontrollera lagret”.','Prices taken from the shops\' own sites on '+day(d)+'. Sold-out clubs are hidden. Cheapest first. Prices with uncertain stock are marked “Check stock”.']],
 [/^(\d+) valmistajaa$/,(m,n)=>[n+' tillverkare',n+' brands']],[/(\d+) mallia/g,(m,n)=>[n+' modeller',n+' models']],[/(\d+) malli(?!\p{L})/gu,(m,n)=>[n+' modell',n+' model']],
 [/^Näytä (\d+) tulosta$/,(m,n)=>[`Visa ${n} resultat`,`Show ${n} results`]],
+[/^Tarkistettu (\d.*)$/,(m,x)=>['Kontrollerat '+x,'Checked '+x]],
 [/^Toimituskulut alk\. (.*)$/,(m,x)=>['Frakt från '+x,'Delivery from '+x]],
 [/^Tässä mailatyypissä on (\d+) hintaa, joiden.*$/s,(m,n)=>[`${n} priser i den här klubbtypen har osäkert lager. De är märkta ”Kontrollera lagret”.`,`${n} prices in this club type have uncertain stock. They are marked “Check stock”.`]],
 [/(\d)-(puu|hybridi|rauta)(?!\p{L})/gu,(m,n,w)=>[{puu:'trä',hybridi:'hybrid',rauta:'järn'}[w]+' '+n,n+'-'+{puu:'wood',hybridi:'hybrid',rauta:'iron'}[w]]]];
