@@ -5180,7 +5180,7 @@ S|ZX Mk II Utility|R23R R23S`;
  const v=t=='-'?[]:t.split(' ').map(x=>{const[,h,lo,f,x1]=x.match(/^([RL?])([\d.]*)([LARSX]?)(!?)$/);return{h,lo,f,full:!!x1}});
  for(const o of os)o.v=sep?v.filter(x=>x.h=='?'||(x.h=='L')==(o.h=='L')):v}}
 // Yöllinen hintahaku (hae_hinnat.py) täyttää tämän julkisella sivulla: h = {kauppa:{tuote:[hinta, ovh, saatavilla, epävarma]}}, t = {kauppa:päivä}
-/*AUTO*/const AUTO={"t":{},"h":{}};/*LOPPU*/
+/*AUTO*/const AUTO={"t":{"S":"1.1.2027","A":"1.1.2027","H":"1.1.2027"},"h":{"S":{},"A":{"taylormade-qi4d-tour-vaylapuu":[479.0,0,1]},"H":{}}};/*LOPPU*/
 for(const m of AUTO.h?ALL:[])for(const o of m.offs){const k=AUTO.h[o.s];if(!k)continue;const a=k[decodeURIComponent(o.u.split('/products/')[1]||'')+(o.h=='L'?'#L':'')];if(!a)continue;
  o.p=a[0];o.o=a[1];if(!a[2])o.v=[];else if(o.v&&!o.v.length)o.v=[{h:o.h=='L'?'L':'?',lo:'',f:'',full:false}];if(a[3])o.note+=(o.note?', ':'')+'hinta tarkistettava'}
 // Päivä, jolloin kaupan hinnat on viimeksi tarkistettu. Automaattisen haun päivä menee edelle.
