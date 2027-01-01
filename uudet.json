@@ -247,20 +247,6 @@
 },
 {
 "k": "N",
-"a": "https://www.nordicagolf.com/taylormade-distance-v9948501",
-"nimi": "TaylorMade Distance+",
-"tyyppi": "iron",
-"tagit": "",
-"v": [
-[
-"In stock",
-21.89,
-29.0
-]
-]
-},
-{
-"k": "N",
 "a": "https://www.nordicagolf.com/cobra-king-wedge-3-pack",
 "nimi": "Cobra KING Wedge 3 Pack",
 "tyyppi": "iron",
@@ -451,6 +437,790 @@
 [
 "In stock - Delivery 3-4 days",
 239.0,
+0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/wilson-triad-4-pack",
+"nimi": "Wilson Triad - 4 Pack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+129.0,
+184.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/srixon-z-star-diamond-4-pack",
+"nimi": "Srixon Z-Star Diamond - 4 Pack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+142.0,
+236.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/srixon-soft-feel-lady-4-pack",
+"nimi": "Srixon Soft Feel Lady - 4 Pack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+53.23,
+88.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/taylormade-tp5x-stripe-m1055301",
+"nimi": "TaylorMade TP5x - Stripe",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+54.71,
+64.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/taylormade-tp5x-pix-4-pack",
+"nimi": "TaylorMade TP5x Pix - 4 Pack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+218.0,
+256.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/taylormade-tp5x-pix-white",
+"nimi": "TaylorMade TP5x pix",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+57.9,
+64.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/taylormade-tp5x-yellow-2026",
+"nimi": "TaylorMade TP5x - Yellow",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+53.38,
+59.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/taylormade-tp5x-2026-4-pack",
+"nimi": "TaylorMade TP5x - 4 pack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+189.0,
+236.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/taylormade-tp5-stripe-4-pack",
+"nimi": "TaylorMade TP5 Stripe - 4 pack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+192.0,
+256.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/taylormade-tp5-stripe-2026",
+"nimi": "TaylorMade TP5 - Stripe",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+54.71,
+64.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/taylormade-tp5-pix-white",
+"nimi": "TaylorMade TP5 pix - White",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+54.71,
+64.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/titleist-velocity-aim-360-4-pack",
+"nimi": "Titleist Velocity - Aim 360 - 4 pack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+111.0,
+148.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/titleist-velocity-aim-360",
+"nimi": "Titleist Velocity - Aim 360",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+29.78,
+37.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/callaway-chrome-tour-x-4-pack",
+"nimi": "Callaway Chrome Tour X - 4 Pack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+192.0,
+239.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/callaway-chrome-tour-yellow-tripletrack",
+"nimi": "Callaway Chrome Tour - Yellow TripleTrack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock - Delivery 3-4 days",
+51.28,
+59.99
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/callaway-chrome-tour-tripletrack-4-pack",
+"nimi": "Callaway Chrome Tour - TripleTrack - 4 Pack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+192.0,
+239.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/callaway-chrome-tour-tripletrack",
+"nimi": "Callaway Chrome Tour - TripleTrack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+51.28,
+59.99
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/callaway-chrome-tour-4-pack-2026",
+"nimi": "Callaway Chrome Tour - 4 Pack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+192.0,
+239.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/callaway-chrome-tour-white",
+"nimi": "Callaway Chrome Tour - White",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+51.28,
+59.99
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/callaway-chrome-soft-blue-red-trutrack",
+"nimi": "Callaway Chrome Soft - Blue/Red TruTrack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock - Delivery 3-4 days",
+51.28,
+59.99
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/callaway-chrome-soft-tripletrack",
+"nimi": "Callaway Chrome Soft - TripleTrack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+51.28,
+59.99
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/callaway-chrome-soft-360-tripletrack-4-pack",
+"nimi": "Callaway Chrome Soft - 360 TripleTrack - 4 Pack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+192.0,
+239.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/callaway-chrome-soft-360-tripletrack",
+"nimi": "Callaway Chrome Soft - 360 TripleTrack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+51.28,
+59.99
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/callaway-chrome-soft-4-pack-2026",
+"nimi": "Callaway Chrome Soft - 4 Pack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+192.0,
+239.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/srixon-ad333-pure-white",
+"nimi": "Srixon AD333 - Pure White",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+28.0,
+32.99
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/titleist-avx-4-pack-2026",
+"nimi": "Titleist AVX - 4 pack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+170.0,
+200.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/titleist-velocity-white-t8027s",
+"nimi": "Titleist Velocity - White",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+37.0,
+0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/wilson-duo-soft-white-4-pack",
+"nimi": "Wilson Duo Soft - 4 Pack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+96.5,
+128.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/titleist-pro-v1x-4-pack",
+"nimi": "Titleist Pro V1x 2025 - 4 Pack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+179.0,
+239.8
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/titleist-pro-v1x-high-numbers-4-pack",
+"nimi": "Titleist Pro V1x 2025 #High Numbers - 4 Pack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+193.0,
+239.8
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/srixon-z-star-xv-4-pack",
+"nimi": "Srixon Z-Star XV - 4 pack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+189.0,
+236.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/srixon-distance-4-pack",
+"nimi": "Srixon Distance - 4 Pack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+67.9,
+90.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/mizuno-pro-x-4-pack",
+"nimi": "Mizuno Pro X - 4 Pack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+139.0,
+214.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/mizuno-rb-566-4-pack",
+"nimi": "Mizuno RB 566 - 4 Pack",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+71.0,
+102.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/srixon-soft-feel-lady-passion-pink",
+"nimi": "Srixon Soft Feel Lady - Passion Pink",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+21.73,
+27.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/srixon-soft-feel-brite-red-10352365",
+"nimi": "Srixon Soft Feel - Brite Red",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+27.0,
+0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/srixon-soft-feel-tour-yellow",
+"nimi": "Srixon Soft Feel - Tour Yellow",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+27.0,
+0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/srixon-z-star-tour-yellow",
+"nimi": "Srixon Z-Star - Tour Yellow",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock - Delivery 3-4 days",
+47.48,
+59.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/wilson-triad",
+"nimi": "Wilson Triad",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+37.0,
+46.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/callaway-erc-soft-truvis",
+"nimi": "Callaway ERC Soft TruVis",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+44.45,
+52.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/callaway-erc-soft-triple-track-yellow",
+"nimi": "Callaway ERC Soft Triple Track - Yellow",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+44.45,
+52.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/callaway-erc-soft-triple-track",
+"nimi": "Callaway ERC Soft Triple Track",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+44.45,
+52.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/titleist-pro-v1x-performance-alignment-black-stripe",
+"nimi": "Titleist Pro V1x 2025 Enhanced Alignment - Black Stripe",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+51.0,
+59.95
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/taylormade-speedsoft-white-2024",
+"nimi": "TaylorMade SpeedSoft White",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+30.5,
+38.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/titleist-pro-v1x-aim-performance-pink",
+"nimi": "Titleist Pro V1x 2025 AIM Performance - Pink",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+51.0,
+59.95
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/square-golf-data-ball-2pc",
+"nimi": "Square Golf Data Ball - 2 Piece Ball",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+41.5,
+46.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/square-golf-data-ball-3pc",
+"nimi": "Square Golf Data Ball - 3 Piece Ball",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+58.81,
+65.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/wilson-duo-soft-white",
+"nimi": "Wilson Duo Soft - White",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock - Delivery 3-4 days",
+24.0,
+32.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/titleist-pro-v1x-white",
+"nimi": "Titleist Pro V1x 2025 - White",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+51.25,
+59.95
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/wilson-staff-model-trk360",
+"nimi": "Wilson Staff Model - TRK360",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+51.29,
+60.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/wilson-staff-model-yellow",
+"nimi": "Wilson Staff Model - Yellow",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+51.29,
+60.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/wilson-staff-model-x-trk360",
+"nimi": "Wilson Staff Model X - TRK360",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+51.29,
+60.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/wilson-staff-model-x-yellow",
+"nimi": "Wilson Staff Model X - Yellow",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+51.29,
+60.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/mizuno-rb-566-white",
+"nimi": "Mizuno RB 566 - Yellow",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+25.33,
+28.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/mizuno-pro-x-white",
+"nimi": "Mizuno Pro X - Yellow",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock",
+47.0,
+59.0
+]
+]
+},
+{
+"k": "N",
+"a": "https://www.nordicagolf.com/taylormade-tour-response-white",
+"nimi": "TaylorMade Tour Response - White",
+"tyyppi": "iron",
+"tagit": "",
+"v": [
+[
+"In stock - Delivery 3-4 days",
+50.0,
 0
 ]
 ]

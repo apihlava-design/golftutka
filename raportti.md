@@ -1,22 +1,22 @@
 # Hintahaun raportti
 
-Aloitettu 1.1.2027 klo 22.14
+Aloitettu 2.1.2027 klo 00.28
 
 | Kauppa | Tarkistettu | Hinta muuttui | Loppunut | Taas varastossa |
 |---|---|---|---|---|
 | Sippula Pro Shop | 40 | 0 | 0 | 0 |
-| Golf Balata | 234 | 0 | 4 | 0 |
-| Golfshop.de | 166 | 0 | 12 | 0 |
-| Golfproffa | 160 | 0 | 6 | 0 |
-| Golf Plus | 103 | 0 | 0 | 0 |
-| GolfLifeShop | 136 | 36 | 0 | 0 |
-| NordicaGolf | 379 | 1 | 1 | 0 |
-| Golf Center | 438 | 0 | 0 | 0 |
-| Suomen Golftalo | 187 | 3 | 3 | 0 |
-| Golf Brothers | 218 | 0 | 10 | 0 |
-| Dormy | 155 | 0 | 0 | 0 |
-| all4golf | 437 | 0 | 0 | 0 |
-| Clubhouse Golf | 256 | 0 | 0 | 0 |
+| Golf Balata | 262 | 0 | 4 | 0 |
+| Golfshop.de | 195 | 0 | 12 | 0 |
+| Golfproffa | 193 | 0 | 6 | 0 |
+| Golf Plus | 112 | 0 | 0 | 0 |
+| GolfLifeShop | 168 | 36 | 0 | 0 |
+| NordicaGolf | 415 | 1 | 1 | 0 |
+| Golf Center | 482 | 0 | 0 | 0 |
+| Suomen Golftalo | 187 | 4 | 3 | 12 |
+| Golf Brothers | 260 | 0 | 10 | 0 |
+| Dormy | 195 | 0 | 0 | 0 |
+| all4golf | 459 | 0 | 0 | 0 |
+| Clubhouse Golf | 289 | 0 | 0 | 0 |
 | Golf-rea | ei haeta: kauppa estää automaattisen haun | | | |
 
 ## Sippula Pro Shop
@@ -36,7 +36,7 @@ Tarkistettu 40 hintaa.
 
 ## Golf Balata
 
-Tarkistettu 234 hintaa.
+Tarkistettu 262 hintaa.
 
 ### Loppunut tai vain jälkitoimituksena (4)
 
@@ -52,7 +52,7 @@ Tarkistettu 234 hintaa.
 
 ## Golfshop.de
 
-Tarkistettu 166 hintaa.
+Tarkistettu 195 hintaa.
 
 ### Loppunut tai vain jälkitoimituksena (12)
 
@@ -75,7 +75,7 @@ Tarkistettu 166 hintaa.
 
 ## Golfproffa
 
-Tarkistettu 160 hintaa.
+Tarkistettu 193 hintaa.
 
 ### Loppunut tai vain jälkitoimituksena (6)
 
@@ -98,19 +98,11 @@ Tarkistettu 160 hintaa.
 
 ## Golf Plus
 
-Tarkistettu 103 hintaa.
-
-### Ehkä taas varastossa, tarkista käsin (5)
-
-- CB12 (we), 159 €, https://golfplus.fi/tuote/callaway-cb12-wedge/
-- DS-Adapt Max-K (dr), 630 €, https://golfplus.fi/tuote/cobra-ds-adapt-max-k-draiveri/
-- DS-Adapt X (dr), 630 €, https://golfplus.fi/tuote/cobra-ds-adapt-x-draiveri/
-- Vintage Nova (pu), 280 €, https://golfplus.fi/tuote/cobra-vintage-nova-putteri/
-- Vintage Stingray (pu), 280 €, https://golfplus.fi/tuote/cobra-stingray-vintage-putteri/
+Tarkistettu 112 hintaa.
 
 ## GolfLifeShop
 
-Tarkistettu 136 hintaa.
+Tarkistettu 168 hintaa.
 
 ### Hinta muuttui (36)
 
@@ -160,7 +152,7 @@ Tarkistettu 136 hintaa.
 
 ## NordicaGolf
 
-Tarkistettu 379 hintaa.
+Tarkistettu 415 hintaa.
 
 ### Hinta muuttui (1)
 
@@ -170,11 +162,29 @@ Tarkistettu 379 hintaa.
 
 - 3DP Agera Single Bend (pu), 299 € (poistettu kaupasta)
 
-### Ei vielä sivulla (15)
+### Ei vielä sivulla (70)
 
+- Callaway Chrome Soft - 360 TripleTrack - 4 Pack, 192 €
+- Callaway Chrome Soft - 360 TripleTrack, 51.28 €
+- Callaway Chrome Soft - 4 Pack, 192 €
+- Callaway Chrome Soft - Blue/Red TruTrack, 51.28 €
+- Callaway Chrome Soft - TripleTrack, 51.28 €
+- Callaway Chrome Tour - 4 Pack, 192 €
+- Callaway Chrome Tour - TripleTrack - 4 Pack, 192 €
+- Callaway Chrome Tour - TripleTrack, 51.28 €
+- Callaway Chrome Tour - White, 51.28 €
+- Callaway Chrome Tour - Yellow TripleTrack, 51.28 €
+- Callaway Chrome Tour X - 4 Pack, 192 €
+- Callaway ERC Soft Triple Track - Yellow, 44.45 €
+- Callaway ERC Soft Triple Track, 44.45 €
+- Callaway ERC Soft TruVis, 44.45 €
 - Cobra KING Wedge 3 Pack, 340 €
 - Cobra Tour Trusty Wedge 3 Pack, 252 €
 - Garmin Approach CT10, 76.9 €
+- Mizuno Pro X - 4 Pack, 139 €
+- Mizuno Pro X - Yellow, 47 €
+- Mizuno RB 566 - 4 Pack, 71 €
+- Mizuno RB 566 - Yellow, 25.33 €
 - Ping Shea, 265 €
 - Precision Pro NX10 Custom Skins - Color Block Green, 2.66 €
 - Precision Pro NX10 Custom Skins - Colorblock Brown, 6.5 €
@@ -184,37 +194,75 @@ Tarkistettu 379 hintaa.
 - Rapsodo MLM2 Pro - Callaway RPT, 819 €
 - Shot Scope PRO L5 Rangefinder - Black, 249.99 €
 - SkyTrak ST PRO - Protective Shield, 239 €
-- TaylorMade Distance+, 21.89 €
+- Square Golf Data Ball - 2 Piece Ball, 41.5 €
+- Square Golf Data Ball - 3 Piece Ball, 58.81 €
+- Srixon AD333 - Pure White, 28 €
+- Srixon Distance - 4 Pack, 67.9 €
+- Srixon Soft Feel - Brite Red, 27 €
+- Srixon Soft Feel - Tour Yellow, 27 €
+- Srixon Soft Feel Lady - 4 Pack, 53.23 €
+- Srixon Soft Feel Lady - Passion Pink, 21.73 €
+- Srixon Z-Star - Tour Yellow, 47.48 €
+- Srixon Z-Star Diamond - 4 Pack, 142 €
+- Srixon Z-Star XV - 4 pack, 189 €
+- TaylorMade SpeedSoft White, 30.5 €
 - TaylorMade Spider Tour X DB, 359 €
+- TaylorMade TP5 - Stripe, 54.71 €
+- TaylorMade TP5 Stripe - 4 pack, 192 €
+- TaylorMade TP5 pix - White, 54.71 €
+- TaylorMade TP5x - 4 pack, 189 €
+- TaylorMade TP5x - Stripe, 54.71 €
+- TaylorMade TP5x - Yellow, 53.38 €
+- TaylorMade TP5x Pix - 4 Pack, 218 €
+- TaylorMade TP5x pix, 57.9 €
+- TaylorMade Tour Response - White, 50 €
+- Titleist AVX - 4 pack, 170 €
+- Titleist Pro V1x 2025 #High Numbers - 4 Pack, 193 €
+- Titleist Pro V1x 2025 - 4 Pack, 179 €
+- Titleist Pro V1x 2025 - White, 51.25 €
+- Titleist Pro V1x 2025 AIM Performance - Pink, 51 €
+- Titleist Pro V1x 2025 Enhanced Alignment - Black Stripe, 51 €
+- Titleist Velocity - Aim 360 - 4 pack, 111 €
+- Titleist Velocity - Aim 360, 29.78 €
+- Titleist Velocity - White, 37 €
 - Titleist Vokey SM11 Wedge 3 Pack, 502 €
+- Wilson Duo Soft - 4 Pack, 96.5 €
+- Wilson Duo Soft - White, 24 €
+- Wilson Staff Model - TRK360, 51.29 €
+- Wilson Staff Model - Yellow, 51.29 €
+- Wilson Staff Model X - TRK360, 51.29 €
+- Wilson Staff Model X - Yellow, 51.29 €
+- Wilson Triad - 4 Pack, 129 €
+- Wilson Triad, 37 €
 
 ## Golf Center
 
-Tarkistettu 438 hintaa.
+Tarkistettu 482 hintaa.
 
 ## Suomen Golftalo
 
 Tarkistettu 187 hintaa.
 
-### Ehkä taas varastossa, tarkista käsin (12)
+### Taas varastossa (12)
 
-- Dynapwr Carbon (dr), 379 €, https://shop.suomengolftalo.fi/product/4186/wilson-dynapower-carbon-draiveri-25
-- Dynapwr LS (dr), 379 €, https://shop.suomengolftalo.fi/product/4187/wilson-dynapower-ls-draiveri-25
-- Dynapwr Max (dr), 339 €, https://shop.suomengolftalo.fi/product/4188/wilson-dynapower-max-draiveri-25
-- Dynapwr Max+ (dr), 389 €, https://shop.suomengolftalo.fi/product/4622/wilson-dynapower-max-plus-draiveri-uutuus
-- G440 K (dr, vasen), 599 €, https://shop.suomengolftalo.fi/product/4877/ping-vasuri-draiveri-g440-k-uutuus
-- G440 Max (dr), 480 €, https://shop.suomengolftalo.fi/product/4317/ping-draiveri-g440-max
-- GT2 (dr), 499 €, https://shop.suomengolftalo.fi/product/4066/titleist-gt2-draiveri
-- Infinite (we), 99 €, https://shop.suomengolftalo.fi/product/4347
-- OPTM Max-K (dr), 495 €, https://shop.suomengolftalo.fi/product/4719/cobra-optm-max-k-draiveri
-- Qi4D (dr), 549 €, https://shop.suomengolftalo.fi/product/4454/taylormade--qi4d-draiveri
-- Quantum Triple Diamond Max (dr, vasen), 519 €, https://shop.suomengolftalo.fi/product/4880/callaway-vasuri-quantum-td-max-draiveri-uutuus
-- Staff Model RB Utility (di), 189 €, https://shop.suomengolftalo.fi/product/4335
+- Dynapwr Carbon (dr), 379 €
+- Dynapwr LS (dr), 379 €
+- Dynapwr Max (dr), 339 €
+- Dynapwr Max+ (dr), 389 €
+- G440 K (dr, vasen), 599 €
+- G440 Max (dr), 480 €
+- GT2 (dr), 499 €
+- Infinite (we), 99 €
+- OPTM Max-K (dr), 495 €
+- Qi4D (dr), 549 €
+- Quantum Triple Diamond Max (dr, vasen), 519 €
+- Staff Model RB Utility (di), 189 €
 
-### Hinta muuttui (3)
+### Hinta muuttui (4)
 
 - G440 (hy): 273 € → 256 €
 - G440 (ir): 877 € → 936 €
+- G440 Max (dr): 513 € → 480 €
 - G440 Max (fw): 318 € → 298 €
 
 ### Loppunut tai vain jälkitoimituksena (3)
@@ -225,7 +273,7 @@ Tarkistettu 187 hintaa.
 
 ## Golf Brothers
 
-Tarkistettu 218 hintaa.
+Tarkistettu 260 hintaa.
 
 ### Loppunut tai vain jälkitoimituksena (10)
 
@@ -246,19 +294,15 @@ Tarkistettu 218 hintaa.
 
 ## Dormy
 
-Tarkistettu 155 hintaa.
+Tarkistettu 195 hintaa.
 
 ## all4golf
 
-Tarkistettu 437 hintaa.
+Tarkistettu 459 hintaa.
 
 ## Clubhouse Golf
 
-Tarkistettu 256 hintaa.
-
-### Ehkä taas varastossa, tarkista käsin (1)
-
-- Paradym Ai Smoke Max (dr, vasen), 379.99 €, https://www.clubhousegolf.co.uk/acatalog/Callaway-Paradym-Ai-Smoke-MAX-Golf-Driver-Left-Handed.html
+Tarkistettu 289 hintaa.
 
 ### Jokin versio on halvempi kuin sivulla (9)
 

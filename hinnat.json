@@ -979,9 +979,49 @@
     249,
     0
    ],
+   "https://shop.suomengolftalo.fi/product/4066/titleist-gt2-draiveri": [
+    499,
+    699,
+    1
+   ],
+   "https://shop.suomengolftalo.fi/product/4186/wilson-dynapower-carbon-draiveri-25": [
+    379,
+    549,
+    1
+   ],
+   "https://shop.suomengolftalo.fi/product/4187/wilson-dynapower-ls-draiveri-25": [
+    379,
+    549,
+    1
+   ],
+   "https://shop.suomengolftalo.fi/product/4188/wilson-dynapower-max-draiveri-25": [
+    339,
+    499,
+    1
+   ],
+   "https://shop.suomengolftalo.fi/product/4317/ping-draiveri-g440-max": [
+    480.0,
+    685,
+    1
+   ],
+   "https://shop.suomengolftalo.fi/product/4335": [
+    189,
+    249,
+    1
+   ],
    "https://shop.suomengolftalo.fi/product/4341": [
     298.0,
     425,
+    1
+   ],
+   "https://shop.suomengolftalo.fi/product/4347": [
+    99,
+    129,
+    1
+   ],
+   "https://shop.suomengolftalo.fi/product/4454/taylormade--qi4d-draiveri": [
+    549,
+    699,
     1
    ],
    "https://shop.suomengolftalo.fi/product/4485": [
@@ -999,27 +1039,47 @@
     1299,
     0
    ],
+   "https://shop.suomengolftalo.fi/product/4622/wilson-dynapower-max-plus-draiveri-uutuus": [
+    389,
+    499,
+    1
+   ],
+   "https://shop.suomengolftalo.fi/product/4719/cobra-optm-max-k-draiveri": [
+    495,
+    629,
+    1
+   ],
    "https://shop.suomengolftalo.fi/product/4756": [
     256.0,
     365,
+    1
+   ],
+   "https://shop.suomengolftalo.fi/product/4877/ping-vasuri-draiveri-g440-k-uutuus#L": [
+    599,
+    750,
+    1
+   ],
+   "https://shop.suomengolftalo.fi/product/4880/callaway-vasuri-quantum-td-max-draiveri-uutuus#L": [
+    519,
+    729,
     1
    ]
   },
   "U": {}
  },
  "t": {
-  "A": "1.1.2027",
-  "B": "1.1.2027",
-  "D": "1.1.2027",
-  "E": "1.1.2027",
-  "G": "1.1.2027",
-  "H": "1.1.2027",
-  "L": "1.1.2027",
-  "N": "1.1.2027",
-  "P": "1.1.2027",
-  "R": "1.1.2027",
-  "S": "1.1.2027",
-  "T": "1.1.2027",
-  "U": "1.1.2027"
+  "A": "2.1.2027",
+  "B": "2.1.2027",
+  "D": "2.1.2027",
+  "E": "2.1.2027",
+  "G": "2.1.2027",
+  "H": "2.1.2027",
+  "L": "2.1.2027",
+  "N": "2.1.2027",
+  "P": "2.1.2027",
+  "R": "2.1.2027",
+  "S": "2.1.2027",
+  "T": "2.1.2027",
+  "U": "2.1.2027"
  }
 }
