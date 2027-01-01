@@ -1438,6 +1438,7 @@ V|HB Soft 2 Black Retreve|2023||169.9//cleveland-hb-soft2-black-retreve-putter
 @B dr
 T|Qi35 Designer Series|||559/719/taylormade-qi35-designer-series-silver-mens-driver
 S|ZXi Max|||469/649/srixon-zxi-max-mens-driver
+P|G Le3 Women's|||432/599/ping-g-le3-womens-driver-2#tilaus puhelimella tai kirjautuneena
 @T pu
 C|Odyssey Ai-Dual Cruiser Jailbird|||258/369/4830
 C|Odyssey Ai-Dual Jailbird Mini DB|||230/329/4829#malli varmistettava
@@ -1942,7 +1943,16 @@ C|Quantum Max|||756/1116/callaway-quantum-max-irons-steel#teräs 5–PW
 C|Quantum Max OS|||756/1116/callaway-quantum-max-os-irons-steel#teräs 5–PW
 C|Quantum Max (grafiitti)|2026|g|720/965/callaway-quantum-max-mens-irons-graphite#6–PW
 C|Quantum Max OS (grafiitti)|2026|g|810/1158/callaway-quantum-max-os-irons-graphite#5–PW
-C|Reva Rise Women's||w|777/1231.20/callaway-reva-rise-womens-irons-graphite#grafiitti, 6–PW + AW`;
+C|Reva Rise Women's||w|777/1231.20/callaway-reva-rise-womens-irons-graphite#grafiitti, 6–PW + AW
+S|ZXi5+ (2026)|||1039/1299/srixon-zxi5-mens-irons-graphite-2#grafiitti, 5–PW
+S|ZXi5 (2026)|||1039/1299/srixon-zxi5-gen2-mens-irons-graphite#grafiitti, 5–PW
+S|ZXi4|||936/1299/srixon-zxi4-mens-irons-graphite#grafiitti, 5–PW
+S|ZXiR|||942/1049/srixon-zxir-mens-irons-graphite#grafiitti, 5–PW
+S|ZXiR HL|||942/1049/srixon-zxir-hl-mens-irons-graphite#grafiitti, 5–PW
+T|Qi Max HL Women's||w|1092/1200/taylormade-qi-max-hl-ladies-irons-graphite#grafiitti, 6–PW + SW
+O|Baffler Black Silver||g|540/849/cobra-baffler-black-silver-irons-graphite#grafiitti, 6–PW + SW, mallivuosi varmistettava
+P|i540 (teräs)|||1127/1680/ping-custom-i540-mens-irons-steel#5–PW + UW, custom
+I|T250 Star 4G (grafiitti)|2025|g|1253/1820/titleist-t250-star-4g-mens-irons-graphite#5–PW + W`;
 // Mallit, joille ei löytynyt hintaa seuratuista listauksista
 const OLD={dr:'T:Stealth 22,Stealth Plus 22,Stealth HD 22,Stealth 2 23,Stealth 2 Plus 23,Stealth 2 HD 23,Qi10 LS 24,Qi35 LS 25;C:Rogue ST Max 22,Rogue ST Max D 22,Paradym 23,Paradym X 23,Paradym Triple Diamond 23,Paradym Ai Smoke Max D 24,Elyte 25,Elyte X 25;I:TSR1 23,TSR2 22,TSR3 22,TSR4 22,GT3 24;P:G430 SFT 23,G430 LST 23;O:LTDx 22,LTDx LS 22,LTDx Max 22,Aerojet 23,Aerojet LS 23,Aerojet Max 23,Darkspeed Max 24,DS-Adapt X 25,DS-Adapt LS 25,DS-Adapt Max-K 25;M:ST-X 220 22,ST-Z 220 22,ST-X 230 23,ST-Z 230 23,ST-Max 230 24,ST-G 440 24;S:ZX5 Mk II 23,ZX7 Mk II 23,ZX5 LS Mk II 23,ZXi LS 25;V:Launcher XL2 24,HiBore XL 25;W:Dynapwr Titanium 23,Dynapwr Carbon 23;X:0311 GEN6 23',
 fw:'T:Stealth 22,Stealth 2 23,Qi10 Max 24;C:Rogue ST Max 22,Paradym 23,Elyte X 25;I:TSR1 23,TSR2 22,TSR3 22;P:G430 SFT 23,G430 LST 23;O:LTDx 22,DS-Adapt X 25;M:ST-X 220 22,ST-Z 230 23;S:ZX Mk II 23;V:Launcher XL2 24;W:Dynapwr 23;X:0311 GEN6 23,0311 Black Ops 24',
@@ -3579,7 +3589,16 @@ C|Quantum Max|?
 C|Quantum Max OS|RR
 C|Quantum Max (grafiitti)|?
 C|Quantum Max OS (grafiitti)|?
-C|Reva Rise Women's|RL`;
+C|Reva Rise Women's|RL
+S|ZXi5+ (2026)|RR
+S|ZXi5 (2026)|RR
+S|ZXi4|RR
+S|ZXiR|RR
+S|ZXiR HL|RR
+T|Qi Max HL Women's|RL
+O|Baffler Black Silver|RR
+P|i540 (teräs)|RS
+I|T250 Star 4G (grafiitti)|R`;
 {let s,c;for(const l of STOCK.split('\n')){if(l[0]=='@'){[s,c]=l.slice(1).split(' ');continue}
  const[b,n,t]=l.split('|'),m=ALL.find(z=>z.c==c&&z.b==b&&z.n==n);if(!m)continue;const os=m.offs.filter(o=>o.s==s),sep=os.some(o=>o.h=='L');
  const v=t=='-'?[]:t.split(' ').map(x=>{const[,h,lo,f,x1]=x.match(/^([RL?])([\d.]*)([LARSX]?)(!?)$/);return{h,lo,f,full:!!x1}});
