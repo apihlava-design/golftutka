@@ -7,7 +7,7 @@ const YKS={dr:'draiveri',fw:'väyläpuu',hy:'hybridi',di:'driving iron',ir:'raut
 const yks=m=>m.c=='gp'?/^(Approach (S\d|J)|iON|G[56]$|[VX]5$|Playmaker|Eclipse)/.test(m.n)?'golfkello':'GPS-laite':YKS[m.c];
 // Tietosuojaseloste julkaistaan vasta, kun rekisterinpitäjän nimi on tässä (tai esikatseluna: node sivut.js --esikatselu)
 const NIMI='Anssi Pihlava',ESI=process.argv.includes('--esikatselu'),TS=NIMI||ESI;
-const SOME=H.match(/<p class="some">[\s\S]*?<\/p>/)[0]; // yhteystiedot ja some-linkit etusivulta
+const SOME=H.match(/<p class="some">[\s\S]*?<\/p>/g).join(''); // yhteystiedot ja some-linkit etusivulta
 const e=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 const lue=f=>{try{return fs.readFileSync(f,'utf8')}catch{return''}};
 fs.mkdirSync('mailat',{recursive:true});
