@@ -16,7 +16,7 @@ jobs:
       - name: Tallenna raportti
         run: |
           cp linkit.md /tmp/linkit.md
-          git config user.name golftutka-botti; git config user.email bot@golftutka.fi
+          git config user.name "Golftutka-botti"; git config user.email "github-actions[bot]@users.noreply.github.com"
           for i in 1 2 3; do
             git fetch -q; git reset -q --hard origin/main; cp /tmp/linkit.md .
             git add linkit.md; git diff --cached --quiet && exit 0
