@@ -1,6 +1,6 @@
 """Kauppojen lukijat: palauttavat {osoite: [[hinta, ovh, saatavuus, versio], ...]} tai None, jos tuote on poistettu.
 saatavuus: 1 varastossa, 0 loppu, 2 jälkitoimitus tai tilaustuote, -1 ei tietoa"""
-import html, json, re, time, urllib.error, urllib.request, urllib.robotparser
+import gzip, html, json, re, time, urllib.error, urllib.request, urllib.robotparser
 from urllib.parse import unquote, urlsplit
 
 UA = 'GolftutkaBot/1.0 (+https://golftutka.fi; info@golftutka.fi)'
@@ -22,7 +22,8 @@ class Kauppa:
             time.sleep(self.tauko)
             try:
                 r = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': '*/*', 'Accept-Language': 'fi,en;q=0.8', 'Cookie': 'localization=FI'})
-                with urllib.request.urlopen(r, timeout=60) as v: return v.read().decode('utf-8', 'replace')
+                with urllib.request.urlopen(r, timeout=60) as v: d = v.read()
+                return (gzip.decompress(d) if d[:2] == b'\x1f\x8b' else d).decode('utf-8', 'replace')
             except urllib.error.HTTPError as e:
                 if e.code in (404, 410): return None
                 if e.code in (401, 403, 429): raise Ohita(f'kauppa esti haun (HTTP {e.code})')

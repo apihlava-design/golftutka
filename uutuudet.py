@@ -10,6 +10,7 @@ import lukijat as L, tunnista as T
 RYHMA = dict(dr='Draiverit', fw='Väyläpuut', hy='Hybridit', di='Driving ironit', ir='Rautasetit', we='Wedget', pu='Putterit', pa='Pallot', ke='Kengät', gr='Gripit', pg='Putterigripit', tk='Työntökärryt', sk='Sähkökärryt', em='Etäisyysmittarit', gp='Kellot ja GPS', lm='Lyöntitutkat')
 SIVUJA = 40      # uusia tuotesivuja enintään kauppaa ja yötä kohti, loput seuraavana yönä
 OHI = re.compile(r'glove|hansk|paita|shirt|polo|housu|pants|trouser|shorts|skirt|hame|jacket|takki|vest|liivi|pullover|sweater|hoodie|midlayer|neule|lippis|\bcaps?\b|visor|hattu|\bhat\b|beanie|pipo|sock|sukat|belt|vyo|towel|pyyhe|umbrella|sateenvarjo|bag\b|bags\b|baegi|bagi|headcover|huppu|shaft|varsi|lahjakort|gift|junior|kids|tees?\b|spikes|solvent|tape|article|/blog|brand|categor|guide|tarvike|accessor|spare|used|kaytet|rukka|mitt|dress|mekko|lowers|leggings|base-?layer', re.I)
+KAYTETTY = re.compile(r'k[aä]ytet|\bused\b|usato|pre-?owned|second.?hand|gebraucht|begagnad|\bdemo|poistodemo|outlet-?mail|esittely|refurb|vaihtomaila|kunto', re.I)
 TUOTE = dict(D=r'/fi/[^?#]+-\d{5,}[a-z0-9]*$', E=r'all4golf\.com/fi/[^/?#]+-\d{5,8}$', G=r'golfcenter\.fi/fi/product/', T=r'/product/\d+', L=r'golflifeshop\.eu/product/[^/]+/?$', B=r'golfbrothers\.eu/[^/?#]+$', U=r'/acatalog/[^/?#]+\.html$')
 DORMY = ['golfmailat/puumailat/draiverit', 'golfmailat/puumailat/vaylapuut', 'golfmailat/puumailat/hybridit', 'golfmailat/golfsetit/rautamailat', 'golfmailat/wedget-ja-chipperit/wedget', 'golfmailat/putterit', 'pallot', 'tekniikka', 'lisavarusteet/gripit/golfgripit', 'lisavarusteet/gripit/putterin-gripit', 'vaatteet-kengat/golfkengat/miesten-kengat', 'vaatteet-kengat/golfkengat/naisten-kengat', 'karryt-ja-bagit/karryt']
 tiiviste = lambda u: hashlib.md5(unquote(u).rstrip('/').lower().encode()).hexdigest()[:8]
@@ -90,6 +91,7 @@ def kasittele(tuotteet, rivit, lisatyt, odottaa, hylatyt, pv):
             if u in lista and not v: lista[u]['loppu'] = 1
             if not v or u in hylatyt or unquote(u).rstrip('/') in sivulla: continue
             if u in lista: lista[u].pop('loppu', 0)
+            if KAYTETTY.search(unquote(u) + ' ' + t['tagit'] + ' ' + t['tyyppi'] + ' ' + t['nimi'] + ' ' + ' '.join(y[3] for y in v)): continue
             nimi = t['nimi'] if not t['merkki'] or t['merkki'].lower() in t['nimi'].lower() or 'oy' in t['merkki'].lower().split() else t['merkki'] + ' ' + t['nimi']
             m = M.tunnista(k, nimi, t['tagit'] + ' ' + t['tyyppi'])
             if not m: continue
