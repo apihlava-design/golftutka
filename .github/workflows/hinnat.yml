@@ -14,19 +14,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 hae_hinnat.py
-      - run: cat raportti.md >> "$GITHUB_STEP_SUMMARY"
+      - run: cat uutuudet.md raportti.md >> "$GITHUB_STEP_SUMMARY"
       - name: Tallenna
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "Golftutka-botti"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          mkdir /tmp/tulos; cp hinnat.json uudet.json raportti.md /tmp/tulos/
+          mkdir /tmp/tulos; cp hinnat.json uudet.json raportti.md lisatyt.json nahdyt.json uutuudet.md /tmp/tulos/
           git fetch -q; git reset -q --hard origin/main; cp /tmp/tulos/* .
           python3 hae_hinnat.py --upota
           node sivut.js
           git add -A mailat sitemap.xml robots.txt historia.json
-          git add index.html hinnat.json uudet.json raportti.md
+          git add index.html hinnat.json uudet.json raportti.md lisatyt.json nahdyt.json uutuudet.md
           git commit -m "Automaattinen hintahaku" || exit 0
           git push
           gh api -X POST repos/${{ github.repository }}/pages/builds || true

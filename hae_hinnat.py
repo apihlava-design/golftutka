@@ -3,7 +3,7 @@
 
 Lukee kauppojen julkiset tuotetiedot (lukijat.py), vertaa niitä sivun (index.html) hintoihin ja
 kirjoittaa erot tiedostoon hinnat.json sekä sivun AUTO-kohtaan. Alkuperäisiä hintarivejä ei
-muuteta. Tulos näkyy tiedostossa raportti.md ja uudet mailat tiedostossa uudet.json.
+muuteta. Tulos näkyy tiedostossa raportti.md ja uutuudet tiedostossa uutuudet.md (uutuudet.py).
 
   python3 hae_hinnat.py            hae ja päivitä
   python3 hae_hinnat.py --upota    upota vanha hinnat.json sivulle, ei hakua
@@ -16,7 +16,7 @@ from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from zoneinfo import ZoneInfo
-import lukijat as L
+import lukijat as L, uutuudet as U
 
 # nimi, osoite, lukija, säännöt: l = loppuneen voi piilottaa, t = loppunut voi palata näkyviin, v = haku vahvistaa varaston
 KAUPAT = {
@@ -42,9 +42,6 @@ KAUPAT = {
 EI_HAETA = {'Golf-rea': 'kauppa estää automaattisen haun', 'Customclubs': 'kauppa estää automaattisen haun'}
 ISO_MUUTOS = 0.35   # tätä suurempi hinnanmuutos jää odottamaan tarkistusta
 MASSA = 0.6         # jos näin suuri osa kaupan hinnoista muuttuisi, kauppa ohitetaan
-MERKIT = 'callaway odyssey taylormade titleist scotty ping cobra mizuno srixon cleveland wilson pxg garmin bushnell nikon rapsodo mileseey flightscope skytrak golfbuddy'.split() + ['shot scope', 'blue tees', 'square golf', 'voice caddie', 'precision pro']
-TYYPIT = re.compile(r'draiver|driver|puumail|väyläpu|fairway|hybrid|rauta|iron|eisen|wedge|putter|holz|chipper|rangefinder|entfernungs|etäisyys|golfkello|golfälykello|launch.?monitor|gps.?(watch|handheld)', re.I)
-POIS = re.compile(r'used|käytet|demo|junior|gebraucht|kids|headcover|huppu|bag\b|bägi|einzeleisen|griff|suoja|suojus|grip|varsi|shaft|pre-owned|glove|case\b|cable|kaapeli|band\b|laturi|adapter|enclosure|simulator|screen|ranneke|charge|package|setti\b|customfit|tilaustuote|shoe|kenkä|keng|trolley|kärry|holder|accessor|seat|logopallo', re.I)
 VASEN = re.compile(r'\b(vasen\w*|left|lh|links\w*)\b', re.I)
 OIKEA = re.compile(r'\b(oikea\w*|right|rh|rechts\w*)\b', re.I)
 ALKU, LOPPU = '/*AUTO*/', '/*LOPPU*/'
@@ -56,7 +53,7 @@ KASIN = {('R', 'Qi Max (grafiitti)')}
 KASIN |= {('P', n) for n in ('CB12', 'DS-Adapt X', 'DS-Adapt Max-K', 'Vintage Nova', 'Vintage Stingray')}
 
 
-def vertaa(k, rivit, T, uudet_tuotteet):
+def vertaa(k, rivit, T):
     saannot, e, r, muuttui, n = KAUPAT[k][3], {}, defaultdict(list), 0, 0
     sama = lambda a, b: abs(a - b) < .011
     for x in rivit:
@@ -91,24 +88,27 @@ def vertaa(k, rivit, T, uudet_tuotteet):
         if p != x['p'] or x['v'] == 0 or tila == 2: e[avain] = [p, o, tila]
     if muuttui > 10 and muuttui / len(rivit) > MASSA: raise L.Ohita(f'{muuttui}/{len(rivit)} hintaa muuttuisi kerralla, tarkista käsin. Esim. ' + '; '.join(r['Hinta muuttui'][:5]))
     if len(r['Hintaa ei löytynyt sivulta']) > len(rivit) / 3: raise L.Ohita('kaupan sivujen rakenne näyttää muuttuneen')
-    uu = []
-    for t in uudet_tuotteet:
-        v = [y for y in t['v'] if y[2] == 1 and y[0] > 0]; s = (t['merkki'] + ' ' + t['nimi']).lower()
-        if v and any(m in s for m in MERKIT) and TYYPIT.search(t['tyyppi'] + ' ' + t['nimi'] + ' ' + t['tagit']) and not POIS.search(' '.join((t['nimi'], t['tagit'], t['tyyppi']))):
-            uu.append(dict(k=k, a=t['a'], nimi=t['nimi'], tyyppi=t['tyyppi'], tagit=t['tagit'], v=[[y[3], y[0], y[1]] for y in v]))
-            r['Ei vielä sivulla'].append(f"{t['nimi']}, {min(y[0] for y in v):g} €")
-    return e, {a: b for a, b in r.items() if b}, n, uu
+    return e, {a: b for a, b in r.items() if b}, n
+
+
+def lue(f, oletus):
+    try: return json.load(open(f, encoding='utf-8'))
+    except FileNotFoundError: return oletus
 
 
 def upota(t, d):
+    d = {**d, 'n': [{a: x[a] for a in 'kcbnhupo'} for x in lue('lisatyt.json', [])]}
     i, j = t.index(ALKU) + len(ALKU), t.index(LOPPU)
     return t[:i] + 'const AUTO=' + json.dumps(d, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c') + ';' + t[j:]
 
 
-def hae(k, rivit):
+def hae(k, rivit, nahdyt):
     try:
-        T, uu = KAUPAT[k][2](L.Kauppa(KAUPAT[k][1]), list(dict.fromkeys(x['u'] for x in rivit)))
-        return vertaa(k, rivit, T, uu)
+        K = L.Kauppa(KAUPAT[k][1]); T, uu = KAUPAT[k][2](K, list(dict.fromkeys(x['u'] for x in rivit)))
+        q = vertaa(k, rivit, T)
+        try: w = U.keraa(k, K, uu, nahdyt)
+        except Exception as e: traceback.print_exc(); w = ([], None, f'uutuuksien haku ei onnistunut ({type(e).__name__})')
+        return q + (w,)
     except L.Ohita as e: return f'**Ohitettiin:** {e}. Vanhat hinnat jäivät voimaan.'
     except Exception as e: traceback.print_exc(); return f'**Virhe:** {type(e).__name__}: {e}. Vanhat hinnat jäivät voimaan.'
 
@@ -118,13 +118,13 @@ def main():
     try: d = json.load(open('hinnat.json', encoding='utf-8'))
     except FileNotFoundError: d = {'t': {}, 'h': {}}
     if '--upota' not in sys.argv:
-        nyt = datetime.now(ZoneInfo('Europe/Helsinki')); rivit = json.loads(subprocess.check_output(['node', 'rivit.js', 'index.html']))
-        with ThreadPoolExecutor(len(KAUPAT)) as x: tulos = dict(zip(KAUPAT, x.map(lambda k: hae(k, [y for y in rivit if y['s'] == k]), KAUPAT)))
-        yht, osat, uudet = [], [], []
+        nyt = datetime.now(ZoneInfo('Europe/Helsinki')); nahdyt = lue('nahdyt.json', {}); rivit = json.loads(subprocess.check_output(['node', 'rivit.js', 'index.html']))
+        with ThreadPoolExecutor(len(KAUPAT)) as x: tulos = dict(zip(KAUPAT, x.map(lambda k: hae(k, [y for y in rivit if y['s'] == k], nahdyt), KAUPAT)))
+        yht, osat, tuotteet, huom = [], [], {}, {}
         for k, q in tulos.items():
             osat += ['', f'## {KAUPAT[k][0]}', '']
             if isinstance(q, str): osat += [q]; yht += [f'| {KAUPAT[k][0]} | ohitettu | | | |']; continue
-            d['h'][k], r, n, uu = q; d['t'][k] = f'{nyt.day}.{nyt.month}.{nyt.year}'; uudet += uu; m = lambda a: len(r.get(a, []))
+            d['h'][k], r, n, (tuotteet[k], seen, huom[k]) = q; nahdyt[k] = sorted(seen) if seen is not None else nahdyt.get(k, []); d['t'][k] = f'{nyt.day}.{nyt.month}.{nyt.year}'; m = lambda a: len(r.get(a, []))
             yht += [f"| {KAUPAT[k][0]} | {n} | {m('Hinta muuttui')} | {m('Loppunut tai vain jälkitoimituksena')} | {m('Taas varastossa')} |"]
             osat += [f'Tarkistettu {n} hintaa.']
             for a, rr in r.items(): osat += ['', f'### {a} ({len(rr)})', ''] + ['- ' + z for z in sorted(rr)[:200]]
@@ -132,7 +132,11 @@ def main():
         ulos = ['# Hintahaun raportti', '', f'Aloitettu {nyt.day}.{nyt.month}.{nyt.year} klo {nyt:%H.%M}', '', '| Kauppa | Tarkistettu | Hinta muuttui | Loppunut | Taas varastossa |', '|---|---|---|---|---|'] + yht + osat
         open('raportti.md', 'w', encoding='utf-8').write('\n'.join(ulos) + '\n'); print('\n'.join(ulos[:25]))
         json.dump(d, open('hinnat.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True)
-        json.dump(uudet, open('uudet.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+        # Uutuudet: varmat osumat sivulle, muut listalle
+        pv = f'{nyt.day}.{nyt.month}.{nyt.year}'; lisatyt = lue('lisatyt.json', []); uudet, lista = U.kasittele(tuotteet, rivit, lisatyt, lue('uudet.json', []), set(lue('hylatyt.json', [])), pv)
+        for f, x in (('lisatyt.json', lisatyt + uudet), ('uudet.json', lista)): open(f, 'w', encoding='utf-8').write('[\n' + ',\n'.join(json.dumps(y, ensure_ascii=False) for y in x) + '\n]\n')
+        open('nahdyt.json', 'w').write('{\n' + ',\n'.join(json.dumps(k) + ':' + json.dumps(v, separators=(',', ':')) for k, v in sorted(nahdyt.items())) + '\n}\n')
+        open('uutuudet.md', 'w', encoding='utf-8').write(U.raportti(uudet, lista, huom, KAUPAT, pv))
     open('index.html', 'w', encoding='utf-8', newline='').write(upota(t, d))
 
 
