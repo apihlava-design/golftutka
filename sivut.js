@@ -12,8 +12,8 @@ const e=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&q
 const lue=f=>{try{return fs.readFileSync(f,'utf8')}catch{return''}};
 fs.mkdirSync('mailat',{recursive:true});
 // Yhteiset tiedostot etusivulta: tyyli, fontti ja logo
-const font=H.match(/url\(data:font\/woff2;base64,([^)]+)\)/)[1],logo=H.match(/class="logo"[^>]*src="data:image\/webp;base64,([^"]+)"/)[1],ikoni=H.match(/rel="icon"[^>]*base64,([^"]+)"/)[1];
-fs.writeFileSync('mailat/archivo.woff2',Buffer.from(font,'base64'));fs.writeFileSync('mailat/logo.webp',Buffer.from(logo,'base64'));fs.writeFileSync('mailat/ikoni.png',Buffer.from(ikoni,'base64'));
+const font=H.match(/url\(data:font\/woff2;base64,([^)]+)\)/)[1],logo=H.match(/class="logo"[^>]*src="data:image\/webp;base64,([^"]+)"/)[1];
+fs.writeFileSync('mailat/archivo.woff2',Buffer.from(font,'base64'));fs.writeFileSync('mailat/logo.webp',Buffer.from(logo,'base64'));
 const css=[...H.matchAll(/<style>([\s\S]*?)<\/style>/g)].map(x=>x[1]).join('\n').replace(/data:font\/woff2;base64,[^)]+/,'archivo.woff2');
 if(css.split('{').length!=css.split('}').length)throw Error('Tyylien aaltosulut eivät täsmää');
 // Version tunnus osoitteessa: selain hakee uuden tyylin heti, kun se muuttuu
@@ -37,7 +37,12 @@ const sivu=({v,title,desc,url,h1,polku,body,ld,idx=true})=>`<!DOCTYPE html>
 <title>${e(title)}</title>
 <meta name="description" content="${e(desc)}">
 ${idx?'':'<meta name="robots" content="noindex,follow">\n'}<link rel="canonical" href="${OS+url}">
-<link rel="icon" type="image/png" href="${v}mailat/ikoni.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/mailat/ikoni-192.png">
+<link rel="apple-touch-icon" href="/mailat/ikoni.png">
+<meta property="og:site_name" content="Golftutka">
+<meta property="og:title" content="${e(title)}">
+<meta property="og:description" content="${e(desc)}">
+<meta property="og:image" content="${OS}mailat/jako.png">
 <link rel="stylesheet" href="${v}mailat/tyyli.css?v=${TV}">
 ${ld?`<script type="application/ld+json">${JSON.stringify(ld).replace(/</g,'\\u003c')}</script>\n`:''}</head>
 <body>
