@@ -251,7 +251,7 @@ MONTA = re.compile(r'\b[2-9] ?-?(pack|kpl|pcs|tusinaa|dz|dozen|dusin)|kaksi tusi
 TURHA = set(('golf the with for and by w left right lh rh mlh mrh oikea vasen oikeakätinen vasenkätinen oikeakätiselle vasenkätiselle kätinen hand handed rechts links rechtshand linkshand miesten naisten miehet naiset men mens women womens wmns ladies lady damen herren unisex new uusi uutuus tarjous sale '
     'driver draiveri drivers fairway wood woods fairwaywood väyläpuu puu holz hybrid hybridi rescue utility iron irons rauta raudat rautasetti rautamailat rautamaila eisen eisensatz set wedge wedget putter putteri putterit rangefinder laser etäisyysmittari golfkello watch gps kello kiikari launch monitor '
     'ball balls golfball golfballs golfpallo golfpallot pallo pallot tusina dozen dz 12 pack kpl golfbälle white black blue red yellow green orange pink grey gray silver gold navy matte matt valkoinen musta sininen punainen keltainen vihreä oranssi pinkki harmaa hopea kulta weiß schwarz gelb grau '
-    'graphite grafiitti steel teräs stahl stiff regular senior x-stiff r s a l x r2 sr lite ladies flex shaft std standard').split()) - {'x', '12', 'pack'}
+    'graphite grafiitti steel teräs stahl stiff regular senior x-stiff r s a l x r2 sr lite ladies flex shaft std standard fw hy rw grips').split()) - {'x', '12', 'pack'}
 VARI = {'white', 'black', 'blue', 'chrome', 'silver'}
 
 
@@ -283,8 +283,9 @@ class Mallisto:
 
     def tunnista(self, k, nimi, vihje='', c=None):
         """-> (ryhmä, merkki, malli, käsi) tai (ryhmä, None, None, käsi), jos ryhmä on selvä mutta malli uusi tai epävarma"""
-        c = c or laji(nimi, vihje); kasi = 'L' if re.search(r'\b(vasen\w*|left|lh|mlh|links\w*|vasuri)\b', nimi, re.I) and not re.search(r'left dash', nimi, re.I) else 'R'
-        if not c: return None
+        c = c or laji(nimi, vihje); kasi = 'L' if re.search(r'\b(vasen\w*|left|lh|mlh|links\w*|vasuri)\b', nimi, re.I) and not re.search(r'left dash', nimi, re.I) or re.search(r'left handed|vasenk', vihje, re.I) else 'R'
+        if not c and re.search(r'golf pride|super ?stroke|lamkin|jumbo ?max|\bwinn\b', nimi, re.I): c = 'gr'
+        if not c or re.search(r'demo|käytet|kaytet|\bused\b|outlet-maila', vihje, re.I): return None
         ei = (c, None, None, kasi)
         if c in ('gr', 'pg'):
             if MONTA.search(nimi): return None

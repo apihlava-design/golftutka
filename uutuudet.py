@@ -48,7 +48,7 @@ def sivu(k, K, u):
     h = re.search(r'<h1[^>]*>(.*?)</h1>', t, re.S); ti = re.search(r'<title[^>]*>(.*?)</title>', t, re.S); h = puhdas(h[1]) if h else ''; ti = puhdas(ti[1]) if ti else ''
     polku = []
     for j in re.findall(r'<script[^>]*ld\+json[^>]*>(.*?)</script>', t, re.S):
-        if 'BreadcrumbList' in j: polku += re.findall(r'"name"\s*:\s*"([^"]{2,60})"', j[j.index('BreadcrumbList'):])[:8]
+        if 'BreadcrumbList' in j: polku += [html.unescape(re.sub(r'\\u([0-9a-fA-F]{4})', lambda m: chr(int(m[1], 16)), x)) for x in re.findall(r'"name"\s*:\s*"([^"]{2,90})"', j[j.index('BreadcrumbList'):])[:8]]
     v = L.ld(t); m = re.search(r'data-gb-price-old>([^<]*)</s>(?:(?!data-gb-price>).)*data-gb-price>([^<]+)<|data-gb-price>([^<]+)<', t, re.S)
     if m and v:
         e = lambda s: float(re.sub(r'[^\d.]', '', html.unescape(s or '').replace(',', '.')) or 0); v = [[e(m[2] or m[3]), e(m[1]), 1 if any(x[2] == 1 for x in v) else 0, '']]
@@ -86,7 +86,7 @@ def kasittele(tuotteet, rivit, lisatyt, odottaa, hylatyt, pv):
     ehd, lista = {}, {x['u']: x for x in odottaa if unquote(x['u']).rstrip('/') not in sivulla and x['u'] not in hylatyt}
     for k, tt in tuotteet.items():
         for t in tt:
-            u = t['u']; v = [y for y in t['v'] if y[2] == 1 and y[0] > 0]
+            u = t['u']; v = [y for y in t['v'] if y[2] == 1 and y[0] > 0]; arvoitus = not v and k == 'U'; v = v or [y for y in t['v'] if arvoitus and y[2] == -1 and y[0] > 0]
             if u in lista and not v: lista[u]['loppu'] = 1
             if not v or u in hylatyt or unquote(u).rstrip('/') in sivulla: continue
             if u in lista: lista[u].pop('loppu', 0)
@@ -98,7 +98,8 @@ def kasittele(tuotteet, rivit, lisatyt, odottaa, hylatyt, pv):
             if b:
                 if (k, c, b, n, h) in on: continue  # toinen väri tai koko mallista, joka kaupalla on jo sivulla
                 H = M.hinnat.get((c, b, n), []); r.update(b=b, n=n, h=h)
-                if not H: syy = f'sama malli kuin {n}, mutta sille ei ole nyt muita hintoja'
+                if arvoitus: syy = f'sama malli kuin {n}, mutta kauppa ei kerro varastoa'
+                elif not H: syy = f'sama malli kuin {n}, mutta sille ei ole nyt muita hintoja'
                 elif not .55 * min(H) <= x[0] <= 1.5 * max(H): syy = f'sama malli kuin {n}? Hinta poikkeaa paljon muista ({min(H):g}–{max(H):g} €)'
                 else:
                     a = (k, c, b, n, h)
