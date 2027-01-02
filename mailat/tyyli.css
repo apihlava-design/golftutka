@@ -121,6 +121,8 @@ footer h2{font-size:18px;margin-bottom:6px}.some{grid-column:1/-1}.some b{color:
 .kg{border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px}.kg h4{margin:0 0 6px;font-size:17px}
 .kg li,.ko li{display:flex;justify-content:space-between;gap:14px;padding:7px 0}.kg li b,.ko b{white-space:nowrap}.kg a{color:var(--link);font-weight:600;text-underline-offset:3px;display:inline-block;padding:4px 0}.kv{display:block}.kf{border-top:1px dashed var(--line);color:var(--mut)}
 .kt{display:flex;justify-content:space-between;align-items:baseline;font-size:18px;font-weight:650}.kt b{font-size:26px}
+.vb{margin:12px 0 0;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--ball);background:none;color:#fff;font-weight:650;font-size:15px}.vb i{font-style:normal;color:var(--ball);margin-right:8px}.fbl{margin-right:10px}
+#ohje{width:min(430px,94vw);max-width:none;max-height:96dvh;margin:auto;border:0;border-radius:20px;padding:12px 16px 16px;background:var(--bg);color:var(--ink);overflow:auto}#ohje::backdrop{background:#000b}#ohje .dh{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px}#ohje h2{font-size:20px}#ohje video{display:block;margin:auto;max-width:100%;height:min(calc(96dvh - 130px),720px);aspect-ratio:9/16;border-radius:14px;background:#0f4a33}#ohje .hint{margin:8px 0 0}
 #kori summary{min-height:44px;display:flex;align-items:center;font-weight:650;color:var(--link);cursor:pointer}
 
 
