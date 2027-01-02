@@ -3,7 +3,7 @@ on: workflow_dispatch
 jobs:
   k:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - run: python3 kokeilu.py
