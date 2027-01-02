@@ -186,8 +186,8 @@ footer h2{font-size:18px;margin-bottom:6px}.some{grid-column:1/-1}.some b{color:
 .kt{display:flex;justify-content:space-between;align-items:baseline;font-size:18px;font-weight:650}.kt b{font-size:26px}
 #kori summary{min-height:44px;display:flex;align-items:center;font-weight:650;color:var(--link);cursor:pointer}
 </style>
-<button id="korib" hidden><span>Ostoskori</span><b id="korin" data-nt></b></button>
-<dialog id="kori" aria-labelledby="korih"><div class="dh"><h2 id="korih">Ostoskori</h2><button class="btn" id="korix">Sulje</button></div><p class="hint">Kori on vain vertailua varten. Ostokset teet kauppojen omilla sivuilla.</p><ul id="koril"></ul><div id="korio"></div></dialog>
+<button id="korib" hidden><span>Ostoslista</span><b id="korin" data-nt></b></button>
+<dialog id="kori" aria-labelledby="korih"><div class="dh"><h2 id="korih">Ostoslista</h2><button class="btn" id="korix">Sulje</button></div><p class="hint">Lista on vain vertailua varten. Ostokset teet kauppojen omilla sivuilla.</p><ul id="koril"></ul><div id="korio"></div></dialog>
 <style>
 .fbl{margin-top:12px;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #fff;background:none;color:#fff;font-weight:650;font-size:15px}
 .fb{padding-block:36px 40px;border-top:1px solid var(--line)}
@@ -8017,11 +8017,11 @@ $('max').oninput=e=>{const v=+e.target.value;S.max=v>=+e.target.max?null:v;$('ma
 $('max').onchange=draw;
 for(const i of['sale','multi'])$(i).onchange=e=>{S[i]=e.target.checked;go()};
 $('unk').onchange=e=>{S.unk=e.target.checked;go()};
-// OSTOSKORI: K = [{k: malli, q: määrä, h: kätisyys}]. Vertaa kaikkien tuotteiden yhteishintaa yhdestä kaupasta ja eri kaupoista, toimitus mukana.
+// OSTOSLISTA: K = [{k: malli, q: määrä, h: kätisyys}]. Vertaa kaikkien tuotteiden yhteishintaa yhdestä kaupasta ja eri kaupoista, toimitus mukana.
 const kid=m=>[m.c,m.b,m.n,m.y||'',m.w?'w':''].join('|'),KM=new Map(ALL.map(m=>[kid(m),m])),ARV=10;let K=[];
 try{K=JSON.parse(localStorage.getItem('gmkori')||'[]').filter(x=>KM.has(x.k))}catch{}
 const inK=m=>K.some(x=>x.k==kid(m)),esc=s=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;');
-function kbtn(m){const y=inK(m);return`<button class="kb" data-kori="${esc(kid(m))}" aria-pressed="${y}">${y?'Korissa':'Lisää koriin'}</button>`}
+function kbtn(m){const y=inK(m);return`<button class="kb" data-kori="${esc(kid(m))}" aria-pressed="${y}">${y?'Listalla':'Lisää listalle'}</button>`}
 const hv=(o,h)=>(o.v||[]).filter(x=>h=='L'?x.h=='L'||o.h=='L'&&x.h!='R':x.h!='L'),club=m=>!LAI.includes(m.c);
 // Kaupan halvin tarjous tuotteelle valitulla kätisyydellä; loppuneet jäävät pois
 const koff=(m,h)=>{const r={};for(const o of m.offs){if(!o.deep||!inReg(o))continue;const c=club(m);
@@ -8039,14 +8039,14 @@ function best(I){const C=I.map(x=>Object.keys(x.o)),n=C.reduce((a,c)=>a*c.length
  let w=null;for(const s0 of st){b=null;t(s0);for(let m=true;m;){m=false;const a=b.a;for(let i=0;i<a.length;i++)for(const s of C[i])if(s!=a[i])m=t(a.map((z,j)=>j==i?s:z))||m;
   for(const x of new Set(a))for(const y of new Set(C.flat()))if(x!=y)m=t(a.map((z,j)=>z==x&&I[j].o[y]?y:z))||m}if(!w||b.rank<w.rank)w=b}return w}
 const kn=()=>K.reduce((a,x)=>a+x.q,0);
-const ksave=()=>{try{localStorage.setItem('gmkori',JSON.stringify(K))}catch{}$('korib').hidden=!K.length;$('korin').textContent=kn();for(const b of document.querySelectorAll('[data-kori]')){const y=K.some(x=>x.k==b.dataset.kori);b.setAttribute('aria-pressed',y);b.textContent=y?'Korissa':'Lisää koriin'}};
+const ksave=()=>{try{localStorage.setItem('gmkori',JSON.stringify(K))}catch{}$('korib').hidden=!K.length;$('korin').textContent=kn();for(const b of document.querySelectorAll('[data-kori]')){const y=K.some(x=>x.k==b.dataset.kori);b.setAttribute('aria-pressed',y);b.textContent=y?'Listalla':'Lisää listalle'}};
 const r2=x=>eur(Math.round(x*100)/100),sumr=p=>`<p class="kt"><span>Yhteensä</span><b>${r2(p.tot)}</b></p>${p.unk?'<p class="hint">Lisäksi toimituskulut, jotka näkyvät vasta kassalla.</p>':''}`;
 const grp=(z,links)=>`<div class="kg"><h4>${SH[z.s][0]} <small>${SH[z.s][2]}</small></h4><ul>${z.l.map(l=>`<li><span>${links?`<a href="${l.u}" target="_blank" rel="noopener">${BR[l.m.b]} ${l.m.n}</a>`:`${BR[l.m.b]} ${l.m.n}`}${l.q>1?` <small data-nt>× ${l.q}</small>`:''}${l.ok?'':'<small class="kv">Tarkasta varastotilanne</small>'}</span><b>${r2(l.p*l.q)}</b></li>`).join('')}<li class="kf"><span>Toimitus</span>${z.fee==null?'<span>tarkista kassalta</span>':`<b>${r2(z.fee)}</b>`}</li></ul></div>`;
 function kori(){
  const R=K.map(x=>{const m=KM.get(x.k);return{...x,m,o:koff(m,x.h)}}),I=R.filter(x=>Object.keys(x.o).length),no=R.filter(x=>!Object.keys(x.o).length);
  $('koril').innerHTML=R.map(x=>`<li><div><b>${BR[x.m.b]} ${x.m.n}</b><small>${[CT[x.m.c],x.m.c=='pa'?'12 palloa':'',x.m.w?'Naiset':''].filter(Boolean).join(', ')}</small>${club(x.m)&&(hasL(x.m)||x.h=='L')?`<span class="kh"><button data-kh="R" data-kk="${esc(x.k)}" aria-pressed="${x.h!='L'}">Oikea</button><button data-kh="L" data-kk="${esc(x.k)}" aria-pressed="${x.h=='L'}">Vasen</button></span>`:''}</div><div class="kq"><button data-kq="-1" data-kk="${esc(x.k)}"><span class="vh">${x.q>1?'Vähennä':'Poista'}</span><i aria-hidden="true" data-nt>${x.q>1?'−':'×'}</i></button><span data-nt>${x.q}</span><button data-kq="1" data-kk="${esc(x.k)}"${x.q>8?' disabled':''}><span class="vh">Lisää yksi</span><i aria-hidden="true" data-nt>+</i></button></div></li>`).join('');
  let h='';
- if(!K.length)h='<div class="empty"><h3>Kori on tyhjä</h3><p>Paina tuotteen kohdalla ”Lisää koriin”. Näet täällä, mistä kaikki saa halvimmalla.</p></div>';
+ if(!K.length)h='<div class="empty"><h3>Lista on tyhjä</h3><p>Paina tuotteen kohdalla ”Lisää listalle”. Näet täällä, mistä kaikki saa halvimmalla.</p></div>';
  else{if(no.length)h+=`<p class="kn">Ei hintaa valitulla alueella tai kätisyydellä, joten ei mukana laskussa: <span>${no.map(x=>BR[x.m.b]+' '+x.m.n).join(', ')}</span></p>`;
   if(I.length){const sh=Object.keys(SH),one=sh.filter(s=>I.every(x=>x.o[s])).map(s=>plan(I,I.map(()=>s))).sort((a,b)=>a.rank-b.rank),mix=best(I),o1=one[0];
    const d=o1?Math.round((o1.tot-mix.tot)*100)/100:0,same=mix.L.length==1;
@@ -8055,11 +8055,11 @@ function kori(){
    h+=`<section><h3>${I.length>1?'Kaikki samasta kaupasta':'Halvin kauppa'}</h3>`;
    if(o1)h+=grp(o1.L[0],1)+sumr(o1)+(one.length>1?`<details><summary>Muut kaupat, joista saa kaikki</summary><ul class="ko">${one.slice(1).map(p=>`<li><span>${SH[p.a[0]][0]}${p.unk?' <small>+ toimitus</small>':''}</span><b>${r2(p.tot)}</b></li>`).join('')}</ul></details>`:'');
    else{const c=sh.map(s=>({s,J:I.filter(x=>x.o[s])})).filter(x=>x.J.length).map(x=>({...x,p:plan(x.J,x.J.map(()=>x.s))})).sort((a,b)=>b.J.length-a.J.length||a.p.rank-b.p.rank)[0];
-    h+=`<p>Mikään kauppa ei myy kaikkia koriin valittuja tuotteita. Eniten niitä löytyy täältä:</p>${grp(c.p.L[0],1)}<p class="hint"><span>Puuttuu:</span> <span>${I.filter(x=>!x.o[c.s]).map(x=>BR[x.m.b]+' '+x.m.n).join(', ')}</span></p>${sumr(c.p)}`}
+    h+=`<p>Mikään kauppa ei myy kaikkia listan tuotteita. Eniten niitä löytyy täältä:</p>${grp(c.p.L[0],1)}<p class="hint"><span>Puuttuu:</span> <span>${I.filter(x=>!x.o[c.s]).map(x=>BR[x.m.b]+' '+x.m.n).join(', ')}</span></p>${sumr(c.p)}`}
    h+='</section>';
    if(I.length>1)h+=`<section><h3>Halvimmat eri kaupoista</h3>${same?'<p>Sama kauppa on halvin myös toimituskulut mukaan laskien.</p>':mix.L.sort((a,b)=>b.sum-a.sum).map(z=>grp(z,1)).join('')+sumr(mix)}</section>`;
    h+=`<p class="hint">Hinnat ovat kaupan halvimman version hintoja. Tarkista loft, jäykkyys, varasto ja toimituskulut kaupasta ennen tilaamista. Jos kauppa näyttää toimituskulut vasta kassalla, vertailussa käytetään arviota 10 €.</p>`}
-  h+='<button class="txt" id="koriclr">Tyhjennä kori</button>'}
+  h+='<button class="txt" id="koriclr">Tyhjennä lista</button>'}
  $('korio').innerHTML=h;ksave()}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
  if(d.kori){const i=K.findIndex(x=>x.k==d.kori);if(i<0)K.push({k:d.kori,q:1,h:S.hand=='L'?'L':'R'});else K.splice(i,1);ksave()}
@@ -8262,19 +8262,19 @@ Palaute kopioitu. Liitä se viestiin.|Kopierat. Klistra in det i ett meddelande.
 Kopiointi ei onnistunut. Valitse teksti ja kopioi se itse.|Kopieringen misslyckades. Markera texten och kopiera den själv.|Copying failed. Select the text and copy it yourself.
 Painike avaa oman sähköpostisi. Viestiin lisätään sivun versio, kieli, näytön leveys ja valittu osasto.|Knappen öppnar din egen e-post. Sidans version, språk, skärmbredd och vald avdelning läggs till i meddelandet.|The button opens your own email. The page version, language, screen width and chosen section are added to the message.
 Golfvälineiden ja golfmailojen hintavertailu – Golftutka|Prisjämförelse för golfutrustning och golfklubbor – Golftutka|Golf equipment and golf club price comparison – Golftutka
-Ostoskori|Varukorg|Basket
-Lisää koriin|Lägg i korgen|Add to basket
-Korissa|I korgen|In basket
-Kori on vain vertailua varten. Ostokset teet kauppojen omilla sivuilla.|Korgen är bara till för jämförelse. Du handlar på butikernas egna sidor.|The basket is only for comparing. You buy on the shops' own sites.
-Kori on tyhjä|Korgen är tom|Your basket is empty
-Paina tuotteen kohdalla ”Lisää koriin”. Näet täällä, mistä kaikki saa halvimmalla.|Tryck på ”Lägg i korgen” vid en produkt. Här ser du var allt är billigast.|Press “Add to basket” on a product. Here you see where everything costs least.
+Ostoslista|Inköpslista|Shopping list
+Lisää listalle|Lägg till i listan|Add to list
+Listalla|I listan|On list
+Lista on vain vertailua varten. Ostokset teet kauppojen omilla sivuilla.|Listan är bara till för jämförelse. Du handlar på butikernas egna sidor.|The list is only for comparing. You buy on the shops' own sites.
+Lista on tyhjä|Listan är tom|Your list is empty
+Paina tuotteen kohdalla ”Lisää listalle”. Näet täällä, mistä kaikki saa halvimmalla.|Tryck på ”Lägg till i listan” vid en produkt. Här ser du var allt är billigast.|Press “Add to list” on a product. Here you see where everything costs least.
 Ei hintaa valitulla alueella tai kätisyydellä, joten ei mukana laskussa:|Inget pris för valt område eller vald hand, ingår därför inte:|No price for the chosen region or hand, so not included:
 Kaikki kannattaa ostaa samasta kaupasta.|Det lönar sig att köpa allt i samma butik.|Buying everything from one shop is cheapest.
 Eri kaupoista keräämällä hinta voi olla edullisempi. Tarkista toimituskulut kassalta.|Det kan bli billigare att handla i olika butiker. Kontrollera frakten i kassan.|Using different shops may cost less. Check delivery costs at checkout.
 Eri kaupoista keräämällä säästät|Genom att handla i olika butiker sparar du|By using different shops you save
 Kaikki samasta kaupasta|Allt från samma butik|Everything from one shop
 Muut kaupat, joista saa kaikki|Andra butiker som har allt|Other shops that have everything
-Mikään kauppa ei myy kaikkia koriin valittuja tuotteita. Eniten niitä löytyy täältä:|Ingen butik har alla produkter i korgen. Flest finns här:|No shop has every product in your basket. This one has the most:
+Mikään kauppa ei myy kaikkia listan tuotteita. Eniten niitä löytyy täältä:|Ingen butik har alla produkter i listan. Flest finns här:|No shop has every product on your list. This one has the most:
 Puuttuu:|Saknas:|Missing:
 Halvimmat eri kaupoista|Billigast från olika butiker|Cheapest from different shops
 Sama kauppa on halvin myös toimituskulut mukaan laskien.|Samma butik är billigast även med frakt.|The same shop is cheapest with delivery included.
@@ -8284,7 +8284,7 @@ Toimitus|Frakt|Delivery
 tarkista kassalta|se kassan|see checkout
 Lisäksi toimituskulut, jotka näkyvät vasta kassalla.|Frakt tillkommer och visas först i kassan.|Plus delivery, shown only at checkout.
 Hinnat ovat kaupan halvimman version hintoja. Tarkista loft, jäykkyys, varasto ja toimituskulut kaupasta ennen tilaamista. Jos kauppa näyttää toimituskulut vasta kassalla, vertailussa käytetään arviota 10 €.|Priserna gäller butikens billigaste version. Kontrollera loft, flex, lager och frakt i butiken innan du beställer. Om frakten visas först i kassan räknar vi med 10 €.|Prices are for each shop's cheapest version. Check loft, flex, stock and delivery in the shop before ordering. If delivery is shown only at checkout, we assume €10.
-Tyhjennä kori|Töm korgen|Empty basket
+Tyhjennä lista|Töm listan|Clear list
 Vähennä|Minska|Decrease
 Poista|Ta bort|Remove
 Samasta kaupasta|Från samma butik|From one shop
