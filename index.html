@@ -8447,8 +8447,10 @@ pa|I|Pro V1|||product/pro-v1/005PV1T.html
 pa|I|Pro V1x|||*explore-golf-balls/
 pa|I|TruFeel|||*explore-golf-balls/`.split('\n')){if(l[0]=='@'){h=l.slice(1);continue}const i=l.lastIndexOf('|');VML.set(l.slice(0,i),l[i+1]=='*'?'*'+h+l.slice(i+2):h+l.slice(i+1))}}
 const YTS={dr:'driver',fw:'fairway wood',hy:'hybrid',di:'driving iron',ir:'irons',we:'wedge',pu:'putter',pa:'golf ball',em:'golf rangefinder',gp:'golf GPS',lm:'launch monitor'};
-const lisat=m=>{const u=VML.get([m.c,m.b,m.n,m.y||'',m.w?'w':''].join('|')),q=BR[m.b]+' '+m.n.replace(/\(.*?\)/g,' ').replace('grafiitti','')+' '+YTS[m.c]+' review';
- return`<p class="lx"><a href="https://www.youtube.com/results?search_query=${encodeURIComponent(q.replace(/\s+/g,' ')).replace(/'/g,'%27')}" target="_blank" rel="noopener">Arvioita YouTubessa</a>${u?`<a href="${u.replace('*','')}" target="_blank" rel="noopener">${u[0]=='*'?'Valmistajan mallisto':'Valmistajan sivu'}</a>`:''}</p>`};
+// Valmistajat, jotka estävät automaattisen haun: etusivu, kun tuotesivua ei ole löydetty muuten
+const VME={T:'https://www.taylormadegolf.eu/',I:'https://www.titleist.eu/',BS:'https://www.bridgestonegolf.com/'};
+const lisat=m=>{const e=m.n.startsWith('Scotty Cameron')?'https://www.scottycameron.com/':VME[m.b],u=VML.get([m.c,m.b,m.n,m.y||'',m.w?'w':''].join('|'))||(e?'!'+e:''),q=BR[m.b]+' '+m.n.replace(/\(.*?\)/g,' ').replace('grafiitti','')+' '+YTS[m.c]+' review';
+ return`<p class="lx"><a href="https://www.youtube.com/results?search_query=${encodeURIComponent(q.replace(/\s+/g,' ')).replace(/'/g,'%27')}" target="_blank" rel="noopener">Arvioita YouTubessa</a>${u?`<a href="${u.replace(/^[*!]/,'')}" target="_blank" rel="noopener">${u[0]=='!'?'Valmistajan etusivu':u[0]=='*'?'Valmistajan mallisto':'Valmistajan sivu'}</a>`:''}</p>`};
 const lkt=n=>`Katso ${n} ${n==1?'kauppa':'kauppaa'} lisää`;
 const kl=(m,o)=>o.length?`<p class="kl">${MS?`<a href="mailat/${slug(m)}">${kpl(m,o).replace(/^Näkyvissä \d+ \/ /,'Näytä kaikki ')}</a>`:`<span>${kpl(m,o)}</span>`}</p>`:'';
 const LKS={};{const sl=s=>s.toLowerCase().replace(/½/g,' 1-2 ').normalize('NFD').replace(/[\u0300-\u036f']/g,'').replace(/\+/g,'-plus').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''),n={};
@@ -8788,6 +8790,7 @@ Videon lataaminen ei onnistunut. Yritä myöhemmin uudelleen.|Videon kunde inte 
 Näytä vähemmän|Visa färre|Show fewer
 Arvioita YouTubessa|Recensioner på YouTube|Reviews on YouTube
 Valmistajan sivu|Tillverkarens sida|Manufacturer's page
+Valmistajan etusivu|Tillverkarens startsida|Manufacturer's homepage
 Valmistajan mallisto|Tillverkarens sortiment|Manufacturer's range
 Vähennä|Minska|Decrease
 Poista|Ta bort|Remove
