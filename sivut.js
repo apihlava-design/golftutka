@@ -28,6 +28,7 @@ footer a{color:var(--link)}
 const sivu=({v,title,desc,url,h1,polku,body,ld,idx=true})=>`<!DOCTYPE html>
 <html lang="fi">
 <head>
+<script>if(location.protocol=='http:'&&/(^|\\.)golftutka\\.fi$/.test(location.hostname))location.replace('https:'+location.href.slice(5))</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${e(title)}</title>
@@ -43,7 +44,7 @@ ${ld?`<script type="application/ld+json">${JSON.stringify(ld).replace(/</g,'\\u0
 <main class="wrap s">
 ${body}
 </main>
-<footer><div class="wrap"><div><h2>Mistä hinnat tulevat</h2><p>Golftutka vertaa uusien golfmailojen, golfpallojen, etäisyysmittareiden, golfkellojen ja lyöntitutkien hintoja ${Object.keys(SH).length} verkkokaupassa. Päivä hinnan alla kertoo, milloin se on viimeksi tarkistettu. Hinnat saattavat päivittyä viiveellä, joten tarkista lopullinen hinta aina kaupasta.</p></div><div><h2>Palaute</h2><p>Huomasitko virheen? Kirjoita osoitteeseen <a href="mailto:info@golftutka.fi">info@golftutka.fi</a>.${TS?` <a href="${v}mailat/tietosuoja.html">Tietosuojaseloste</a>`:''}</p></div>${SOME}</div></footer>
+<footer><div class="wrap"><div><h2>Mistä hinnat tulevat</h2><p>Golftutka vertaa uusien golfmailojen, golfpallojen, etäisyysmittareiden, golfkellojen ja lyöntitutkien hintoja ${Object.keys(SH).length} verkkokaupassa. Päivä hinnan alla kertoo, milloin se on viimeksi tarkistettu. Hinnat saattavat päivittyä viiveellä, joten tarkista lopullinen hinta aina kaupasta.</p></div><div><h2>Palaute</h2><p>Huomasitko virheen? <a href="${v}#palaute">Lähetä palautetta lomakkeella</a> tai kirjoita osoitteeseen <a href="mailto:info@golftutka.fi">info@golftutka.fi</a>.${TS?` <a href="${v}mailat/tietosuoja.html">Tietosuojaseloste</a>`:''}</p></div>${SOME}</div></footer>
 <script src="${v}mailat/laskuri.js" defer></script>
 </body>
 </html>
@@ -99,11 +100,11 @@ for(const c of Object.keys(CT)){
   body:`<p>${L.length} mallia ${mk.length} valmistajalta. Valitse malli, niin näet hinnat kaupoittain.</p>`+mk.map(b=>`\n<h2>${BR[b]}</h2><ul class="lst">${L.filter(r=>r.m.b==b).map(r=>rivi(r,'../../')).join('')}</ul>`).join('')}),true)}
 kirjoita('mailat/index.html','mailat/',sivu({v:'../',url:'mailat/',title:'Kaikki golfvälineet tuoteryhmittäin | Golftutka',desc:'Hintavertailu tuoteryhmittäin: draiverit, väyläpuut, hybridit, rautasetit, wedget, putterit, golfpallot, etäisyysmittarit, golfkellot ja lyöntitutkat.',h1:'Kaikki golfvälineet',polku:[['Golftutka',''],['Kaikki tuotteet',null]],
  body:`<ul class="lst">${hub.map(([c,u,n])=>`<li><a href="../${u}">${CT[c]}</a><span>${n} mallia</span></li>`).join('')}</ul><p style="margin-top:24px"><a class="cta" href="../">Avaa hintavertailu</a></p>`}),true);
-if(TS){const u='mailat/tietosuoja.html',s=sivu({v:'../',url:u,idx:true,title:'Tietosuojaseloste | Golftutka',desc:'Mitä tietoja Golftutka käsittelee, miksi ja kuinka kauan.',h1:'Tietosuojaseloste',polku:[['Golftutka',''],['Tietosuojaseloste',null]],body:`<p>Päivitetty 1.1.2027</p>
-<p>Golftutkaa voi käyttää ilman kirjautumista ja nimeä. Emme käytä mainosseurantaa emmekä myy tietoja. Laskemme kävijämääriä vain yhteislukuina, ilman evästeitä ja ilman tietoa siitä, kuka kävijä on. Henkilötietoja käsittelemme lähinnä silloin, kun lähetät meille sähköpostia.</p>
+if(TS){const u='mailat/tietosuoja.html',s=sivu({v:'../',url:u,idx:true,title:'Tietosuojaseloste | Golftutka',desc:'Mitä tietoja Golftutka käsittelee, miksi ja kuinka kauan.',h1:'Tietosuojaseloste',polku:[['Golftutka',''],['Tietosuojaseloste',null]],body:`<p>Päivitetty 2.1.2027</p>
+<p>Golftutkaa voi käyttää ilman kirjautumista ja nimeä. Emme käytä mainosseurantaa emmekä myy tietoja. Laskemme kävijämääriä vain yhteislukuina, ilman evästeitä ja ilman tietoa siitä, kuka kävijä on. Henkilötietoja käsittelemme lähinnä silloin, kun lähetät meille palautetta tai sähköpostia.</p>
 <h2>Rekisterinpitäjä</h2><p>${e(NIMI||'[NIMI PUUTTUU]')}, Golftutka (golftutka.fi)<br>Sähköposti: <a href="mailto:info@golftutka.fi">info@golftutka.fi</a></p>
 <h2>Mitä tietoja käsittelemme ja miksi</h2>
-<p><b>Palaute ja muut viestit.</b> Kun lähetät sähköpostia, saamme osoitteesi, mahdollisen nimesi ja viestin sisällön. Palautelomake avaa oman sähköpostisi ja lisää viestiin sivun version, kielen, näytön leveyden ja valitun osaston. Näet nämä tiedot ennen lähettämistä. Käytämme viestejä vastaamiseen, virheiden korjaamiseen ja sivuston kehittämiseen.</p>
+<p><b>Palaute ja muut viestit.</b> Kun lähetät sähköpostia, saamme osoitteesi, mahdollisen nimesi ja viestin sisällön. Palautelomake lähettää viestisi palvelimemme kautta sähköpostiimme. Mukaan tulevat kirjoittamasi teksti, sivun versio, kieli, näytön leveys ja valittu osasto sekä sähköpostiosoitteesi, jos annat sen vastausta varten. Lomake ei tallenna viestiä palvelimelle. Palvelimelle jää roskapostin estoa varten vain lähetysten kellonaika enintään vuorokaudeksi tai seuraavaan lähetykseen asti. Käytämme viestejä vastaamiseen, virheiden korjaamiseen ja sivuston kehittämiseen.</p>
 <p><b>Kauppojen yhteydenotot.</b> Jos ilmoitat kaupan puolesta tuotteesta, käsittelemme yhteystietojasi ja viestiäsi tuotteen tarkistamiseen ja yhteydenpitoon.</p>
 <p><b>Tekniset lokitiedot.</b> Sivuston palvelin voi tallentaa vierailusta esimerkiksi IP-osoitteen, ajan, pyydetyn sivun ja selaimen tiedot. Niitä tarvitaan sivuston toimintaan ja väärinkäytösten estoon.</p>
 <p><b>Kävijälaskuri.</b> Laskemme omalla palvelimellamme, montako kertaa sivuja avataan ja mihin kauppoihin linkeistä siirrytään. Laskuriin tallentuvat vain päivittäiset yhteismäärät. Se ei tallenna IP-osoitetta, tunnistetta eikä evästettä, joten yksittäistä kävijää ei voi tunnistaa luvuista.</p>

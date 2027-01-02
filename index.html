@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="fi">
 <head>
+<script>if(location.protocol=='http:'&&/(^|\.)golftutka\.fi$/.test(location.hostname))location.replace('https:'+location.href.slice(5))</script>
 <meta charset="utf-8">
 <title>Golfvälineiden ja golfmailojen hintavertailu – Golftutka</title>
 <meta name="google-site-verification" content="sKaeFeP-0AY7bDqje3Jg-AO8pl4x6V42rUjus8VOzUQ">
@@ -170,19 +171,22 @@ footer h2{font-size:18px;margin-bottom:6px}.some{grid-column:1/-1}.some b{color:
 .fb{padding-block:36px 40px;border-top:1px solid var(--line)}
 .fb h2{font-size:22px;margin:0 0 6px}.fb p{margin:0 0 14px;max-width:62ch}
 .fb label{display:block;font-size:14px;font-weight:600;margin-bottom:5px}
+.fbv{position:absolute;left:-9999px}.fb input{display:block;box-sizing:border-box;width:100%;max-width:420px;min-height:48px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);padding:0 14px;font:inherit;font-size:16px;margin-bottom:14px}.fb .btn:disabled{opacity:.6}
 .fb textarea{display:block;box-sizing:border-box;width:100%;max-width:640px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);padding:12px 14px;font:inherit;font-size:16px;margin-bottom:12px}
 .fb .btn.sec{background:none;color:var(--ink);border-color:var(--ink)}.fb .btn{min-height:48px;height:auto;margin:0 8px 8px 0}.fb .btn:not(.sec){background:var(--turf);border-color:var(--turf);color:#fff}
 .fb #fbs{margin:10px 0 0;font-weight:600;min-height:1.5em}
 </style>
-<section class="fb" id="palaute" tabindex="-1"><div class="wrap"><h2>Anna palautetta</h2><p>Kirjoita, mikä toimi ja mikä ei. Voit myös lähettää palautteen suoraan osoitteeseen info@golftutka.fi.</p><label for="fbt">Palaute</label><textarea id="fbt" rows="5" placeholder="Mikä oli vaikeaa, väärin tai puuttui?"></textarea><button class="btn" id="fbm">Lähetä sähköpostilla</button> <button class="btn sec" id="fbc">Kopioi palaute</button><p id="fbs" role="status"></p><p class="hint">Painike avaa oman sähköpostisi. Viestiin lisätään sivun versio, kieli, näytön leveys ja valittu osasto.</p><p class="hint"><a href="mailat/tietosuoja.html" style="display:inline-block;padding:10px 0;color:var(--link);font-weight:650">Tietosuojaseloste</a></p></div></section>
+<section class="fb" id="palaute" tabindex="-1"><div class="wrap"><h2>Anna palautetta</h2><p>Kirjoita, mikä toimi ja mikä ei. Viesti lähtee suoraan ylläpidolle.</p><form id="fbf" novalidate><label for="fbt">Palaute</label><textarea id="fbt" maxlength="5000" required rows="5" placeholder="Mikä oli vaikeaa, väärin tai puuttui?"></textarea><label for="fbo">Sähköpostiosoite, jos haluat vastauksen (vapaaehtoinen)</label><input id="fbo" type="email" autocomplete="email" maxlength="200"><p class="fbv" aria-hidden="true"><label for="fbw">Jätä tyhjäksi</label><input id="fbw" tabindex="-1" autocomplete="off"></p><button class="btn" id="fbm">Lähetä palaute</button></form><p id="fbs" role="status"></p><p class="hint">Viestiin lisätään sivun versio, kieli, näytön leveys ja valittu osasto.</p><p class="hint"><a href="mailat/tietosuoja.html" style="display:inline-block;padding:10px 0;color:var(--link);font-weight:650">Tietosuojaseloste</a></p></div></section>
 <script>
 {const q=s=>document.querySelector(s);
 q('#fbl').onclick=()=>{q('#palaute').scrollIntoView();q('#fbt').focus({preventScroll:true})};
-q('#fbm').onclick=q('#fbc').onclick=async e=>{const x=q('#fbt'),s=q('#fbs');if(!x.value.trim()){s.textContent='Kirjoita ensin palaute.';x.focus();return}
- const c=q('.cats [aria-selected=true]')?.innerText.replace(/\s+/g,' ').trim()||'-',m='Golftutka-palaute ('+'alfa 1'+')\n\n'+x.value.trim()+'\n\n'+[document.documentElement.lang,innerWidth+' px',c].join(' · ');let ok=false;
- if(e.currentTarget.id=='fbm'){location.href='mailto:info@golftutka.fi?subject='+encodeURIComponent('Golftutka-palaute')+'&body='+encodeURIComponent(m);return}
- try{await navigator.clipboard.writeText(m);ok=true}catch{const a=document.createElement('textarea');a.value=m;a.style.cssText='position:fixed;opacity:0';document.body.append(a);a.select();try{ok=document.execCommand('copy')}catch{}a.remove()}
- if(ok)s.textContent='Palaute kopioitu. Liitä se viestiin.';else{x.value=m;x.focus();x.select();s.textContent='Kopiointi ei onnistunut. Valitse teksti ja kopioi se itse.'}}}
+q('#fbf').onsubmit=async e=>{e.preventDefault();const x=q('#fbt'),o=q('#fbo'),s=q('#fbs'),b=q('#fbm');
+ if(x.value.trim().length<3){s.textContent='Kirjoita ensin palaute.';x.focus();return}
+ if(o.value.trim()&&!o.checkValidity()){s.textContent='Tarkista sähköpostiosoite.';o.focus();return}
+ const c=q('.cats [aria-selected=true]')?.innerText.replace(/\s+/g,' ').trim()||'-',d=new URLSearchParams({viesti:x.value,osoite:o.value.trim(),verkkosivu:q('#fbw').value,tiedot:['alfa 1',document.documentElement.lang,innerWidth+' px',c].join(' · ')});
+ b.disabled=true;s.textContent='Lähetetään…';let ok=false;
+ try{const r=await fetch('mailat/palaute.php',{method:'POST',body:d});ok=r.ok&&(await r.text()).trim()=='ok'}catch{}
+ b.disabled=false;if(ok){x.value=o.value='';s.textContent='Kiitos! Palaute on lähetetty.'}else s.textContent='Lähetys ei onnistunut. Teksti on tallessa kentässä. Yritä uudelleen tai kirjoita osoitteeseen info@golftutka.fi.'}}
 </script>
 <footer><div class="wrap"><p>Hinnat haettu kauppojen sivuilta 2.1.2027. Loppuneet tuotteet on piilotettu. Halvin ensin. Jos varastosta ei ole varmuutta, hinnan alla lukee ”Tarkasta varastotilanne”.</p>
  <div><h2>Mistä hinnat tulevat</h2><p>Suomi: Golf Center, Sippula Pro Shop, Golf Balata, Golfproffa, Suomen Golftalo, Golf Plus, Golfin, Gripster, Birdieman ja Vili Custom Golf. Muu EU: ruotsalaiset Dormy, NordicaGolf, Golf-rea ja Customclubs, Golf Brothers, saksalaiset all4golf ja Golfshop.de ja virolainen GolfLifeShop. Hinnat ovat 31.12.2026 näkyneitä euromääräisiä hintoja ilman toimituskuluja. Hinnan alla on päivä, jolloin se on viimeksi tarkistettu. Julkisella sivustolla hinnat tarkistetaan automaattisesti joka yö, paitsi Golf-rean ja Customclubsin. Hinnan alla on kaupan halvin toimitus Suomeen, kun ostat vain sen tuotteen (tarkistettu 1.1.2027).</p></div>
@@ -8085,6 +8089,15 @@ Kaikki etäisyysmittarit luettelona|Alla avståndsmätare i en lista|All rangefi
 Kaikki kellot ja GPS-laitteet luettelona|Alla klockor och GPS-enheter i en lista|All watches and GPS devices as a list
 Kaikki lyöntitutkat luettelona|Alla launch monitors i en lista|All launch monitors as a list
 Tietosuojaseloste|Integritetspolicy (på finska)|Privacy policy (in Finnish)
+Kirjoita, mikä toimi ja mikä ei. Viesti lähtee suoraan ylläpidolle.|Skriv vad som fungerade och vad som inte gjorde det. Meddelandet går direkt till oss.|Write what worked and what did not. Your message goes straight to us.
+Sähköpostiosoite, jos haluat vastauksen (vapaaehtoinen)|E-postadress om du vill ha svar (frivilligt)|Email address if you want a reply (optional)
+Jätä tyhjäksi|Lämna tomt|Leave empty
+Lähetä palaute|Skicka feedback|Send feedback
+Tarkista sähköpostiosoite.|Kontrollera e-postadressen.|Check the email address.
+Lähetetään…|Skickar…|Sending…
+Kiitos! Palaute on lähetetty.|Tack! Din feedback har skickats.|Thank you! Your feedback has been sent.
+Lähetys ei onnistunut. Teksti on tallessa kentässä. Yritä uudelleen tai kirjoita osoitteeseen info@golftutka.fi.|Det gick inte att skicka. Texten finns kvar i fältet. Försök igen eller skriv till info@golftutka.fi.|Sending failed. Your text is still in the field. Try again or write to info@golftutka.fi.
+Viestiin lisätään sivun versio, kieli, näytön leveys ja valittu osasto.|Sidans version, språk, skärmbredd och vald avdelning läggs till i meddelandet.|The page version, language, screen width and chosen section are added to the message.
 alfa|alfa|alpha
 Näytä myös mailat, joiden ominaisuudet epäselvät|Visa även klubbor med oklara egenskaper|Also show clubs with unclear specs
 Vaikuttaa, kun kätisyys, loft tai jäykkyys on valittu.|Gäller när hand, loft eller flex är vald.|Applies when a hand, loft or flex is selected.

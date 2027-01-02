@@ -1,6 +1,6 @@
 import json,re,html,subprocess,threading,lukijat as L
 from hae_hinnat import KAUPAT
-D=json.loads(subprocess.run(['node','rivit.js'],capture_output=True,text=True,check=True).stdout)
+D=json.loads(subprocess.run(['node','rivit.js','index.html'],capture_output=True,text=True,check=True).stdout)
 if isinstance(D,dict): D=[dict(x,s=s) for s,v in D.items() for x in v]
 p=lambda x:re.sub(r'\s+',' ',html.unescape(re.sub('<[^>]+>',' ',x or ''))).strip()
 def aja(s):
