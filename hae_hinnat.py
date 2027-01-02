@@ -29,6 +29,7 @@ KAUPAT = {
     'K': ('Gripster', 'https://gripster.fi', L.gripster, 'lt'),
     'V': ('Vili Custom Golf', 'https://vilicustomgolf.fi', L.shopify, 'lt'),
     'Y': ('Birdieman', 'https://birdieman.fi', L.woo, 'lt'),
+    'J': ('Golftiimi', 'https://www.golftiimi.fi', L.woo, 'lt'),
     'L': ('GolfLifeShop', 'https://golflifeshop.eu', L.tuotesivut, 'lt'),
     'N': ('NordicaGolf', 'https://www.nordicagolf.com', L.nordica, 'lt'),
     'G': ('Golf Center', 'https://golfcenter.fi', L.tuotesivut, 'l'),
@@ -43,7 +44,7 @@ ISO_MUUTOS = 0.35   # tätä suurempi hinnanmuutos jää odottamaan tarkistusta
 MASSA = 0.6         # jos näin suuri osa kaupan hinnoista muuttuisi, kauppa ohitetaan
 MERKIT = 'callaway odyssey taylormade titleist scotty ping cobra mizuno srixon cleveland wilson pxg garmin bushnell nikon rapsodo mileseey flightscope skytrak golfbuddy'.split() + ['shot scope', 'blue tees', 'square golf', 'voice caddie', 'precision pro']
 TYYPIT = re.compile(r'draiver|driver|puumail|väyläpu|fairway|hybrid|rauta|iron|eisen|wedge|putter|holz|chipper|rangefinder|entfernungs|etäisyys|golfkello|golfälykello|launch.?monitor|gps.?(watch|handheld)', re.I)
-POIS = re.compile(r'used|käytet|demo|junior|gebraucht|kids|headcover|huppu|bag\b|bägi|einzeleisen|griff|suoja|suojus|grip|varsi|shaft|pre-owned|glove|case\b|cable|kaapeli|band\b|laturi|adapter|enclosure|simulator|screen|ranneke|charge|package|setti\b|customfit|logopallo', re.I)
+POIS = re.compile(r'used|käytet|demo|junior|gebraucht|kids|headcover|huppu|bag\b|bägi|einzeleisen|griff|suoja|suojus|grip|varsi|shaft|pre-owned|glove|case\b|cable|kaapeli|band\b|laturi|adapter|enclosure|simulator|screen|ranneke|charge|package|setti\b|customfit|tilaustuote|logopallo', re.I)
 VASEN = re.compile(r'\b(vasen\w*|left|lh|links\w*)\b', re.I)
 OIKEA = re.compile(r'\b(oikea\w*|right|rh|rechts\w*)\b', re.I)
 ALKU, LOPPU = '/*AUTO*/', '/*LOPPU*/'

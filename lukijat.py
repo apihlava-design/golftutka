@@ -126,7 +126,7 @@ def tuotesivut(k, urlit):
     return r, []
 
 
-NL = 'drivers fairwaywoods hybrids iron-sets wedges putters utility-irons'.split() + ['/gps-tech/gps-watches', '/gps-tech/rangefinders', '/gps-tech/gps-systems', '/indoor-golf/launch-monitors', '/golf-balls']
+NL = 'drivers fairwaywoods hybrids iron-sets wedges putters utility-irons'.split() + ['/gps-tech/gps-watches', '/gps-tech/rangefinders', '/gps-tech/gps-systems', '/indoor-golf/launch-monitors', '/golf-balls', '/golf-grips']
 
 
 def nordica(k, urlit):
