@@ -1,6 +1,6 @@
 # Hintahaun raportti
 
-Aloitettu 2.1.2027 klo 03.12
+Aloitettu 2.1.2027 klo 04.05
 
 | Kauppa | Tarkistettu | Hinta muuttui | Loppunut | Taas varastossa |
 |---|---|---|---|---|
@@ -8,7 +8,7 @@ Aloitettu 2.1.2027 klo 03.12
 | Golf Balata | 262 | 0 | 4 | 0 |
 | Golfshop.de | 195 | 0 | 12 | 0 |
 | Golfproffa | 193 | 0 | 6 | 0 |
-| Golf Plus | 112 | 0 | 0 | 0 |
+| Golf Plus | ohitettu | | | |
 | Golfin | 111 | 0 | 0 | 0 |
 | Gripster | 96 | 0 | 0 | 0 |
 | Vili Custom Golf | 129 | 0 | 0 | 0 |
@@ -103,7 +103,7 @@ Tarkistettu 193 hintaa.
 
 ## Golf Plus
 
-Tarkistettu 112 hintaa.
+**Ohitettiin:** tuotelista ei auennut. Vanhat hinnat jäivät voimaan.
 
 ## Golfin
 
