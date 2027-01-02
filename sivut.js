@@ -15,6 +15,7 @@ fs.mkdirSync('mailat',{recursive:true});
 const font=H.match(/url\(data:font\/woff2;base64,([^)]+)\)/)[1],logo=H.match(/class="logo"[^>]*src="data:image\/webp;base64,([^"]+)"/)[1],ikoni=H.match(/rel="icon"[^>]*base64,([^"]+)"/)[1];
 fs.writeFileSync('mailat/archivo.woff2',Buffer.from(font,'base64'));fs.writeFileSync('mailat/logo.webp',Buffer.from(logo,'base64'));fs.writeFileSync('mailat/ikoni.png',Buffer.from(ikoni,'base64'));
 const css=[...H.matchAll(/<style>([\s\S]*?)<\/style>/g)].map(x=>x[1]).join('\n').replace(/data:font\/woff2;base64,[^)]+/,'archivo.woff2');
+if(css.split('{').length!=css.split('}').length)throw Error('Tyylien aaltosulut eivät täsmää');
 fs.writeFileSync('mailat/tyyli.css',css+`
 .top{padding-bottom:22px}.top .logo{height:84px}.top a{color:#fff}.top h1{margin-top:14px;font-size:clamp(28px,5vw,42px)}
 .polku{font-size:15px;margin-top:14px}.polku a{display:inline-block;padding:8px 0}
