@@ -74,7 +74,7 @@ const historia=offs=>{const[r,alku]=sarja(offs);if(!r.length)return'';const ik=p
  return t};
 const pv=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Helsinki'}),kartta=[[OS,pv]],uudet=new Set();
 const kirjoita=(f,url,t,idx)=>{uudet.add(f);const w=lue(f),p=x=>x.replace(/Tarkistettu [\d.]+/g,'');if(w!=t)fs.writeFileSync(f,t);if(idx)kartta.push([OS+url,p(w)==p(t)&&vanha[OS+url]||pv])};
-const LK=Object.fromEntries(Object.entries(CT).map(([k,n])=>[k,n.toLowerCase().replace(/ /g,'-').replace(/ä/g,'a').replace(/ö/g,'o')]));
+const LK=Object.fromEntries(Object.entries(CT).map(([k,n])=>[k,k=='fw'?'puumailat':n.toLowerCase().replace(/ /g,'-').replace(/ä/g,'a').replace(/ö/g,'o')]));
 S.reg='uk';S.sort='p';let yht=0,ind=0;const hub=[];
 // Oikeakätisten hinta ensin: pelkkä vasenkätinen erikoishinta ei saa näyttää koko mailan hinnalta
 const paa=r=>{const x=r.o.filter(o=>o.h!='L');return x.length?x:r.o},alin=r=>Math.min(...paa(r).map(o=>o.p));
@@ -97,7 +97,7 @@ for(const c of Object.keys(CT)){
  const mk=Object.keys(BR).filter(b=>L.some(r=>r.m.b==b)),p=[['Golftutka',''],[CT[c],ry]];
  kirjoita(dir+'/index.html',ry,sivu({v:'../../',url:ry,title:`${CT[c]}: hintavertailu, ${L.length} mallia | Golftutka`,desc:`Vertaa hintoja: ${L.length} mallia, ${mk.map(b=>BR[b]).join(', ')}. Halvin hinta ja toimituskulut suomalaisista ja eurooppalaisista verkkokaupoista.`,h1:`${CT[c]}: hintavertailu`,polku:[p[0],[CT[c],null]],ld:{'@context':'https://schema.org',...murut(p)},
   body:`<p>${L.length} mallia ${mk.length} valmistajalta. Valitse malli, niin näet hinnat kaupoittain.</p>`+mk.map(b=>`\n<h2>${BR[b]}</h2><ul class="lst">${L.filter(r=>r.m.b==b).map(r=>rivi(r,'../../')).join('')}</ul>`).join('')}),true)}
-kirjoita('mailat/index.html','mailat/',sivu({v:'../',url:'mailat/',title:'Kaikki golfvälineet tuoteryhmittäin | Golftutka',desc:'Hintavertailu tuoteryhmittäin: draiverit, puumailat, hybridit, rautasetit, wedget, putterit, golfpallot, etäisyysmittarit, golfkellot ja lyöntitutkat.',h1:'Kaikki golfvälineet',polku:[['Golftutka',''],['Kaikki tuotteet',null]],
+kirjoita('mailat/index.html','mailat/',sivu({v:'../',url:'mailat/',title:'Kaikki golfvälineet tuoteryhmittäin | Golftutka',desc:'Hintavertailu tuoteryhmittäin: draiverit, väyläpuut, hybridit, rautasetit, wedget, putterit, golfpallot, etäisyysmittarit, golfkellot ja lyöntitutkat.',h1:'Kaikki golfvälineet',polku:[['Golftutka',''],['Kaikki tuotteet',null]],
  body:`<ul class="lst">${hub.map(([c,u,n])=>`<li><a href="../${u}">${CT[c]}</a><span>${n} mallia</span></li>`).join('')}</ul><p style="margin-top:24px"><a class="cta" href="../">Avaa hintavertailu</a></p>`}),true);
 if(TS){const u='mailat/tietosuoja.html',s=sivu({v:'../',url:u,idx:true,title:'Tietosuojaseloste | Golftutka',desc:'Mitä tietoja Golftutka käsittelee, miksi ja kuinka kauan.',h1:'Tietosuojaseloste',polku:[['Golftutka',''],['Tietosuojaseloste',null]],body:`<p>Päivitetty 1.1.2027</p>
 <p>Golftutkaa voi käyttää ilman kirjautumista ja nimeä. Emme käytä mainosseurantaa emmekä myy tietoja. Laskemme kävijämääriä vain yhteislukuina, ilman evästeitä ja ilman tietoa siitä, kuka kävijä on. Henkilötietoja käsittelemme lähinnä silloin, kun lähetät meille sähköpostia.</p>
