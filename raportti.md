@@ -1,32 +1,37 @@
 # Hintahaun raportti
 
-Aloitettu 2.1.2027 klo 04.05
+Aloitettu 2.1.2027 klo 20.43
 
 | Kauppa | Tarkistettu | Hinta muuttui | Loppunut | Taas varastossa |
 |---|---|---|---|---|
-| Sippula Pro Shop | 40 | 0 | 0 | 0 |
-| Golf Balata | 262 | 0 | 4 | 0 |
-| Golfshop.de | 195 | 0 | 12 | 0 |
-| Golfproffa | 193 | 0 | 6 | 0 |
-| Golf Plus | ohitettu | | | |
-| Golfin | 111 | 0 | 0 | 0 |
-| Gripster | 96 | 0 | 0 | 0 |
+| Sippula Pro Shop | 40 | 0 | 1 | 0 |
+| Golf Balata | 314 | 0 | 5 | 0 |
+| Golfshop.de | 208 | 0 | 12 | 0 |
+| Golfproffa | 247 | 0 | 6 | 0 |
+| Golf Plus | 116 | 0 | 0 | 0 |
+| Golfin | 153 | 0 | 0 | 0 |
+| Gripster | 143 | 1 | 1 | 0 |
 | Vili Custom Golf | 129 | 0 | 0 | 0 |
-| Birdieman | 79 | 0 | 0 | 0 |
-| GolfLifeShop | 168 | 36 | 0 | 0 |
-| NordicaGolf | 415 | 1 | 1 | 0 |
-| Golf Center | 482 | 0 | 1 | 0 |
-| Suomen Golftalo | 187 | 4 | 3 | 12 |
-| Golf Brothers | 260 | 0 | 10 | 0 |
-| Dormy | 195 | 0 | 0 | 0 |
-| all4golf | 459 | 0 | 0 | 0 |
-| Clubhouse Golf | 289 | 0 | 0 | 0 |
+| Birdieman | 98 | 0 | 0 | 0 |
+| Golftiimi | 116 | 0 | 0 | 0 |
+| GolfLifeShop | 185 | 36 | 0 | 0 |
+| NordicaGolf | 486 | 1 | 1 | 0 |
+| Golf Center | 507 | 0 | 3 | 0 |
+| Suomen Golftalo | 187 | 11 | 3 | 12 |
+| Golf Brothers | 292 | 6 | 11 | 0 |
+| Dormy | 255 | 0 | 1 | 0 |
+| all4golf | 486 | 0 | 0 | 0 |
+| Clubhouse Golf | 318 | 0 | 0 | 0 |
 | Golf-rea | ei haeta: kauppa estää automaattisen haun | | | |
 | Customclubs | ei haeta: kauppa estää automaattisen haun | | | |
 
 ## Sippula Pro Shop
 
 Tarkistettu 40 hintaa.
+
+### Loppunut tai vain jälkitoimituksena (1)
+
+- Series 3 Max+ (em), 159 €
 
 ### Ei vielä sivulla (8)
 
@@ -41,23 +46,25 @@ Tarkistettu 40 hintaa.
 
 ## Golf Balata
 
-Tarkistettu 262 hintaa.
+Tarkistettu 314 hintaa.
 
-### Loppunut tai vain jälkitoimituksena (4)
+### Loppunut tai vain jälkitoimituksena (5)
 
 - DS-Adapt (hy), 199 €
 - Dynapwr Carbon (dr), 288.9 €
 - Elyte (hy), 259 €
 - G440 (hy), 269 €
+- Odyssey S2S Tri-Hot Seven (pu), 399 €
 
-### Ei vielä sivulla (2)
+### Ei vielä sivulla (3)
 
 - Callaway Opus Chrome Wedge, 139 €
 - Cobra Agera RS Counter Balance, 259 €
+- Odyssey Ai-ONE 24 Slant, 269 €
 
 ## Golfshop.de
 
-Tarkistettu 195 hintaa.
+Tarkistettu 208 hintaa.
 
 ### Loppunut tai vain jälkitoimituksena (12)
 
@@ -80,7 +87,7 @@ Tarkistettu 195 hintaa.
 
 ## Golfproffa
 
-Tarkistettu 193 hintaa.
+Tarkistettu 247 hintaa.
 
 ### Loppunut tai vain jälkitoimituksena (6)
 
@@ -103,11 +110,11 @@ Tarkistettu 193 hintaa.
 
 ## Golf Plus
 
-**Ohitettiin:** tuotelista ei auennut. Vanhat hinnat jäivät voimaan.
+Tarkistettu 116 hintaa.
 
 ## Golfin
 
-Tarkistettu 111 hintaa.
+Tarkistettu 153 hintaa.
 
 ### Ei vielä sivulla (8)
 
@@ -122,7 +129,15 @@ Tarkistettu 111 hintaa.
 
 ## Gripster
 
-Tarkistettu 96 hintaa.
+Tarkistettu 143 hintaa.
+
+### Loppunut tai vain jälkitoimituksena (1)
+
+- Quantum Triple Diamond Max (dr), 499 € (poistettu kaupasta)
+
+### Hinta muuttui (1)
+
+- Pro Fli-Hi (di): 279 € → 249 €
 
 ### Ei vielä sivulla (1)
 
@@ -155,7 +170,7 @@ Tarkistettu 129 hintaa.
 
 ## Birdieman
 
-Tarkistettu 79 hintaa.
+Tarkistettu 98 hintaa.
 
 ### Ei vielä sivulla (3)
 
@@ -163,9 +178,21 @@ Tarkistettu 79 hintaa.
 - Garmin Approach S12 golfkello, 139 €
 - Odyssey S2S Tri-Hot putteri, 599 €
 
+## Golftiimi
+
+Tarkistettu 116 hintaa.
+
+### Ei vielä sivulla (5)
+
+- Callaway Aldila Ascent Blue PL 40 Lady Dr, 120 €
+- Callaway Hybrid Pull On Bermuda shortsit NAVY, 67.5 €
+- Callaway Hybrid Pull On Bermuda shortsit, 67.5 €
+- Titleist Vokey SM11 Tour Chrome DG 105 RH, 199 €
+- Titleist Vokey SM11 Tour Chrome DG S200 LH, 199 €
+
 ## GolfLifeShop
 
-Tarkistettu 168 hintaa.
+Tarkistettu 185 hintaa.
 
 ### Hinta muuttui (36)
 
@@ -215,7 +242,7 @@ Tarkistettu 168 hintaa.
 
 ## NordicaGolf
 
-Tarkistettu 415 hintaa.
+Tarkistettu 486 hintaa.
 
 ### Hinta muuttui (1)
 
@@ -300,15 +327,31 @@ Tarkistettu 415 hintaa.
 
 ## Golf Center
 
-Tarkistettu 482 hintaa.
+Tarkistettu 507 hintaa.
 
-### Loppunut tai vain jälkitoimituksena (1)
+### Loppunut tai vain jälkitoimituksena (3)
 
-- Spider Tour Torched True Path Small Slant (pu), 379 €
+- Odyssey DFX Ten Slant (pu), 149 € (poistettu kaupasta)
+- PLD Milled SE DZB (pu), 399 € (poistettu kaupasta)
+- Z-Star Divide (pa), 29.9 €
 
 ## Suomen Golftalo
 
 Tarkistettu 187 hintaa.
+
+### Hinta muuttui (11)
+
+- G440 (hy): 273 € → 256 €
+- G440 (ir): 877 € → 936 €
+- G440 Max (dr): 513 € → 480 €
+- G440 Max (fw): 318 € → 298 €
+- GT2 (dr): 499 € → 489 €
+- GT3 (dr): 499 € → 489 €
+- Quantum Max (dr): 489 € → 459 €
+- Quantum Max (dr, vasen): 489 € → 459 €
+- Quantum Mini Driver (dr): 429 € → 368 €
+- Quantum Triple Diamond (dr): 519 € → 489 €
+- Quantum Triple Diamond Max (dr, vasen): 519 € → 489 €
 
 ### Taas varastossa (12)
 
@@ -318,19 +361,12 @@ Tarkistettu 187 hintaa.
 - Dynapwr Max+ (dr), 389 €
 - G440 K (dr, vasen), 599 €
 - G440 Max (dr), 480 €
-- GT2 (dr), 499 €
+- GT2 (dr), 489 €
 - Infinite (we), 99 €
 - OPTM Max-K (dr), 495 €
 - Qi4D (dr), 549 €
-- Quantum Triple Diamond Max (dr, vasen), 519 €
+- Quantum Triple Diamond Max (dr, vasen), 489 €
 - Staff Model RB Utility (di), 189 €
-
-### Hinta muuttui (4)
-
-- G440 (hy): 273 € → 256 €
-- G440 (ir): 877 € → 936 €
-- G440 Max (dr): 513 € → 480 €
-- G440 Max (fw): 318 € → 298 €
 
 ### Loppunut tai vain jälkitoimituksena (3)
 
@@ -340,11 +376,12 @@ Tarkistettu 187 hintaa.
 
 ## Golf Brothers
 
-Tarkistettu 260 hintaa.
+Tarkistettu 292 hintaa.
 
-### Loppunut tai vain jälkitoimituksena (10)
+### Loppunut tai vain jälkitoimituksena (11)
 
 - Air-X (fw), 135 €
+- GTS2 (dr), 639 €
 - P·DHY (di), 250 €
 - Qi4D LS (dr), 630 €
 - Quantum Max OS (grafiitti) (ir), 810 €
@@ -355,21 +392,34 @@ Tarkistettu 260 hintaa.
 - Spider Tour X (2023) (pu), 350 €
 - Spider Tour X L-Neck (pu), 360 €
 
+### Hinta muuttui (6)
+
+- Quantum Max (hy): 254 € → 234 €
+- Quantum Max Fast (hy): 225 € → 204 €
+- Reva (pa): 22.95 € → 22.18 €
+- Scotty Cameron Phantom 3.2 (pu): 419 € → 429 €
+- Supersoft (pa): 26.09 € → 27 €
+- Vivid (pa): 36 € → 37 €
+
 ### Jokin versio on halvempi kuin sivulla (1)
 
 - Reva Rise Women's (ir): 648 €, sivulla 777 €
 
 ## Dormy
 
-Tarkistettu 195 hintaa.
+Tarkistettu 255 hintaa.
+
+### Loppunut tai vain jälkitoimituksena (1)
+
+- Ringer (gp), 159 €
 
 ## all4golf
 
-Tarkistettu 459 hintaa.
+Tarkistettu 486 hintaa.
 
 ## Clubhouse Golf
 
-Tarkistettu 289 hintaa.
+Tarkistettu 318 hintaa.
 
 ### Jokin versio on halvempi kuin sivulla (9)
 

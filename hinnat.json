@@ -11,6 +11,11 @@
     329,
     0
    ],
+   "https://golfbalata.fi/products/odyssey-tri-hot-7-square-2-square-kopio": [
+    399,
+    599,
+    0
+   ],
    "https://golfbalata.fi/products/ping-g440-hybrid": [
     269,
     365,
@@ -23,20 +28,45 @@
    ]
   },
   "B": {
+   "https://www.golfbrothers.eu/callaway-quantum-max-fast-hybrid": [
+    204.0,
+    349.0,
+    1
+   ],
+   "https://www.golfbrothers.eu/callaway-quantum-max-hybrid": [
+    234.0,
+    329.0,
+    1
+   ],
    "https://www.golfbrothers.eu/callaway-quantum-max-os-irons-graphite": [
     810,
     1158,
     0
+   ],
+   "https://www.golfbrothers.eu/callaway-reva-golf-balls": [
+    22.18,
+    35.0,
+    1
    ],
    "https://www.golfbrothers.eu/callaway-reva-rise-womens-hybrid": [
     177,
     279,
     0
    ],
+   "https://www.golfbrothers.eu/callaway-supersoft-golf-balls-12-balls": [
+    27.0,
+    35.0,
+    1
+   ],
    "https://www.golfbrothers.eu/cobra-air-x-mens-fairway-wood": [
     135,
     249,
     0
+   ],
+   "https://www.golfbrothers.eu/scotty-cameron-2026-phantom-3-2-putter": [
+    429.0,
+    529.0,
+    1
    ],
    "https://www.golfbrothers.eu/scotty-cameron-2026-phantom-5-5-putter": [
     359,
@@ -72,6 +102,16 @@
     252,
     279,
     0
+   ],
+   "https://www.golfbrothers.eu/titleist-gts2-mens-driver": [
+    639,
+    749,
+    0
+   ],
+   "https://www.golfbrothers.eu/volvik-vivid-golf-balls-yellow": [
+    37.0,
+    39.9,
+    1
    ]
   },
   "D": {
@@ -679,14 +719,29 @@
     99,
     229,
     2
+   ],
+   "https://www.dormy.com/fi/tuotemerkit/blue-tees/ringer-black-14012263": [
+    159,
+    0,
+    0
    ]
   },
   "E": {},
   "F": {},
   "G": {
-   "https://golfcenter.fi/fi/product/taylormade-spider-tour-torched-pvd-true-path-small-slant/199450": [
-    379,
+   "https://golfcenter.fi/fi/product/odyssey-dfx-ten-slant-oversize-grip-/164674": [
+    149,
+    169,
+    0
+   ],
+   "https://golfcenter.fi/fi/product/ping-pld-milled-se-dzb/207480": [
     399,
+    649,
+    0
+   ],
+   "https://golfcenter.fi/fi/product/srixon-z-star-divide-25-valkoinen/177679": [
+    29.9,
+    59,
     0
    ]
   },
@@ -752,7 +807,19 @@
     0
    ]
   },
-  "K": {},
+  "J": {},
+  "K": {
+   "https://gripster.fi/products/mizuno-fli-hi-utility-rauta": [
+    249.0,
+    330.0,
+    1
+   ],
+   "https://gripster.fi/products/quantum-triple-diamond-max-draiveri": [
+    499,
+    729,
+    0
+   ]
+  },
   "L": {
    "https://golflifeshop.eu/product/cobra-baffler-combo-set-5-pw-mrh-graph/": [
     719.2,
@@ -980,15 +1047,26 @@
     0
    ]
   },
-  "S": {},
+  "S": {
+   "https://sippulaproshop.fi/products/blue-tees-series-3-max-eri-vareja": [
+    159,
+    270,
+    0
+   ]
+  },
   "T": {
    "https://shop.suomengolftalo.fi/product/3749": [
     125,
     249,
     0
    ],
+   "https://shop.suomengolftalo.fi/product/4065/titleist-gt3-draiveri": [
+    489.0,
+    699,
+    1
+   ],
    "https://shop.suomengolftalo.fi/product/4066/titleist-gt2-draiveri": [
-    499,
+    489.0,
     699,
     1
    ],
@@ -1032,6 +1110,16 @@
     699,
     1
    ],
+   "https://shop.suomengolftalo.fi/product/4478/callaway-quantum-max-draiveri-uutuus": [
+    459.0,
+    699,
+    1
+   ],
+   "https://shop.suomengolftalo.fi/product/4479/callaway-quantum-td-draiveri-uutuus": [
+    489.0,
+    729,
+    1
+   ],
    "https://shop.suomengolftalo.fi/product/4485": [
     936.0,
     1170,
@@ -1052,6 +1140,11 @@
     499,
     1
    ],
+   "https://shop.suomengolftalo.fi/product/4640/callaway-quantum-mini-draiveri-uutuus": [
+    368.0,
+    549,
+    1
+   ],
    "https://shop.suomengolftalo.fi/product/4719/cobra-optm-max-k-draiveri": [
     495,
     629,
@@ -1068,8 +1161,13 @@
     1
    ],
    "https://shop.suomengolftalo.fi/product/4880/callaway-vasuri-quantum-td-max-draiveri-uutuus#L": [
-    519,
+    489.0,
     729,
+    1
+   ],
+   "https://shop.suomengolftalo.fi/product/4881/callaway-vasuri-quantum-max-draiveri-uutuus#L": [
+    459.0,
+    699,
     1
    ]
   },
@@ -1085,6 +1183,7 @@
   "F": "2.1.2027",
   "G": "2.1.2027",
   "H": "2.1.2027",
+  "J": "2.1.2027",
   "K": "2.1.2027",
   "L": "2.1.2027",
   "N": "2.1.2027",

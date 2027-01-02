@@ -148,6 +148,20 @@
 },
 {
 "k": "A",
+"a": "odyssey-ai-one-cruiser-jailbird-kopio",
+"nimi": "Odyssey Ai-ONE 24 Slant",
+"tyyppi": "Putterit",
+"tagit": "new putterit",
+"v": [
+[
+"Oikea / 35 tuumaa",
+269.0,
+349.0
+]
+]
+},
+{
+"k": "A",
 "a": "cobra-agera-rs-counter-balance-1",
 "nimi": "Cobra Agera RS Counter Balance",
 "tyyppi": "Putterit",
@@ -667,6 +681,76 @@
 "simple osto Vain 1 varastossa Lisää ostoskoriin",
 139.0,
 210.0
+]
+]
+},
+{
+"k": "J",
+"a": "https://www.golftiimi.fi/tuote/callaway-hybrid-pull-on-bermuda-shortsit/",
+"nimi": "Callaway Hybrid Pull On Bermuda shortsit",
+"tyyppi": "",
+"tagit": "Naisten vaatteet Shortsit ja caprit",
+"v": [
+[
+"variable osto  Valitse vaihtoehdoista",
+67.5,
+90.0
+]
+]
+},
+{
+"k": "J",
+"a": "https://www.golftiimi.fi/tuote/callaway-hybrid-pull-on-bermuda-shortsit-navy/",
+"nimi": "Callaway Hybrid Pull On Bermuda shortsit NAVY",
+"tyyppi": "",
+"tagit": "Naisten vaatteet Shortsit ja caprit",
+"v": [
+[
+"variable osto  Valitse vaihtoehdoista",
+67.5,
+90.0
+]
+]
+},
+{
+"k": "J",
+"a": "https://www.golftiimi.fi/tuote/titleist-vokey-sm11-tour-chrome-dg-105-rh/",
+"nimi": "Titleist Vokey SM11 Tour Chrome DG 105 RH",
+"tyyppi": "",
+"tagit": "Miesten wedget",
+"v": [
+[
+"variable osto  Valitse vaihtoehdoista",
+199.0,
+219.0
+]
+]
+},
+{
+"k": "J",
+"a": "https://www.golftiimi.fi/tuote/titleist-vokey-sm11-tour-chrome-dg-s200-lh/",
+"nimi": "Titleist Vokey SM11 Tour Chrome DG S200 LH",
+"tyyppi": "",
+"tagit": "Miesten wedget",
+"v": [
+[
+"variable osto  Valitse vaihtoehdoista",
+199.0,
+219.0
+]
+]
+},
+{
+"k": "J",
+"a": "https://www.golftiimi.fi/tuote/callaway-aldila-ascent-blue-pl-40-lady-dr/",
+"nimi": "Callaway Aldila Ascent Blue PL 40 Lady Dr",
+"tyyppi": "",
+"tagit": "Draiverin varret Mailat",
+"v": [
+[
+"simple osto Varastossa Lisää ostoskoriin",
+120.0,
+120.0
 ]
 ]
 },
