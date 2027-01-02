@@ -16,6 +16,8 @@ const font=H.match(/url\(data:font\/woff2;base64,([^)]+)\)/)[1],logo=H.match(/cl
 fs.writeFileSync('mailat/archivo.woff2',Buffer.from(font,'base64'));fs.writeFileSync('mailat/logo.webp',Buffer.from(logo,'base64'));fs.writeFileSync('mailat/ikoni.png',Buffer.from(ikoni,'base64'));
 const css=[...H.matchAll(/<style>([\s\S]*?)<\/style>/g)].map(x=>x[1]).join('\n').replace(/data:font\/woff2;base64,[^)]+/,'archivo.woff2');
 if(css.split('{').length!=css.split('}').length)throw Error('Tyylien aaltosulut eivät täsmää');
+// Version tunnus osoitteessa: selain hakee uuden tyylin heti, kun se muuttuu
+const TV=require('crypto').createHash('md5').update(css).digest('hex').slice(0,8);
 fs.writeFileSync('mailat/tyyli.css',css+`
 .top{padding-bottom:22px}.top .logo{height:84px}.top a{color:#fff}.top h1{margin-top:14px;font-size:clamp(28px,5vw,42px)}
 .polku{font-size:15px;margin-top:14px}.polku a{display:inline-block;padding:8px 0}
@@ -36,7 +38,7 @@ const sivu=({v,title,desc,url,h1,polku,body,ld,idx=true})=>`<!DOCTYPE html>
 <meta name="description" content="${e(desc)}">
 ${idx?'':'<meta name="robots" content="noindex,follow">\n'}<link rel="canonical" href="${OS+url}">
 <link rel="icon" type="image/png" href="${v}mailat/ikoni.png">
-<link rel="stylesheet" href="${v}mailat/tyyli.css">
+<link rel="stylesheet" href="${v}mailat/tyyli.css?v=${TV}">
 ${ld?`<script type="application/ld+json">${JSON.stringify(ld).replace(/</g,'\\u003c')}</script>\n`:''}</head>
 <body>
 <header class="top"><div class="wrap"><a href="${v}"><img class="logo" width="403" height="480" alt="golftutka.fi, etusivulle" src="${v}mailat/logo.webp"></a>
@@ -118,7 +120,7 @@ if(TS){const u='mailat/tietosuoja.html',s=sivu({v:'../',url:u,idx:true,title:'Ti
 <h2>Oikeutesi</h2><p>Voit pyytää nähtäväksi, korjattavaksi tai poistettavaksi tietosi. Voit myös vastustaa käsittelyä tai pyytää sen rajoittamista. Kirjoita osoitteeseen <a href="mailto:info@golftutka.fi">info@golftutka.fi</a>. Vastaamme viimeistään kuukauden kuluessa. Emme tee sinusta automaattisia päätöksiä.</p>
 <p>Jos tietojasi on mielestäsi käsitelty väärin, voit tehdä valituksen <a href="https://tietosuoja.fi/">tietosuojavaltuutetun toimistolle</a>.</p>
 <h2>Muutokset</h2><p>Päivitämme tätä selostetta, jos käsittely muuttuu. Päiväys on sivun alussa.</p>`});
- if(ESI){const b=(f,m)=>`data:${m};base64,`+fs.readFileSync('mailat/'+f,'base64');fs.writeFileSync('/home/claude/Tietosuojaseloste.html',s.replace('<link rel="stylesheet" href="../mailat/tyyli.css">','<style>'+lue('mailat/tyyli.css').replace('archivo.woff2',b('archivo.woff2','font/woff2'))+'</style>').replace('../mailat/logo.webp',b('logo.webp','image/webp')).replace('../mailat/ikoni.png',b('ikoni.png','image/png')));process.exit()}
+ if(ESI){const b=(f,m)=>`data:${m};base64,`+fs.readFileSync('mailat/'+f,'base64');fs.writeFileSync('/home/claude/Tietosuojaseloste.html',s.replace(/<link rel="stylesheet" href="\.\.\/mailat\/tyyli\.css[^"]*">/,'<style>'+lue('mailat/tyyli.css').replace('archivo.woff2',b('archivo.woff2','font/woff2'))+'</style>').replace('../mailat/logo.webp',b('logo.webp','image/webp')).replace('../mailat/ikoni.png',b('ikoni.png','image/png')));process.exit()}
  kirjoita(u,u,s,true)}
 // Malli, jota ei enää ole myynnissä: sivu jää, mutta vanhat hinnat poistuvat
 let pois=0;for(const d of Object.values(LK))for(const f of fs.existsSync('mailat/'+d)?fs.readdirSync('mailat/'+d):[]){const p=`mailat/${d}/${f}`;if(uudet.has(p))continue;pois++;const n=(lue(p).match(/aria-current="page">([^<]*)/)||[,'Tuote'])[1].replace(/&amp;/g,'&'),c=Object.keys(LK).find(k=>LK[k]==d);
