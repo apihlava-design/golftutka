@@ -1,0 +1,11 @@
+import urllib.request,re,html,http.cookiejar,concurrent.futures as cf
+UA='GolftutkaBot/1.0 (+https://golftutka.fi)'
+L='''https://eu.callawaygolf.com/en/ie/ https://eu.ping.com/en-gb https://www.cobragolf.com/en-eu https://mizunogolf.com/ https://us.dunlopsports.com/srixon https://us.dunlopsports.com/cleveland-golf https://www.wilson.com/en-de/golf https://www.wilson.com/en-de https://www.pxg.com/ https://volvik.com/ https://www.pinnaclegolf.com/ https://www.bushnellgolf.com/ https://blueteesgolf.com/ https://www.garmin.com/fi-FI/c/sports-fitness/golf-gps-devices-smartwatches/ https://shotscope.com/eu/ https://precisionprogolf.com/ https://voicecaddie.com/ https://squaregolf.com/ https://izzo.com/ https://www.mileseeygolf.com/ https://mileseeytools.com/ https://caddytalk.com/ https://www.caddytalk.com/ https://pure2improve.com/ https://www.pure2improve.com/ https://www.sureshotgps.com/ https://www.sureshotgolf.com/ https://www.nikon.fi/ https://www.nikon.fi/fi_FI/ https://www.nikonsportoptics.com/ https://www.canon.fi/ https://www.golfbuddyglobal.com/ https://www.golfbuddy.com/ https://golfbuddy.eu/ https://pinned.golf/ https://www.pinnedgolf.com/ https://caddytek.com/ https://www.caddytek.com/ https://www.arccosgolf.com/ https://www.bigmaxgolf.com/ https://www.skymaxgolf.com/ https://www.skymax.eu/ https://www.prgr-golf.com/ https://www.prgr.com/ https://oneswing.golf/ https://www.oneswing.com/ https://www.foresightsports.com/ https://www.swinglogic.us/ https://swinglogic.com/ https://www.zoomgolf.com/ https://www.zoom-golf.com/ https://zoom-golf.de/ https://sogolf.com/ https://www.sogknives.com/'''.split()
+def f(u):
+    try:
+        o=urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()));r=o.open(urllib.request.Request(u,headers={'User-Agent':UA,'Accept':'text/html'}),timeout=20);x=r.read(400000).decode('utf8','ignore')
+        t=re.search(r'<title[^>]*>(.*?)</title>',x,re.S);d=re.search(r'name="description"[^>]*content="([^"]*)',x);c=lambda m:' '.join(html.unescape(m[1]).split())[:110] if m else ''
+        return f'V|{u}|{r.status}|{r.geturl()}|{c(t)}|{c(d)}'
+    except Exception as e:return f'V|{u}|VIRHE|{str(e)[:70]}'
+with cf.ThreadPoolExecutor(10) as ex:
+    for l in ex.map(f,L):print(l)
