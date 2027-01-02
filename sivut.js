@@ -44,7 +44,7 @@ ${ld?`<script type="application/ld+json">${JSON.stringify(ld).replace(/</g,'\\u0
 <main class="wrap s">
 ${body}
 </main>
-<footer><div class="wrap"><div><h2>Mistä hinnat tulevat</h2><p>Golftutka vertaa uusien golfmailojen, golfpallojen, etäisyysmittareiden, golfkellojen ja lyöntitutkien hintoja ${Object.keys(SH).length} verkkokaupassa. Päivä hinnan alla kertoo, milloin se on viimeksi tarkistettu. Hinnat saattavat päivittyä viiveellä, joten tarkista lopullinen hinta aina kaupasta.</p></div><div><h2>Palaute</h2><p>Huomasitko virheen? <a href="${v}#palaute">Lähetä palautetta lomakkeella</a> tai kirjoita osoitteeseen <a href="mailto:info@golftutka.fi">info@golftutka.fi</a>.${TS?` <a href="${v}mailat/tietosuoja.html">Tietosuojaseloste</a>`:''}</p></div>${SOME}</div></footer>
+<footer><div class="wrap"><div><h2>Mistä hinnat tulevat</h2><p>Golftutka vertaa uusien golfmailojen, golfpallojen, etäisyysmittareiden, golfkellojen ja lyöntitutkien hintoja ${Object.keys(SH).length} verkkokaupassa. Päivä hinnan alla kertoo, milloin se on viimeksi tarkistettu. Hinnat saattavat päivittyä viiveellä, joten tarkista lopullinen hinta aina kaupasta.</p></div><div><h2>Palaute</h2><p>Huomasitko virheen? <a href="${v}#palaute">Lähetä palautetta lomakkeella</a> tai kirjoita osoitteeseen <a href="mailto:info@golftutka.fi">info@golftutka.fi</a>.${TS?` <a href="${v}mailat/tietosuoja.html">Tietosuojaseloste</a>`:''}</p></div>${SOME.replace(/(alt="(Facebook|Instagram)"[^>]*?src=")data:[^"]*/g,(m,a,n)=>`${a}${v}mailat/${n.toLowerCase()}.webp`)}</div></footer>
 <script src="${v}mailat/laskuri.js" defer></script>
 </body>
 </html>
