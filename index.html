@@ -5190,7 +5190,7 @@ for(const c in RAW)for(const l of RAW[c].trim().split('\n')){
  if(!M.y&&y)M.y=+y;const lf=lo?lo.split(',').map(Number):[];M.loft=[...new Set([...(M.loft||[]),...lf])];if(t=='-')continue;
  if(c=='ir')for(const z of fl)if('sg'.includes(z)&&!M.mat.includes(z))M.mat.push(z);
  for(const hd of fl.includes('B')&&s=='U'?['R','L']:[fl.includes('L')?'L':fl.includes('B')?'B':'R']){if(hd!='R')M.left=true;
-  M.offs.push({g:LAI.includes(c),s,p:+q[0],o:+q[1]||0,u:url(s,c,x,hd=='L'),deep:x[0]!='?',loft:lf,note:note+(hd=='L'?(note?', ':'')+'vasenkätinen':''),h:hd})}}}
+  M.offs.push({g:c=='gr'||c=='pg'?2:LAI.includes(c),s,p:+q[0],o:+q[1]||0,u:url(s,c,x,hd=='L'),deep:x[0]!='?',loft:lf,note:note+(hd=='L'?(note?', ':'')+'vasenkätinen':''),h:hd})}}}
 for(const c in OLD)for(const g of OLD[c].split(';')){const[b,l]=g.split(':');for(const t of l.split(',')){const n=t.slice(0,-3),y=2000+ +t.slice(-2);if(ALL.some(m=>m.c==c&&m.b==b&&(m.n==n||m.n==n+' (2023)')))continue;ALL.push({c,b,n,y,w:/Le3/.test(n),left:false,mat:[],flex:flex(c,n,false),lvl:isT(n)?'t':EASY.test(n)?'e':'y',offs:[]})}}
 
 // VARASTO: otsikko @kauppa kat, rivit merkki|malli|tilattavat versiot. Versio = kätisyys (R, L tai ? ei tiedossa) + loft + jäykkyys (L A R S X) + ! jos normaalihinta. Pelkkä - = tarkistettu, ei tilattavissa. Rivi puuttuu = tarkistamatta.
@@ -9183,7 +9183,7 @@ T|SpeedSoft Ink|?`;
 for(const m of AUTO.h?ALL:[])for(const o of m.offs){const k=AUTO.h[o.s];if(!k)continue;const a=k[o.u+(o.h=='L'?'#L':'')];if(!a)continue;
  o.p=a[0];o.o=a[1];if(!a[2])o.v=[];else if(o.v?!o.v.length:a[2]==2)o.v=[{h:o.h=='L'?'L':'?',lo:'',f:'',full:false}];if(a[3])o.note+=(o.note?', ':'')+'hinta tarkistettava'}
 // Päivä, jolloin kaupan hinnat on viimeksi tarkistettu. Automaattisen haun päivä menee edelle.
-const CHK={S:'1.1.2027',A:'1.1.2027',H:'1.1.2027',L:'1.1.2027',R:'1.1.2027',P:'1.1.2027',F:'2.1.2027',K:'2.1.2027',Y:'2.1.2027',V:'2.1.2027',C:'2.1.2027',J:'2.1.2027'},chk=(s,g)=>(AUTO.t||{})[s]||CHK[s]||(g?'1.1.2027':'31.12.2026');
+const CHK={S:'1.1.2027',A:'1.1.2027',H:'1.1.2027',L:'1.1.2027',R:'1.1.2027',P:'1.1.2027',F:'2.1.2027',K:'2.1.2027',Y:'2.1.2027',V:'2.1.2027',C:'2.1.2027',J:'2.1.2027'},chk=(s,g)=>(AUTO.t||{})[s]||g==2&&'2.1.2027'||CHK[s]||(g?'1.1.2027':'31.12.2026');
 const dg=v=>String(v).replace('.',',')+'°',LC={};for(const c in CT)LC[c]=[...new Set(ALL.filter(m=>m.c==c).flatMap(m=>m.offs.flatMap(o=>(o.v||[]).map(x=>+x.lo).filter(Boolean))))].sort((a,b)=>a-b).map(v=>[String(v),dg(v)]);
 const OPT={loft:[],hand:[['R','Oikea'],['L','Vasen']],flex:[['L','Lady'],['A','Light/Senior'],['R','Regular'],['S','Stiff'],['X','X-Stiff']],who:[['m','Miehet'],['w','Naiset']],lvl:[['e','Anteeksiantava'],['y','Yleismalli'],['t','Kilpapelaaja']],mat:[['s','Teräs'],['g','Grafiitti']],yr:[2026,2025,2024,2023,2022].map(y=>[String(y),String(y)]),shop:Object.entries(SH).map(([k,v])=>[k,v[0]]),mk:Object.entries(BR)};
 const ICON={
