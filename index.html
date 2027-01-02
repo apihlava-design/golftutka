@@ -156,7 +156,7 @@ input[type=range]{width:100%;height:44px;accent-color:light-dark(#0e4a33,#8fd6ae
     <select id="sort" aria-label="Järjestys"><option value="p">Halvin ensin</option><option value="t">Halvin hinta sis. toimituskulut</option><option value="d">Suurin alennus</option><option value="y">Uusin ensin</option><option value="n">Nimi A–Ö</option></select></div></div>
    <div id="out"></div>
    <button class="btn" id="more" hidden>Näytä lisää</button>
-   <p id="kaikki" hidden><a href="mailat/">Kaikki mailat luettelona</a></p>
+   <p id="kaikki" hidden><a href="mailat/"></a></p>
   </main>
  </div>
 </div>
@@ -174,7 +174,7 @@ footer h2{font-size:18px;margin-bottom:6px}.some{grid-column:1/-1}.some b{color:
 .fb .btn.sec{background:none;color:var(--ink);border-color:var(--ink)}.fb .btn{min-height:48px;height:auto;margin:0 8px 8px 0}.fb .btn:not(.sec){background:var(--turf);border-color:var(--turf);color:#fff}
 .fb #fbs{margin:10px 0 0;font-weight:600;min-height:1.5em}
 </style>
-<section class="fb" id="palaute" tabindex="-1"><div class="wrap"><h2>Anna palautetta</h2><p>Kirjoita, mikä toimi ja mikä ei. Voit myös lähettää palautteen suoraan osoitteeseen info@golftutka.fi.</p><label for="fbt">Palaute</label><textarea id="fbt" rows="5" placeholder="Mikä oli vaikeaa, väärin tai puuttui?"></textarea><button class="btn" id="fbm">Lähetä sähköpostilla</button> <button class="btn sec" id="fbc">Kopioi palaute</button><p id="fbs" role="status"></p><p class="hint">Painike avaa oman sähköpostisi. Viestiin lisätään sivun versio, kieli, näytön leveys ja valittu mailatyyppi.</p><p class="hint"><a href="mailat/tietosuoja.html" style="display:inline-block;padding:10px 0;color:var(--link);font-weight:650">Tietosuojaseloste</a></p></div></section>
+<section class="fb" id="palaute" tabindex="-1"><div class="wrap"><h2>Anna palautetta</h2><p>Kirjoita, mikä toimi ja mikä ei. Voit myös lähettää palautteen suoraan osoitteeseen info@golftutka.fi.</p><label for="fbt">Palaute</label><textarea id="fbt" rows="5" placeholder="Mikä oli vaikeaa, väärin tai puuttui?"></textarea><button class="btn" id="fbm">Lähetä sähköpostilla</button> <button class="btn sec" id="fbc">Kopioi palaute</button><p id="fbs" role="status"></p><p class="hint">Painike avaa oman sähköpostisi. Viestiin lisätään sivun versio, kieli, näytön leveys ja valittu osasto.</p><p class="hint"><a href="mailat/tietosuoja.html" style="display:inline-block;padding:10px 0;color:var(--link);font-weight:650">Tietosuojaseloste</a></p></div></section>
 <script>
 {const q=s=>document.querySelector(s);
 q('#fbl').onclick=()=>{q('#palaute').scrollIntoView();q('#fbt').focus({preventScroll:true})};
@@ -184,10 +184,10 @@ q('#fbm').onclick=q('#fbc').onclick=async e=>{const x=q('#fbt'),s=q('#fbs');if(!
  try{await navigator.clipboard.writeText(m);ok=true}catch{const a=document.createElement('textarea');a.value=m;a.style.cssText='position:fixed;opacity:0';document.body.append(a);a.select();try{ok=document.execCommand('copy')}catch{}a.remove()}
  if(ok)s.textContent='Palaute kopioitu. Liitä se viestiin.';else{x.value=m;x.focus();x.select();s.textContent='Kopiointi ei onnistunut. Valitse teksti ja kopioi se itse.'}}}
 </script>
-<footer><div class="wrap"><p>Hinnat haettu kauppojen sivuilta 2.1.2027. Loppuneet mailat on piilotettu. Halvin ensin. Jos varastosta ei ole varmuutta, hinnan alla lukee ”Tarkasta varastotilanne”.</p>
+<footer><div class="wrap"><p>Hinnat haettu kauppojen sivuilta 2.1.2027. Loppuneet tuotteet on piilotettu. Halvin ensin. Jos varastosta ei ole varmuutta, hinnan alla lukee ”Tarkasta varastotilanne”.</p>
  <div><h2>Mistä hinnat tulevat</h2><p>Suomi: Golf Center, Sippula Pro Shop, Golf Balata, Golfproffa, Suomen Golftalo ja Golf Plus. Muu EU: ruotsalaiset Dormy, NordicaGolf ja Golf-rea, Golf Brothers, saksalaiset all4golf ja Golfshop.de ja virolainen GolfLifeShop. Hinnat ovat 31.12.2026 näkyneitä euromääräisiä hintoja ilman toimituskuluja. Hinnan alla on päivä, jolloin se on viimeksi tarkistettu. Julkisella sivustolla hinnat tarkistetaan automaattisesti joka yö, paitsi Golf-rean. Hinnan alla on kaupan halvin toimitus Suomeen, kun ostat vain sen mailan (tarkistettu 1.1.2027).</p></div>
  <div><h2>Tilaaminen Englannista</h2><p>Mukana on Clubhouse Golf, joka ilmoittaa sisällyttävänsä tullit ja verot EU-tilausten hintoihin. Toimitus Suomeen on ilmainen yli 120 euron tilauksille. Tarkista loppusumma kassalla ennen maksamista.</p></div>
- <div><h2>Varastotilanne</h2><p>Varastot tarkistettiin 31.12.2026. Golfproffasta, Golf Plussasta ja GolfLifeShopista tiedetään jokaisen tilattavan version kätisyys, ja useimmista myös loft ja varsi. NordicaGolfista, Golf Brothersista, Golf Balatasta, Sippulasta ja osasta Golftaloa tiedetään vain, että maila on varastossa. Viimeinen kappale voi mennä päivän aikana, joten tarkista versio vielä kassalla.</p></div>
+ <div><h2>Varastotilanne</h2><p>Varastot tarkistettiin 31.12.2026. Golfproffasta, Golf Plussasta ja GolfLifeShopista tiedetään jokaisen tilattavan version kätisyys, ja useimmista myös loft ja varsi. NordicaGolfista, Golf Brothersista, Golf Balatasta, Sippulasta ja osasta Golftaloa tiedetään vain, että tuote on varastossa. Viimeinen kappale voi mennä päivän aikana, joten tarkista versio vielä kassalla.</p></div>
  <div><h2>Mitä listalta puuttuu</h2><p>Kaikkien kauppojen valikoimaa ja varastoa ei ole vielä käyty läpi, joten malleja voi puuttua. Hinnat, joiden varastoa ei ole tarkistettu, ovat viimeisinä merkinnällä ”Tarkasta varastotilanne”. Mallivuodet ovat suuntaa-antavia. Odyssey on Callawayn ja Scotty Cameron Titleistin alla.</p></div>
 <p class="some"><b>Yhteystiedot</b><br><a href="mailto:info@golftutka.fi">info@golftutka.fi</a><a href="https://www.facebook.com/Golftutka.fi/" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/golftutka.fi/" target="_blank" rel="noopener">Instagram</a></p>
 </div></footer>
@@ -6728,8 +6728,8 @@ const rk0=o=>!o?3:!o.vs?2:o.unk?1:0;
 // Toimitus Suomeen, tarkistettu 1.1.2027: [ilmainen yli tämän summan, halvin hinta sen alle]. Hinta puuttuu = kauppa näyttää sen vasta kassalla.
 const SHIP={D:[99],G:[100,7.9],S:[100],A:[100],R:[150,7.89],T:[1e9,9.9],P:[200],N:[175],B:[99],L:[200,15],E:[130,19.95],Q:[275,22],H:[1e9,15],U:[120]};
 const frt=o=>{const[f,h]=SHIP[o.s];return o.p>f?0:h};
-// Järjestys "sis. toimituksen": hinta + toimitus; jos toimituskulua ei tiedetä, hinta tulee tunnettujen jälkeen
-const val=o=>o.p+(S.sort=='t'?frt(o)||0:0),rk=o=>!o?3:S.sort=='t'&&frt(o)==null?1:0,vrm=o=>!!o&&rk0(o)==0;
+// Järjestys "sis. toimituksen": hinta + toimitus; jos toimituskulua ei tiedetä (su), järjestys menee pelkällä hinnalla eikä hinta saa Halvin-merkintää
+const val=o=>o.p+(S.sort=='t'?frt(o)||0:0),su=o=>S.sort=='t'&&frt(o)==null,rk=o=>o?0:3,vrm=o=>!!o&&rk0(o)==0&&!su(o);
 const offers=m=>m.offs.flatMap(o=>{if(!inReg(o)||S.shop.length&&!S.shop.includes(o.s))return[];const G=LAI.includes(m.c);if(!o.v)return G||open_(o)?[o]:[];
  let vs=o.v.filter(x=>G||fit(m,x)),unk=false;if(!vs.length&&S.unk){vs=o.v.filter(x=>maybe(m,x));unk=true}if(!vs.length)return[];return[vs.every(x=>x.full)&&o.o?{...o,vs,unk,p:o.o,o:0}:{...o,vs,unk}]}).sort((a,b)=>rk(a)-rk(b)||val(a)-val(b)||rk0(a)-rk0(b));
 const FN=Object.fromEntries([['L','Lady'],['A','Light/Senior'],['R','Regular'],['S','Stiff'],['X','X-Stiff']]);
@@ -6749,7 +6749,7 @@ function list(skip){
   if(S.sale)o=o.filter(pct);if(S.max)o=o.filter(x=>x.p<=S.max);
   if(!o.length||S.multi&&o.length<2)continue;r.push({m,o})}
  return r}
-const top0=x=>x.o.filter(o=>rk(o)==rk(x.o[0])),bp=x=>Math.max(0,...top0(x).map(pct));
+const top0=x=>x.o.filter(o=>!su(o)),bp=x=>Math.max(0,...top0(x).map(pct));
 const cmp={t:(a,b)=>cmp.p(a,b),p:(a,b)=>rk(a.o[0])-rk(b.o[0])||(a.o[0]?val(a.o[0]):1e9)-(b.o[0]?val(b.o[0]):1e9)||rk0(a.o[0])-rk0(b.o[0]),d:(a,b)=>rk(a.o[0])-rk(b.o[0])||bp(b)-bp(a),y:(a,b)=>b.m.y-a.m.y||cmp.p(a,b),n:(a,b)=>(BR[a.m.b]+a.m.n).localeCompare(BR[b.m.b]+b.m.n,'fi',{numeric:true})};
 const meta=m=>[m.y,m.c=='pa'?'12 palloa, väri ja kuviointi voivat vaihdella':LAI.includes(m.c)?'':m.w?'Naiset':'Miehet'].filter(Boolean).join(', ');
 const ship=o=>{const k=frt(o);return k==null?'Toimituskulut: tarkista kassalta':'Toimituskulut alk. '+eur(k)+(S.sort=='t'?'</small><small class="sh"><b>'+eur(o.p+k)+'</b> sis. toimituskulut':'')};
@@ -6758,8 +6758,8 @@ const LKS={};{const sl=s=>s.toLowerCase().replace(/½/g,' 1-2 ').normalize('NFD'
 for(const m of ALL){const a=sl(CT[m.c])+'/'+sl(BR[m.b]+' '+m.n);let u=a;if(n[u]&&m.y)u=a+'-'+m.y;for(let i=2;n[u];i++)u=a+'-'+i;n[u]=1;m.sl=u+'.html'}}
 const slug=m=>m.sl;let MS=false;
 function card({m,o},best){
- const ok=top0({o}),sure=o[0]&&rk0(o[0])<2,gap=ok.length>1?val(ok.at(-1))-val(o[0]):0,vi=o.findIndex(vrm),ch=vi>0&&val(o[vi])>val(o[0])?vi:-1;
- return`<article class="card${best?' best':''}"><header>${ic(m.c)}<div><h3>${MS?`<a class="ms" href="mailat/${slug(m)}">${BR[m.b]} ${m.n}</a>`:BR[m.b]+' '+m.n}</h3><p class="meta">${meta(m)}</p></div></header>${o.length?`<ul class="off">${o.map((x,i)=>`<li><span><a href="${x.u}" target="_blank" rel="noopener">${SH[x.s][0]}</a>${i==0&&sure&&(best||o.length>1&&o.slice(1).some(y=>val(y)>val(o[0]))&&!ok.slice(1).some(y=>val(y)<=val(o[0])))?`<span class="tag">${best?'Halvin kaikista':'Halvin'}</span>`:i==ch?'<span class="tag">Halvin varmistettu</span>':''}</span><span class="p">${price(x)}</span><small>${[SH[x.s][2],x.vs?x.note.replace(/,? ?alkaen/,''):x.note,x.deep?'':'linkki kaupan listaukseen'].filter(Boolean).join(', ')}</small>${pct(x)?`<span class="pc${pct(x)>=50?' big':''}">−${pct(x)} %</span>`:'<span></span>'}<small class="st${x.vs?'':' no'}">${stock(x)}</small></li>`).join('')}</ul>`:`<ul class="off"><li><small>Ei hintaa seuratuissa kaupoissa.</small><a href="https://www.google.com/search?q=${encodeURIComponent(BR[m.b]+' '+m.n+' '+CT[m.c]+' hinta')}" target="_blank" rel="noopener">Etsi verkosta</a></li></ul>`}${gap>=1?`<p class="save">Halvimman ja kalleimman ero <b>${eur(Math.round(gap*100)/100)}</b></p>`:''}</article>`}
+ const ok=top0({o}),sure=o[0]&&rk0(o[0])<2&&!su(o[0]),gap=ok.length>1?val(ok.at(-1))-val(ok[0]):0,vi=o.findIndex(vrm),ch=vi>0&&val(o[vi])>val(o[0])?vi:-1;
+ return`<article class="card${best?' best':''}"><header>${ic(m.c)}<div><h3>${MS?`<a class="ms" href="mailat/${slug(m)}">${BR[m.b]} ${m.n}</a>`:BR[m.b]+' '+m.n}</h3><p class="meta">${meta(m)}</p></div></header>${o.length?`<ul class="off">${o.map((x,i)=>`<li><span><a href="${x.u}" target="_blank" rel="noopener">${SH[x.s][0]}</a>${i==0&&sure&&(best||o.length>1&&o.slice(1).some(y=>val(y)>val(o[0]))&&!o.slice(1).some(y=>val(y)<=val(o[0])))?`<span class="tag">${best?'Halvin kaikista':'Halvin'}</span>`:i==ch?'<span class="tag">Halvin varmistettu</span>':''}</span><span class="p">${price(x)}</span><small>${[SH[x.s][2],x.vs?x.note.replace(/,? ?alkaen/,''):x.note,x.deep?'':'linkki kaupan listaukseen'].filter(Boolean).join(', ')}</small>${pct(x)?`<span class="pc${pct(x)>=50?' big':''}">−${pct(x)} %</span>`:'<span></span>'}<small class="st${x.vs?'':' no'}">${stock(x)}</small></li>`).join('')}</ul>`:`<ul class="off"><li><small>Ei hintaa seuratuissa kaupoissa.</small><a href="https://www.google.com/search?q=${encodeURIComponent(BR[m.b]+' '+m.n+' '+CT[m.c]+' hinta')}" target="_blank" rel="noopener">Etsi verkosta</a></li></ul>`}${gap>=1?`<p class="save">Halvimman ja kalleimman ero <b>${eur(Math.round(gap*100)/100)}</b></p>`:''}</article>`}
 function draw(){
  try{localStorage.setItem('gmv1',JSON.stringify(S))}catch{}
  document.querySelectorAll('[data-r]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r==S.reg));
@@ -6774,7 +6774,7 @@ function draw(){
  const ao=ALL.filter(m=>m.c==S.cat).flatMap(m=>m.offs).filter(inReg),un=ao.filter(o=>!o.v).length;
  $('handhint').textContent=S.hand&&!S.unk?'Näkyvissä vain mailat, joiden '+(S.hand=='L'?'vasenkätinen':'oikeakätinen')+' versio on varmistettu tilattavaksi.':'';
  
- $('unvh').textContent=un?`Tässä mailatyypissä on ${un} hintaa, joiden varastosta ei ole varmuutta. Niissä on merkintä ”Tarkasta varastotilanne”.`:'';
+ $('unvh').textContent=un?`Tässä osastossa on ${un} hintaa, joiden varastosta ei ole varmuutta. Niissä on merkintä ”Tarkasta varastotilanne”.`:'';
  const mx=top_(S.cat);$('max').max=mx;$('max').value=S.max||mx;$('maxv').textContent=S.max?eur(S.max):'ei rajaa';
  for(const i of['sale','multi'])$(i).checked=S[i];$('unk').checked=S.unk;$('sort').value=S.sort;if(document.activeElement!=$('q'))$('q').value=S.q;
  const n=['mk','flex','loft','who','lvl','mat','yr','shop'].reduce((a,k)=>a+S[k].length,0)+!!S.hand+S.sale+S.multi+S.unk+!!S.max;
@@ -6785,10 +6785,11 @@ function results(){
  $('count').textContent=r.length==1?'1 malli':r.length+' mallia';$('showr').textContent=`Näytä ${r.length} tulosta`;
  const pr=r.filter(x=>x.o.length&&rk(x.o[0])<1),low=pr.length>1?Math.min(...pr.map(x=>val(x.o[0]))):0;let h='';
  if(!r.length){const lh=false;h=`<div class="empty"><h3>${lh?'Vasenkätisten tieto puuttuu':'Ei tuloksia'}</h3><p>${lh?`Katso vasenkätiset <a href="https://golfcenter.fi/fi/category/${GC[S.cat]}?a=210-337261&s=0" target="_blank" rel="noopener">Golf Centerin listauksesta</a>.`:'Poista jokin suodatin tai vaihda alueeksi EU + Englanti.'}</p><button class="btn" data-clear>Tyhjennä suodattimet</button></div>`}
- else if(S.view=='m')h=`<div class="grid">${r.slice(0,lim).map(x=>card(x,low&&'pt'.includes(S.sort)&&x.o[0]&&rk0(x.o[0])<2&&val(x.o[0])==low)).join('')}</div>`;
- else h=Object.keys(SH).map(s=>{const l=r.flatMap(x=>x.o.filter(o=>o.s==s).map(o=>({m:x.m,o:[o],b:x.o.length>1&&x.o[0]==o&&rk0(o)<2&&x.o.slice(1).every(y=>val(y)>val(o))}))).sort((a,b)=>cmp[S.sort](a,b)||cmp.p(a,b));if(!l.length)return'';
+ else if(S.view=='m')h=`<div class="grid">${r.slice(0,lim).map(x=>card(x,low&&'pt'.includes(S.sort)&&x.o[0]&&rk0(x.o[0])<2&&!su(x.o[0])&&val(x.o[0])==low)).join('')}</div>`;
+ else h=Object.keys(SH).map(s=>{const l=r.flatMap(x=>x.o.filter(o=>o.s==s).map(o=>({m:x.m,o:[o],b:x.o.length>1&&x.o[0]==o&&rk0(o)<2&&!su(o)&&x.o.slice(1).every(y=>val(y)>val(o))}))).sort((a,b)=>cmp[S.sort](a,b)||cmp.p(a,b));if(!l.length)return'';
   return`<section class="shop"><h3>${SH[s][0]} <small>${SH[s][2]}, ${l.length} ${l.length==1?'malli':'mallia'}</small></h3>${l.slice(0,lim).map(({m,o:[o],b})=>`<div class="row"><span><a href="${o.u}" target="_blank" rel="noopener">${BR[m.b]} ${m.n}</a>${b?'<span class="tag">Halvin kauppa</span>':''}<br><small class="meta">${meta(m)}${o.note?', '+o.note:''}<br>${stock(o)}</small></span><span class="p">${price(o)}</span></div>`).join('')}</section>`}).join('');
- $('out').innerHTML=h;$('more').hidden=r.length<=lim}
+ $('out').innerHTML=h;$('more').hidden=r.length<=lim;const ka=$('kaikki').firstChild;ka.href='mailat/'+slug(ALL.find(m=>m.c==S.cat)).split('/')[0]+'/';ka.textContent='Kaikki '+KN[S.cat]+' luettelona'}
+const KN={dr:"draiverit",fw:"puumailat",hy:"hybridit",di:"driving ironit",ir:"rautasetit",we:"wedget",pu:"putterit",pa:"pallot",em:"etäisyysmittarit",gp:"kellot ja GPS-laitteet",lm:"lyöntitutkat"};
 const go=()=>{lim=36;draw()};
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
  if(d.r){S.reg=d.r;S.shop=S.shop.filter(s=>okReg(s,d.r));go()}
@@ -6828,7 +6829,6 @@ Saksa|Tyskland|Germany
 EU + Englanti|EU + England|EU + England
 Englanti, ei tullimaksuja|England, inga tullavgifter|England, no customs charges
 Alue|Område|Region
-Mailatyyppi|Klubbtyp|Club type
 Draiverit|Drivers|Drivers
 Puumailat|Fairwayträn|Fairway woods
 Hybridit|Hybrider|Hybrids
@@ -6889,7 +6889,17 @@ sis. Callaway-pallot|inkl. Callaway-bollar|incl. Callaway balls
 sis. 12 Titleist-palloa|inkl. 12 Titleist-bollar|incl. 12 Titleist balls
 sis. Titleist-pallot|inkl. Titleist-bollar|incl. Titleist balls
 sis. pallot|inkl. bollar|incl. balls
-Kaikki mailat luettelona|Alla klubbor i en lista|All clubs as a list
+Kaikki draiverit luettelona|Alla drivers i en lista|All drivers as a list
+Kaikki puumailat luettelona|Alla fairwayträn i en lista|All fairway woods as a list
+Kaikki hybridit luettelona|Alla hybrider i en lista|All hybrids as a list
+Kaikki driving ironit luettelona|Alla driving irons i en lista|All driving irons as a list
+Kaikki rautasetit luettelona|Alla järnset i en lista|All iron sets as a list
+Kaikki wedget luettelona|Alla wedgar i en lista|All wedges as a list
+Kaikki putterit luettelona|Alla putters i en lista|All putters as a list
+Kaikki pallot luettelona|Alla bollar i en lista|All balls as a list
+Kaikki etäisyysmittarit luettelona|Alla avståndsmätare i en lista|All rangefinders as a list
+Kaikki kellot ja GPS-laitteet luettelona|Alla klockor och GPS-enheter i en lista|All watches and GPS devices as a list
+Kaikki lyöntitutkat luettelona|Alla launch monitors i en lista|All launch monitors as a list
 Tietosuojaseloste|Integritetspolicy (på finska)|Privacy policy (in Finnish)
 alfa|alfa|alpha
 Näytä myös mailat, joiden ominaisuudet epäselvät|Visa även klubbor med oklara egenskaper|Also show clubs with unclear specs
@@ -6973,24 +6983,24 @@ Kopioi palaute|Kopiera feedback|Copy feedback
 Kirjoita ensin palaute.|Skriv din feedback först.|Write your feedback first.
 Palaute kopioitu. Liitä se viestiin.|Kopierat. Klistra in det i ett meddelande.|Copied. Paste it into a message.
 Kopiointi ei onnistunut. Valitse teksti ja kopioi se itse.|Kopieringen misslyckades. Markera texten och kopiera den själv.|Copying failed. Select the text and copy it yourself.
-Painike avaa oman sähköpostisi. Viestiin lisätään sivun versio, kieli, näytön leveys ja valittu mailatyyppi.|Knappen öppnar din egen e-post. Sidans version, språk, skärmbredd och vald klubbtyp läggs till i meddelandet.|The button opens your own email. The page version, language, screen width and chosen club type are added to the message.
+Painike avaa oman sähköpostisi. Viestiin lisätään sivun versio, kieli, näytön leveys ja valittu osasto.|Knappen öppnar din egen e-post. Sidans version, språk, skärmbredd och vald avdelning läggs till i meddelandet.|The button opens your own email. The page version, language, screen width and chosen section are added to the message.
 Golfvälineiden ja golfmailojen hintavertailu – Golftutka|Prisjämförelse för golfutrustning och golfklubbor – Golftutka|Golf equipment and golf club price comparison – Golftutka
 Senior-varsi|seniorskaft|senior shaft`.split('\n').map(l=>l.split('|'));
 const M=new Map(D.map(r=>[r[0],r])),L=['fi','sv','en'];
 const X=D.filter(r=>!/[.]$/.test(r[0])&&r[0]!='Lady').sort((a,b)=>b[0].length-a[0].length).map(r=>[new RegExp('(?<![\\p{L}\\d-])'+r[0].replace(/[+.()]/g,'\\$&')+'(?![\\p{L}-])','gu'),r]);
-const F={sv:[['Var priserna kommer ifrån','Finland: Golf Center, Sippula Pro Shop, Golf Balata, Golfproffa, Suomen Golftalo och Golf Plus. Övriga EU: svenska Dormy, NordicaGolf och Golf-rea, Golf Brothers, tyska all4golf och Golfshop.de samt estniska GolfLifeShop. Priserna är i euro utan frakt och gäller leverans till Finland. De kontrollerades senast {0} eller senare, och datumet visas under varje pris. På den offentliga webbplatsen kontrolleras priserna automatiskt varje natt, utom hos Golf-rea. Under priset står butikens billigaste frakt till Finland om du bara köper den klubban.'],['Beställa från England','Clubhouse Golf uppger att tull och skatter ingår i priset för EU-beställningar. Frakten till Finland är gratis för beställningar över 120 euro. Kontrollera slutsumman i kassan innan du betalar.'],['Lagerstatus','Lagret kontrollerades senast {2}. För en del butiker är hand, loft och skaft kända för varje version, för andra bara att klubban finns i lager. Det sista exemplaret kan säljas under dagen, så kontrollera versionen i kassan.'],['Vad som saknas','Alla butikers sortiment och lager är inte genomgångna ännu. Priser vars lager inte har kontrollerats är märkta ”Kontrollera lagret”. Modellåren är ungefärliga. Odyssey finns under Callaway och Scotty Cameron under Titleist.']],
-en:[['Where the prices come from','Finland: Golf Center, Sippula Pro Shop, Golf Balata, Golfproffa, Suomen Golftalo and Golf Plus. Rest of the EU: Dormy, NordicaGolf and Golf-rea in Sweden, Golf Brothers, all4golf and Golfshop.de in Germany and GolfLifeShop in Estonia. Prices are in euros without shipping and apply to delivery to Finland. They were last checked on {0} or later, and the date is shown below each price. On the public site, prices are checked automatically every night, except at Golf-rea. Below each price is the shop\'s cheapest delivery to Finland if you buy only that club.'],['Ordering from England','Clubhouse Golf says duties and taxes are included in its prices for EU orders. Delivery to Finland is free on orders over 120 euros. Check the total at checkout before you pay.'],['Stock','Stock was last checked on {2}. For some shops the hand, loft and shaft of every version are known, for others only that the club is in stock. The last one can sell during the day, so check the version at checkout.'],['What is missing','Not every shop\'s range and stock has been checked yet. Prices with unchecked stock are marked “Check stock”. Model years are approximate. Odyssey is listed under Callaway and Scotty Cameron under Titleist.']]};
+const F={sv:[['Var priserna kommer ifrån','Finland: Golf Center, Sippula Pro Shop, Golf Balata, Golfproffa, Suomen Golftalo och Golf Plus. Övriga EU: svenska Dormy, NordicaGolf och Golf-rea, Golf Brothers, tyska all4golf och Golfshop.de samt estniska GolfLifeShop. Priserna är i euro utan frakt och gäller leverans till Finland. De kontrollerades senast {0} eller senare, och datumet visas under varje pris. På den offentliga webbplatsen kontrolleras priserna automatiskt varje natt, utom hos Golf-rea. Under priset står butikens billigaste frakt till Finland om du bara köper den produkten.'],['Beställa från England','Clubhouse Golf uppger att tull och skatter ingår i priset för EU-beställningar. Frakten till Finland är gratis för beställningar över 120 euro. Kontrollera slutsumman i kassan innan du betalar.'],['Lagerstatus','Lagret kontrollerades senast {2}. För en del butiker är hand, loft och skaft kända för varje version, för andra bara att produkten finns i lager. Det sista exemplaret kan säljas under dagen, så kontrollera versionen i kassan.'],['Vad som saknas','Alla butikers sortiment och lager är inte genomgångna ännu. Priser vars lager inte har kontrollerats är märkta ”Kontrollera lagret”. Modellåren är ungefärliga. Odyssey finns under Callaway och Scotty Cameron under Titleist.']],
+en:[['Where the prices come from','Finland: Golf Center, Sippula Pro Shop, Golf Balata, Golfproffa, Suomen Golftalo and Golf Plus. Rest of the EU: Dormy, NordicaGolf and Golf-rea in Sweden, Golf Brothers, all4golf and Golfshop.de in Germany and GolfLifeShop in Estonia. Prices are in euros without shipping and apply to delivery to Finland. They were last checked on {0} or later, and the date is shown below each price. On the public site, prices are checked automatically every night, except at Golf-rea. Below each price is the shop\'s cheapest delivery to Finland if you buy only that product.'],['Ordering from England','Clubhouse Golf says duties and taxes are included in its prices for EU orders. Delivery to Finland is free on orders over 120 euros. Check the total at checkout before you pay.'],['Stock','Stock was last checked on {2}. For some shops the hand, loft and shaft of every version are known, for others only that the product is in stock. The last one can sell during the day, so check the version at checkout.'],['What is missing','Not every shop\'s range and stock has been checked yet. Prices with unchecked stock are marked “Check stock”. Model years are approximate. Odyssey is listed under Callaway and Scotty Cameron under Titleist.']]};
 // Oletuskieli maan mukaan (aikavyöhykkeestä): Suomi fi, Ruotsi sv, muut en. Oma valinta muistetaan.
 let G;try{G=localStorage.getItem('gmlang')}catch{}
 if(!L.includes(G)){let z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch{}
  G=/Helsinki|Mariehamn/.test(z)?'fi':/Stockholm/.test(z)?'sv':'en'}
 const day=s=>{const m=s&&s.match(/(\d+)\.(\d+)\.(\d{4})/);return!m?'':G=='sv'?`${m[3]}-${m[2].padStart(2,0)}-${m[1].padStart(2,0)}`:`${+m[1]} ${'January February March April May June July August September October November December'.split(' ')[m[2]-1]} ${m[3]}`};
-const P=[[/^Hinnat haettu kauppojen sivuilta ([\d.]+?)\. .*$/s,(m,d)=>['Priser hämtade från butikernas sidor '+day(d)+'. Slutsålda klubbor är dolda. Billigast först. Priser med osäkert lager är märkta ”Kontrollera lagret”.','Prices taken from the shops\' own sites on '+day(d)+'. Sold-out clubs are hidden. Cheapest first. Prices with uncertain stock are marked “Check stock”.']],
+const P=[[/^Hinnat haettu kauppojen sivuilta ([\d.]+?)\. .*$/s,(m,d)=>['Priser hämtade från butikernas sidor '+day(d)+'. Slutsålda produkter är dolda. Billigast först. Priser med osäkert lager är märkta ”Kontrollera lagret”.','Prices taken from the shops\' own sites on '+day(d)+'. Sold-out products are hidden. Cheapest first. Prices with uncertain stock are marked “Check stock”.']],
 [/^(\d+) valmistajaa$/,(m,n)=>[n+' tillverkare',n+' brands']],[/(\d+) mallia/g,(m,n)=>[n+' modeller',n+' models']],[/(\d+) malli(?!\p{L})/gu,(m,n)=>[n+' modell',n+' model']],
 [/^Näytä (\d+) tulosta$/,(m,n)=>[`Visa ${n} resultat`,`Show ${n} results`]],
 [/^Tarkistettu (\d.*)$/,(m,x)=>['Kontrollerat '+x,'Checked '+x]],
 [/^Toimituskulut alk\. (.*)$/,(m,x)=>['Frakt från '+x,'Delivery from '+x]],
-[/^Tässä mailatyypissä on (\d+) hintaa, joiden.*$/s,(m,n)=>[`${n} priser i den här klubbtypen har osäkert lager. De är märkta ”Kontrollera lagret”.`,`${n} prices in this club type have uncertain stock. They are marked “Check stock”.`]],
+[/^Tässä osastossa on (\d+) hintaa, joiden.*$/s,(m,n)=>[`${n} priser i den här avdelningen har osäkert lager. De är märkta ”Kontrollera lagret”.`,`${n} prices in this section have uncertain stock. They are marked “Check stock”.`]],
 [/(\d)-(puu|hybridi|rauta)(?!\p{L})/gu,(m,n,w)=>[{puu:'trä',hybridi:'hybrid',rauta:'järn'}[w]+' '+n,n+'-'+{puu:'wood',hybridi:'hybrid',rauta:'iron'}[w]]]];
 const tr=s=>{if(G=='fi')return s;const i=L.indexOf(G),t=s.trim();if(!t)return s;const h=M.get(t);if(h)return s.replace(t,()=>h[i]);
  let o=s;for(const[r,f]of P)o=o.replace(r,(...a)=>f(...a)[i-1]);for(const[r,h]of X)o=o.replace(r,()=>h[i]);
