@@ -103,6 +103,26 @@ footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,
 footer h2{font-size:18px;margin-bottom:6px}.some{grid-column:1/-1}.some b{color:var(--ink);font-size:18px}.some a{display:inline-block;padding:11px 22px 11px 0;color:var(--link);font-weight:650;.some a{display:inline-block;padding:11px 22px 11px 0;color:var(--link);font-weight:650;text-underline-offset:3px}.some .sl{padding:7px 18px 7px 0}.sl img{display:block;width:34px;height:34px} p{margin:0;color:var(--mut)}
 
 
+.kb{align-self:flex-start;margin:12px 0 0;min-height:44px;padding:0 16px;border:1.5px solid var(--turf);border-radius:999px;background:none;color:var(--ink);font-weight:650;font-size:15px}
+.kb[aria-pressed=true]{background:var(--turf);color:#fff}.kb[aria-pressed=true]::before{content:"✓ "}
+#korib{position:fixed;z-index:8;right:16px;bottom:16px;min-height:56px;padding:0 20px 0 22px;border:2px solid #fff;border-radius:999px;background:var(--turf);color:#fff;font-weight:700;font-size:17px;box-shadow:0 6px 24px #0005;display:flex;align-items:center;gap:10px}
+#korib b{background:var(--ball);color:#10231a;min-width:28px;height:28px;border-radius:99px;display:grid;place-items:center;padding:0 6px}
+#kori{width:min(620px,100%);max-width:100%;max-height:94dvh;margin:auto auto 0;border:0;border-radius:20px 20px 0 0;padding:0 20px 28px;background:var(--bg);color:var(--ink);overflow:auto}
+#kori::backdrop{background:#0009}@media(min-width:700px){#kori{margin:auto;border-radius:20px}}
+#kori .dh{position:sticky;top:0;background:var(--bg);z-index:1;padding:16px 0 10px}#kori .dh h2{font-size:24px}
+#kori h3{font-size:19px;margin:0 0 10px}#kori section{border-top:1px solid var(--line);margin-top:20px;padding-top:18px}#kori p{margin:0 0 10px}
+#kori ul{list-style:none;margin:0;padding:0}#koril li{display:flex;gap:12px;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+#koril small,.kg small{color:var(--mut);font-weight:450}#koril li>div:first-child{display:grid;gap:3px;min-width:0}
+.kq{display:flex;align-items:center;gap:4px;flex:none}.kq>span{min-width:24px;text-align:center;font-weight:700}.kq button{width:44px;height:44px;border:1.5px solid var(--line);border-radius:12px;background:none;color:var(--ink);font-size:20px}.kq i{font-style:normal}
+.kh{display:flex;gap:6px;margin-top:4px}.kh button{min-height:40px;padding:0 14px;border:1.5px solid var(--line);border-radius:99px;background:none;color:var(--ink);font-size:14px}.kh button[aria-pressed=true]{background:var(--turf);border-color:var(--turf);color:#fff}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.ks{margin:18px 0 0!important;padding:14px 16px;border-radius:14px;background:var(--ball);color:#10231a;font-weight:650;font-size:17px}.k2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.k2 div{border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;display:grid}.k2 span{font-size:15px;color:var(--mut)}.k2 b{font-size:24px}.k2 div:last-child{border-color:var(--turf);border-width:2px}.ks b{white-space:nowrap}.kn{margin-top:14px!important;font-weight:600}
+.kg{border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px}.kg h4{margin:0 0 6px;font-size:17px}
+.kg li,.ko li{display:flex;justify-content:space-between;gap:14px;padding:7px 0}.kg li b,.ko b{white-space:nowrap}.kg a{color:var(--link);font-weight:600;text-underline-offset:3px;display:inline-block;padding:4px 0}.kv{display:block}.kf{border-top:1px dashed var(--line);color:var(--mut)}
+.kt{display:flex;justify-content:space-between;align-items:baseline;font-size:18px;font-weight:650}.kt b{font-size:26px}
+#kori summary{min-height:44px;display:flex;align-items:center;font-weight:650;color:var(--link);cursor:pointer}
+
+
 .fbl{margin-top:12px;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #fff;background:none;color:#fff;font-weight:650;font-size:15px}
 .fb{padding-block:36px 40px;border-top:1px solid var(--line)}
 .fb h2{font-size:22px;margin:0 0 6px}.fb p{margin:0 0 14px;max-width:62ch}
