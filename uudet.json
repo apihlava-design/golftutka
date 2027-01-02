@@ -246,6 +246,431 @@
 ]
 },
 {
+"k": "F",
+"a": "xr-speed-draiveri-oikeakatiselle",
+"nimi": "XR Speed Draiveri (Oikeakätiselle)",
+"tyyppi": "Draiverit",
+"tagit": "Omnibus: Compliant",
+"v": [
+[
+"Senior / Grafiitti",
+139.0,
+179.0
+]
+]
+},
+{
+"k": "F",
+"a": "burner-superfast-naisten-draiveri-oikeakatiselle",
+"nimi": "Burner SuperFast Naisten Draiveri (Oikeakätiselle)",
+"tyyppi": "Draiverit",
+"tagit": "Omnibus: Compliant",
+"v": [
+[
+"Lady / Grafiitti",
+89.0,
+89.0
+]
+]
+},
+{
+"k": "F",
+"a": "bio-cell-naisten-draiveri-oikeakatiselle",
+"nimi": "Bio Cell Naisten Draiveri (Oikeakätiselle)",
+"tyyppi": "Draiverit",
+"tagit": "Omnibus: Compliant",
+"v": [
+[
+"Lady / Grafiitti",
+139.0,
+179.0
+]
+]
+},
+{
+"k": "F",
+"a": "bio-cell-6-9-sw-oikeakatiselle",
+"nimi": "Bio Cell 6-9 + Sw (Oikeakätiselle)",
+"tyyppi": "Rautamailat",
+"tagit": "Omnibus: Compliant",
+"v": [
+[
+"Lady / Grafiitti | Aldila",
+229.0,
+229.0
+]
+]
+},
+{
+"k": "F",
+"a": "rossie-stroke-lab-putteri-oikeakatiselle",
+"nimi": "Rossie Stroke Lab Putteri (Oikeakätiselle)",
+"tyyppi": "Putterit",
+"tagit": "Omnibus: Compliant",
+"v": [
+[
+"Regular",
+139.0,
+179.0
+]
+]
+},
+{
+"k": "F",
+"a": "paradym-x-5-pw-oikeakatiselle",
+"nimi": "Paradym X 5-Pw (Oikeakätiselle)",
+"tyyppi": "Rautamailat",
+"tagit": "Omnibus: Compliant",
+"v": [
+[
+"Regular / Teräs",
+399.0,
+179.0
+]
+]
+},
+{
+"k": "F",
+"a": "anser-2d",
+"nimi": "Anser 2D",
+"tyyppi": "Putterit",
+"tagit": "Omnibus: Not on sale",
+"v": [
+[
+"34\" / Pistol",
+349.0,
+349.0
+]
+]
+},
+{
+"k": "F",
+"a": "wilson-staff-progressive-3-9-oikeakatiselle",
+"nimi": "Wilson Staff Progressive 3-9 (Oikeakätiselle)",
+"tyyppi": "Rautamailat",
+"tagit": "Omnibus: Compliant",
+"v": [
+[
+"Regular",
+99.0,
+119.0
+]
+]
+},
+{
+"k": "K",
+"a": "cobra-king-wedge",
+"nimi": "Cobra King Wedge",
+"tyyppi": "",
+"tagit": "wedget",
+"v": [
+[
+"Oikea / Dynamic Gold Spinner Wedge / 56/07w",
+99.0,
+190.0
+],
+[
+"Oikea / Dynamic Gold Spinner Wedge / 60/07t",
+99.0,
+190.0
+]
+]
+},
+{
+"k": "V",
+"a": "tarjous-scotty-cameron-newport-2-plus-33-putteri",
+"nimi": "*TARJOUS* Scotty Cameron Newport 2 plus 33\" putteri",
+"tyyppi": "Putterit",
+"tagit": "",
+"v": [
+[
+"Default Title",
+359.0,
+499.0
+]
+]
+},
+{
+"k": "V",
+"a": "tarjous-scotty-cameron-santa-fe-35-putteri",
+"nimi": "*TARJOUS* Scotty Cameron Santa Fe 35\" putteri",
+"tyyppi": "Putterit",
+"tagit": "",
+"v": [
+[
+"Default Title",
+359.0,
+499.0
+]
+]
+},
+{
+"k": "V",
+"a": "tarjous-scotty-cameron-santa-fe-33-putteri",
+"nimi": "*TARJOUS* Scotty Cameron Santa Fe 33\" putteri",
+"tyyppi": "Putterit",
+"tagit": "",
+"v": [
+[
+"Default Title",
+359.0,
+499.0
+]
+]
+},
+{
+"k": "V",
+"a": "tarjous-scotty-cameron-catalina-33-putteri",
+"nimi": "*TARJOUS* Scotty Cameron Catalina 33\" putteri",
+"tyyppi": "Putterit",
+"tagit": "",
+"v": [
+[
+"Default Title",
+359.0,
+499.0
+]
+]
+},
+{
+"k": "V",
+"a": "tarjous-scotty-cameron-newport-2-5-plus-35-putteri",
+"nimi": "*TARJOUS* Scotty Cameron Newport 2.5 plus 35\" putteri",
+"tyyppi": "Putterit",
+"tagit": "",
+"v": [
+[
+"Default Title",
+359.0,
+499.0
+]
+]
+},
+{
+"k": "V",
+"a": "tarjous-scotty-cameron-newport-2-plus-35-putteri",
+"nimi": "*TARJOUS* Scotty Cameron Newport 2 plus 35\" putteri",
+"tyyppi": "Putterit",
+"tagit": "",
+"v": [
+[
+"Default Title",
+359.0,
+499.0
+]
+]
+},
+{
+"k": "V",
+"a": "tarjous-scotty-cameron-newport-33-putteri",
+"nimi": "*TARJOUS* Scotty Cameron Newport 33\" putteri",
+"tyyppi": "Putterit",
+"tagit": "",
+"v": [
+[
+"Default Title",
+359.0,
+499.0
+]
+]
+},
+{
+"k": "V",
+"a": "taylormade-r7-quad-mini-driver-13-5-r",
+"nimi": "TaylorMade R7 Quad Mini Driver 13.5° R",
+"tyyppi": "Driverit",
+"tagit": "",
+"v": [
+[
+"Default Title",
+489.0,
+0.0
+]
+]
+},
+{
+"k": "V",
+"a": "taylormade-r7-quad-mini-driver-11-5-r",
+"nimi": "TaylorMade R7 Quad Mini Driver 15.5° R",
+"tyyppi": "Driverit",
+"tagit": "",
+"v": [
+[
+"Default Title",
+489.0,
+0.0
+]
+]
+},
+{
+"k": "V",
+"a": "taylormade-r7-quad-mini-driver-11-5-s",
+"nimi": "TaylorMade R7 Quad Mini Driver 15.5° S",
+"tyyppi": "Driverit",
+"tagit": "",
+"v": [
+[
+"Default Title",
+489.0,
+0.0
+]
+]
+},
+{
+"k": "V",
+"a": "scotty-cameron-fastback-oc-35-right-hand",
+"nimi": "Scotty Cameron Fastback OC 35\" right hand",
+"tyyppi": "Putterit",
+"tagit": "",
+"v": [
+[
+"Default Title",
+569.0,
+0.0
+]
+]
+},
+{
+"k": "V",
+"a": "studio-style-squareback-2",
+"nimi": "Scotty Cameron Studio Style Squareback 2",
+"tyyppi": "Putterit",
+"tagit": "",
+"v": [
+[
+"Default Title",
+499.0,
+0.0
+]
+]
+},
+{
+"k": "V",
+"a": "studio-style-newport-plus",
+"nimi": "Scotty Cameron Studio Style Newport Plus",
+"tyyppi": "Putterit",
+"tagit": "",
+"v": [
+[
+"Default Title",
+499.0,
+0.0
+]
+]
+},
+{
+"k": "V",
+"a": "studio-style-newport-2-5-plus",
+"nimi": "Scotty Cameron Studio Style Newport 2.5 Plus",
+"tyyppi": "Putterit",
+"tagit": "",
+"v": [
+[
+"Default Title",
+499.0,
+0.0
+]
+]
+},
+{
+"k": "V",
+"a": "studio-style-newport-2-plus",
+"nimi": "Scotty Cameron Studio Style Newport 2 Plus",
+"tyyppi": "Putterit",
+"tagit": "",
+"v": [
+[
+"Default Title",
+499.0,
+0.0
+]
+]
+},
+{
+"k": "V",
+"a": "studio-style-newport",
+"nimi": "Scotty Cameron Studio Style Newport",
+"tyyppi": "Putterit",
+"tagit": "",
+"v": [
+[
+"Default Title",
+499.0,
+0.0
+]
+]
+},
+{
+"k": "V",
+"a": "studio-style-fastback-1-5",
+"nimi": "Scotty Cameron Studio Style Fastback 1.5",
+"tyyppi": "Putterit",
+"tagit": "",
+"v": [
+[
+"Default Title",
+499.0,
+0.0
+]
+]
+},
+{
+"k": "V",
+"a": "studio-style-catalina",
+"nimi": "Scotty Cameron Studio Style Catalina",
+"tyyppi": "Putterit",
+"tagit": "",
+"v": [
+[
+"Default Title",
+499.0,
+0.0
+]
+]
+},
+{
+"k": "Y",
+"a": "https://birdieman.fi/tuote/odyssey-s2s-tri-hot-putteri/",
+"nimi": "Odyssey S2S Tri-Hot putteri",
+"tyyppi": "",
+"tagit": "Mailat Miehet Putterit",
+"v": [
+[
+"variable osto  Valitse vaihtoehdoista",
+599.0,
+599.0
+]
+]
+},
+{
+"k": "Y",
+"a": "https://birdieman.fi/tuote/callaway-2026-opus-sp-grafiitti-wedge/",
+"nimi": "Callaway 2026 OPUS SP grafiitti wedge",
+"tyyppi": "",
+"tagit": "Naiset Mailat Wedget",
+"v": [
+[
+"variable osto  Valitse vaihtoehdoista",
+179.0,
+199.0
+]
+]
+},
+{
+"k": "Y",
+"a": "https://birdieman.fi/tuote/garmin-approach-s12-golfkello/",
+"nimi": "Garmin Approach S12 golfkello",
+"tyyppi": "",
+"tagit": "Elektroniikka Tarvikkeet",
+"v": [
+[
+"simple osto Vain 1 varastossa Lisää ostoskoriin",
+139.0,
+210.0
+]
+]
+},
+{
 "k": "N",
 "a": "https://www.nordicagolf.com/cobra-king-wedge-3-pack",
 "nimi": "Cobra KING Wedge 3 Pack",

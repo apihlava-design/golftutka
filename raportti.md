@@ -1,6 +1,6 @@
 # Hintahaun raportti
 
-Aloitettu 2.1.2027 klo 00.28
+Aloitettu 2.1.2027 klo 03.12
 
 | Kauppa | Tarkistettu | Hinta muuttui | Loppunut | Taas varastossa |
 |---|---|---|---|---|
@@ -9,15 +9,20 @@ Aloitettu 2.1.2027 klo 00.28
 | Golfshop.de | 195 | 0 | 12 | 0 |
 | Golfproffa | 193 | 0 | 6 | 0 |
 | Golf Plus | 112 | 0 | 0 | 0 |
+| Golfin | 111 | 0 | 0 | 0 |
+| Gripster | 96 | 0 | 0 | 0 |
+| Vili Custom Golf | 129 | 0 | 0 | 0 |
+| Birdieman | 79 | 0 | 0 | 0 |
 | GolfLifeShop | 168 | 36 | 0 | 0 |
 | NordicaGolf | 415 | 1 | 1 | 0 |
-| Golf Center | 482 | 0 | 0 | 0 |
+| Golf Center | 482 | 0 | 1 | 0 |
 | Suomen Golftalo | 187 | 4 | 3 | 12 |
 | Golf Brothers | 260 | 0 | 10 | 0 |
 | Dormy | 195 | 0 | 0 | 0 |
 | all4golf | 459 | 0 | 0 | 0 |
 | Clubhouse Golf | 289 | 0 | 0 | 0 |
 | Golf-rea | ei haeta: kauppa estää automaattisen haun | | | |
+| Customclubs | ei haeta: kauppa estää automaattisen haun | | | |
 
 ## Sippula Pro Shop
 
@@ -99,6 +104,64 @@ Tarkistettu 193 hintaa.
 ## Golf Plus
 
 Tarkistettu 112 hintaa.
+
+## Golfin
+
+Tarkistettu 111 hintaa.
+
+### Ei vielä sivulla (8)
+
+- Anser 2D, 349 €
+- Bio Cell 6-9 + Sw (Oikeakätiselle), 229 €
+- Bio Cell Naisten Draiveri (Oikeakätiselle), 139 €
+- Burner SuperFast Naisten Draiveri (Oikeakätiselle), 89 €
+- Paradym X 5-Pw (Oikeakätiselle), 399 €
+- Rossie Stroke Lab Putteri (Oikeakätiselle), 139 €
+- Wilson Staff Progressive 3-9 (Oikeakätiselle), 99 €
+- XR Speed Draiveri (Oikeakätiselle), 139 €
+
+## Gripster
+
+Tarkistettu 96 hintaa.
+
+### Ei vielä sivulla (1)
+
+- Cobra King Wedge, 99 €
+
+## Vili Custom Golf
+
+Tarkistettu 129 hintaa.
+
+### Ei vielä sivulla (18)
+
+- *TARJOUS* Scotty Cameron Catalina 33" putteri, 359 €
+- *TARJOUS* Scotty Cameron Newport 2 plus 33" putteri, 359 €
+- *TARJOUS* Scotty Cameron Newport 2 plus 35" putteri, 359 €
+- *TARJOUS* Scotty Cameron Newport 2.5 plus 35" putteri, 359 €
+- *TARJOUS* Scotty Cameron Newport 33" putteri, 359 €
+- *TARJOUS* Scotty Cameron Santa Fe 33" putteri, 359 €
+- *TARJOUS* Scotty Cameron Santa Fe 35" putteri, 359 €
+- Scotty Cameron Fastback OC 35" right hand, 569 €
+- Scotty Cameron Studio Style Catalina, 499 €
+- Scotty Cameron Studio Style Fastback 1.5, 499 €
+- Scotty Cameron Studio Style Newport 2 Plus, 499 €
+- Scotty Cameron Studio Style Newport 2.5 Plus, 499 €
+- Scotty Cameron Studio Style Newport Plus, 499 €
+- Scotty Cameron Studio Style Newport, 499 €
+- Scotty Cameron Studio Style Squareback 2, 499 €
+- TaylorMade R7 Quad Mini Driver 13.5° R, 489 €
+- TaylorMade R7 Quad Mini Driver 15.5° R, 489 €
+- TaylorMade R7 Quad Mini Driver 15.5° S, 489 €
+
+## Birdieman
+
+Tarkistettu 79 hintaa.
+
+### Ei vielä sivulla (3)
+
+- Callaway 2026 OPUS SP grafiitti wedge, 179 €
+- Garmin Approach S12 golfkello, 139 €
+- Odyssey S2S Tri-Hot putteri, 599 €
 
 ## GolfLifeShop
 
@@ -238,6 +301,10 @@ Tarkistettu 415 hintaa.
 ## Golf Center
 
 Tarkistettu 482 hintaa.
+
+### Loppunut tai vain jälkitoimituksena (1)
+
+- Spider Tour Torched True Path Small Slant (pu), 379 €
 
 ## Suomen Golftalo
 
