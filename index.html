@@ -130,6 +130,8 @@ input[type=range]{width:100%;height:44px;accent-color:light-dark(#0e4a33,#8fd6ae
 .card header svg{width:58px;height:48px;flex:none;color:light-dark(#0e4a33,#9fd8b8)}
 .card h3{font-size:19px;font-stretch:104%}
 .meta{font-size:14px;color:var(--mut);margin:3px 0 0}
+.off li.hv{border:2px solid var(--turf);border-radius:14px;padding:10px 12px;margin:8px -8px}.off li.hv+li{border-top:0}
+.lx{display:flex;flex-wrap:wrap;gap:0 20px;margin:8px 0 0}.lx a{display:inline-flex;align-items:center;min-height:44px;color:var(--link);font-weight:600;font-size:15px;text-underline-offset:3px}
 .off li[hidden]{display:none}.lk{width:100%;min-height:44px;margin:4px 0 0;border:0;border-radius:12px;background:color-mix(in srgb,var(--turf) 9%,var(--bg));color:var(--link);font-weight:650;font-size:15px}
 .kl{margin:2px 0 0;font-size:15px;font-weight:650}.kl a{display:inline-block;padding:8px 0;color:var(--link);text-underline-offset:3px}
 .off{list-style:none;margin:0;padding:0}
@@ -191,7 +193,7 @@ footer h2{font-size:18px;margin-bottom:6px}.some{grid-column:1/-1}.some b{color:
 #kori summary{min-height:44px;display:flex;align-items:center;font-weight:650;color:var(--link);cursor:pointer}
 </style>
 <button id="korib" hidden><span>Ostoslista</span><b id="korin" data-nt></b></button>
-<dialog id="ohje" aria-labelledby="ohjeh"><div class="dh"><h2 id="ohjeh">Näin käytät Golftutkaa</h2><button class="btn" id="ohjex">Sulje</button></div><video id="ohjev" controls playsinline preload="none" poster="mailat/ohje.webp" src="mailat/ohje.mp4"></video><p class="hint" id="ohjen">Kesto 30 sekuntia. Videon hinnat ovat esimerkkejä 2.1.2027.</p></dialog>
+<dialog id="ohje" aria-labelledby="ohjeh"><div class="dh"><h2 id="ohjeh">Näin käytät Golftutkaa</h2><button class="btn" id="ohjex">Sulje</button></div><video id="ohjev" controls playsinline preload="none" poster="mailat/ohje.webp" src="mailat/ohje.mp4"></video><p class="hint" id="ohjen">Kesto noin 30 sekuntia. Videon hinnat ovat esimerkkejä 2.1.2027.</p></dialog>
 <dialog id="kori" aria-labelledby="korih"><div class="dh"><h2 id="korih">Ostoslista</h2><button class="btn" id="korix">Sulje</button></div><p class="hint">Lista on vain vertailua varten. Ostokset teet kauppojen omilla sivuilla.</p><ul id="koril"></ul><div id="korio"></div></dialog>
 <style>
 .fbl{margin-top:12px;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #fff;background:none;color:#fff;font-weight:650;font-size:15px}
@@ -7968,6 +7970,485 @@ const ship=o=>{const k=frt(o);return k==null?'Toimituskulut: tarkista kassalta':
 const price=o=>`${o.o>o.p?`<s>${eur(o.o)}</s>`:''}${eur(o.p)}<small class="sh">${ship(o)}</small><small class="sh">Tarkistettu ${chk(o.s,o.g)}</small>`;
 // Kauppojen määrä kortissa: näkyvät kaupat ja kaikki kaupat, joista mallin saa nyt (alue ja suodattimet voivat piilottaa osan)
 const kpl=(m,o)=>{const n=new Set(o.map(x=>x.s)).size,k=new Set(m.offs.filter(x=>!x.v||x.v.length).map(x=>x.s)).size;return n<k?`Näkyvissä ${n} / ${k} kauppaa`:n==1?'1 kauppa':n+' kauppaa'};
+// Valmistajien omat tuotesivut (tarkistettu 2.1.2027): @palvelin, sitten malli|polku; * = mallistosivu, ei yksittäinen tuote
+const VML=new Map();{let h='';for(const l of `@https://eu.callawaygolf.com/
+dr|C|Paradym Ai Smoke Max|2024||en/ie/callaway-golf-outlet/outlet-golf-clubs/drivers/drivers-2024-paradym-ai-smoke-max.html
+dr|C|Elyte Triple Diamond|2025||en/ie/golf-clubs/drivers/drivers-2025-elyte-td.html
+dr|C|Quantum Max|2026||en/ie/golf-clubs/drivers/drivers-2026-quantum-max.html
+dr|C|Quantum Max D|2026||en/ie/golf-clubs/drivers/drivers-2026-quantum-max-d.html
+dr|C|Quantum Triple Diamond|2026||en/ie/golf-clubs/drivers/drivers-2026-quantum-triple-diamond.html
+dr|C|Quantum Triple Diamond Max|2026||en/ie/golf-clubs/drivers/drivers-2026-quantum-triple-diamond-max.html
+dr|C|Quantum Mini Driver|2026||en/ie/golf-clubs/drivers/drivers-2026-quantum-mini.html
+dr|C|Quantum Max Women's|2026|w|en/ie/golf-clubs/drivers/drivers-2026-quantum-max-womens.html
+dr|C|Quantum Max D Women's|2026|w|en/ie/golf-clubs/drivers/drivers-2026-quantum-max-d-womens.html
+dr|C|Elyte|2025||en/ie/golf-clubs/drivers/drivers-2025-elyte.html
+dr|C|Reva Rise Women's||w|en/ie/callaway-golf/golf-clubs/womens-clubs/drivers/drivers-2025-reva-rise-womens.html
+dr|C|Quantum Max Fast|2026||en/ie/golf-clubs/drivers/drivers-2026-quantum-max-fast.html
+fw|C|Paradym Ai Smoke Max|2024||en/ie/callaway-golf-outlet/outlet-golf-clubs/fairway-woods/fwoods-2024-paradym-ai-smoke-max.html
+fw|C|Elyte|2025||en/ie/golf-clubs/fairway-woods/fwoods-2025-elyte.html
+fw|C|Elyte Ti|2025||en/ie/golf-clubs/fairway-woods/fwoods-2025-elyte-ti.html
+fw|C|Quantum Max|2026||en/ie/golf-clubs/fairway-woods/fwoods-2026-quantum-max.html
+fw|C|Quantum Max D|2026||en/ie/golf-clubs/fairway-woods/fwoods-2026-quantum-max-d.html
+fw|C|Quantum Ti|2026||en/ie/golf-clubs/fairway-woods/fwoods-2026-quantum-ti.html
+fw|C|Quantum Triple Diamond|2026||en/ie/golf-clubs/fairway-woods/fwoods-2026-quantum-triple-diamond.html
+fw|C|Quantum Mini Spinner|2026||en/ie/golf-clubs/fairway-woods/fwoods-2026-quantum-mini-spinner.html
+fw|C|Quantum Max Women's|2026|w|en/ie/golf-clubs/fairway-woods/fwoods-2026-quantum-max-womens.html
+fw|C|Quantum Max D Women's|2026|w|en/ie/golf-clubs/fairway-woods/fwoods-2026-quantum-max-d-womens.html
+fw|C|Quantum Mini Spinner Women's|2026|w|en/ie/golf-clubs/fairway-woods/fwoods-2026-quantum-mini-spinner-womens.html
+fw|C|Elyte Triple Diamond|2025||en/ie/golf-clubs/fairway-woods/fwoods-2025-elyte-td.html
+fw|C|Elyte X Women's|2025|w|en/ie/callaway-golf/golf-clubs/womens-clubs/fairway-woods/fwoods-2025-elyte-x-womens.html
+fw|C|Big Bertha|2023||en/ie/callaway-golf-outlet/outlet-golf-clubs/fairway-woods/fwoods-2023-big-bertha.html
+fw|C|Big Bertha Reva Women's|2023|w|en/ie/callaway-golf-outlet/outlet-golf-clubs/fairway-woods/fwoods-2023-big-bertha-reva-womens.html
+fw|C|Quantum Max Fast|2026||en/ie/golf-clubs/fairway-woods/fwoods-2026-quantum-max-fast.html
+fw|C|Reva Rise Women's||w|en/ie/callaway-golf/golf-clubs/womens-clubs/fairway-woods/fwoods-2025-reva-rise-womens.html
+hy|C|Paradym Ai Smoke|2024||en/ie/callaway-golf-outlet/outlet-golf-clubs/hybrids/hybrids-2024-paradym-ai-smoke.html
+hy|C|Paradym Ai Smoke Max Fast Women's|2024|w|en/ie/callaway-golf-outlet/outlet-golf-clubs/hybrids/hybrids-2024-paradym-ai-smoke-max-fast-womens.html
+hy|C|Elyte|2025||en/ie/golf-clubs/hybrids/hybrids-2025-elyte.html
+hy|C|Reva Rise Women's|2025|w|en/ie/callaway-golf/golf-clubs/womens-clubs/hybrids/hybrids-2025-reva-rise-womens.html
+hy|C|Quantum Max|2026||en/ie/golf-clubs/hybrids/hybrids-2026-quantum-max.html
+hy|C|Quantum Max OS|2026||en/ie/golf-clubs/hybrids/hybrids-2026-quantum-max-os.html
+hy|C|Quantum Max OS Women's|2026|w|en/ie/golf-clubs/hybrids/hybrids-2026-quantum-max-os-womens.html
+hy|C|Rogue ST Max|2022||en/ie/callaway-golf-outlet/outlet-golf-clubs/hybrids/hybrids-2022-rogue-st-max.html
+hy|C|Quantum Max Fast|2026||en/ie/golf-clubs/hybrids/hybrids-2026-quantum-max-fast.html
+hy|C|Big Bertha Reva Women's|2023|w|en/ie/callaway-golf-outlet/outlet-golf-clubs/hybrids/hybrids-2023-big-bertha-reva-womens.html
+ir|C|Paradym Ai Smoke|2024||en/ie/callaway-golf-outlet/outlet-golf-clubs/irons%2Fcombo-sets/irons-2024-paradym-ai-smoke.html
+ir|C|Paradym Ai Smoke Max Fast|2024||en/ie/callaway-golf-outlet/outlet-golf-clubs/irons%2Fcombo-sets/irons-2024-paradym-ai-smoke-max-fast.html
+ir|C|Elyte HL Women's|2025|w|en/ie/golf-clubs/iron-sets/irons-2025-elyte-hl-womens.html
+ir|C|X Forged Max|2025||en/ie/golf-clubs/iron-sets/irons-2025-x-forged-max.html
+ir|C|Quantum Max|2026||en/ie/golf-clubs/iron-sets/irons-2026-quantum-max.html
+ir|C|Quantum Max OS|2026||en/ie/golf-clubs/iron-sets/irons-2026-quantum-max-os.html
+ir|C|Elyte X|2025||en/ie/golf-clubs/iron-sets/irons-2025-elyte-x.html
+ir|C|Elyte|2025||en/ie/golf-clubs/iron-sets/irons-2025-elyte.html
+ir|C|X Forged|||en/ie/callaway-golf/exclusives/exclusive-clubs/irons-2025-x-forged.html
+ir|C|Quantum Max (grafiitti)|2026||en/ie/golf-clubs/iron-sets/irons-2026-quantum-max.html
+ir|C|Quantum Max OS (grafiitti)|2026||en/ie/golf-clubs/iron-sets/irons-2026-quantum-max-os.html
+ir|C|Reva Rise Women's|2025|w|en/ie/callaway-golf/golf-clubs/womens-clubs/irons%2Fcombo-sets/irons-2025-reva-rise-womens.html
+ir|C|Paradym Ai Smoke Max Fast Women's|2024|w|en/ie/callaway-golf-outlet/outlet-golf-clubs/irons%2Fcombo-sets/irons-2024-paradym-ai-smoke-max-fast-womens.html
+ir|C|Paradym|2023||en/ie/callaway-golf-outlet/outlet-golf-clubs/irons%2Fcombo-sets/irons-2023-paradym.html
+ir|C|Quantum Max OS Women's|2026|w|en/ie/golf-clubs/iron-sets/irons-2026-quantum-max-os-womens.html
+we|C|CB12|2025||en/ie/golf-clubs/wedges/wedges-2025-cb12.html
+we|C|Opus SP Chrome|2025||en/ie/golf-clubs/wedges/wedges-2025-opus-sp-chrome.html
+we|C|Opus SP Black|2025||en/ie/golf-clubs/wedges/wedges-2025-opus-sp-black.html
+we|C|Opus SP Chrome Women's|2025|w|en/ie/golf-clubs/wedges/wedges-2025-opus-sp-chrome-womens.html
+we|C|CB12 Women's|2025|w|en/ie/golf-clubs/wedges/wedges-2025-cb12-womens.html
+we|C|Opus Platinum Blue|||en/ie/golf-clubs/wedges/wedges-2024-opus-platinum-blue.html
+we|C|Opus SP Chrome (grafiitti)|2025||en/ie/golf-clubs/wedges/wedges-2025-opus-sp-chrome.html
+we|C|Opus SP Black (grafiitti)|2025||en/ie/golf-clubs/wedges/wedges-2025-opus-sp-black.html
+we|C|CB12 (grafiitti)|2025||en/ie/golf-clubs/wedges/wedges-2025-cb12.html
+pu|C|Odyssey Ai-Dual Jailbird Mini DB|2025||en/ie/odyssey/odyssey-putters/ai-dual/putters-2026-ai-dual-jailbird-mini-db.html
+pu|C|Odyssey Ai-Dual Jailbird Mini ½-Ball DB|2025||en/ie/odyssey/odyssey-putters/ai-dual/putters-2026-ai-dual-jailbird-mini-1-2-ball-db.html
+pu|C|Odyssey Ai-One Milled Seven T DB|2024||en/ie/callaway-golf-outlet/outlet-golf-clubs/putters/putters-2024-ai-one-milled-seven-t-db.html
+pu|C|Odyssey Ai-One Milled Two T CH|2024||en/ie/callaway-golf-outlet/outlet-golf-clubs/putters/putters-2024-ai-one-milled-two-t-ch.html
+pu|C|Odyssey Damascus Milled Two CH|||en/ie/odyssey/odyssey-putters/damascus/putters-2026-damascus-milled-two-ch.html
+pu|C|Odyssey DFX One CH|||en/ie/odyssey/odyssey-putters/dfx-putters/putters-2025-dfx-one-ch.html
+pu|C|Odyssey DFX One Wide CH|||en/ie/odyssey/odyssey-putters/dfx-putters/putters-2025-dfx-one-wide-ch.html
+pu|C|Odyssey DFX V-Line Fang DB|||en/ie/odyssey/odyssey-putters/dfx-putters/putters-2025-dfx-v-line-fang-db.html
+pu|C|Odyssey DFX 2-Ball Blade CH|||en/ie/odyssey/odyssey-putters/dfx-putters/putters-2025-dfx-2-ball-blade-ch.html
+pu|C|Odyssey DFX Ten Slant|||en/ie/odyssey/odyssey-putters/dfx-putters/putters-2025-dfx-ten-slant.html
+pu|C|Odyssey Damascus Milled Seven CH|||en/ie/odyssey/odyssey-putters/damascus/putters-2026-damascus-milled-seven-ch.html
+pu|C|Odyssey Ai-One Milled Jailbird Mini T DB|||en/ie/callaway-golf-outlet/outlet-golf-clubs/putters/putters-2025-ai-one-milled-jailbird-mini-t-db.html
+pu|C|Odyssey Ai-One Milled 2-Ball T DB|||en/ie/callaway-golf-outlet/outlet-golf-clubs/putters/putters-2025-ai-one-milled-2-ball-t-db.html
+pu|C|Odyssey Ai-One Milled One Wide T CH|||en/ie/callaway-golf-outlet/outlet-golf-clubs/putters/putters-2025-ai-one-milled-one-wide-t-ch.html
+pu|C|Odyssey Ai-One Milled Rossie V T DB|||en/ie/callaway-golf-outlet/outlet-golf-clubs/putters/putters-2025-ai-one-milled-rossie-v-t-db.html
+pu|C|Odyssey Ai-One Milled One T CH|||en/ie/callaway-golf-outlet/outlet-golf-clubs/putters/putters-2024-ai-one-milled-one-t-ch.html
+pu|C|Odyssey Ai-One Milled Six T DB|||en/ie/callaway-golf-outlet/outlet-golf-clubs/putters/putters-2024-ai-one-milled-six-t-db.html
+pu|C|Odyssey Damascus Milled Seven DB|||en/ie/odyssey/odyssey-putters/damascus/putters-2026-damascus-milled-seven-db.html
+pa|C|Chrome Soft|||en/ie/callaway-golf/balls/chrome-soft/balls-2026-chrome-soft.html
+pa|C|Chrome Tour|||en/ie/callaway-golf/balls/chrome-tour/balls-2026-chrome-tour.html
+pa|C|Chrome Tour Triple Diamond|||en/ie/callaway-golf/balls/chrome-tour-triple-diamond/balls-2026-chrome-tour-td.html
+pa|C|Supersoft|||en/ie/callaway-golf/balls/supersoft/balls-2025-supersoft.html
+pa|C|Chrome Tour X|||en/ie/callaway-golf/balls/chrome-tour-x/balls-2026-chrome-tour-x.html
+pa|C|Warbird|||en/ie/callaway-golf/balls/warbird/balls-2025-warbird.html
+pa|C|Reva|||en/ie/callaway-golf/balls/reva/balls-2025-reva.html
+@https://eu.ping.com/
+dr|P|G430 Max|2023||en-gb/golf-clubs/drivers/g430-max-driver
+dr|P|G430 Max 10K|2024||en-gb/golf-clubs/drivers/g430-max-10k-driver
+dr|P|G440 Max|2025||en-gb/golf-clubs/drivers/g440-max-driver
+dr|P|G440 SFT|2025||en-gb/golf-clubs/drivers/g440-sft-driver
+dr|P|G440 LST|2025||en-gb/golf-clubs/drivers/g440-lst-driver
+dr|P|G440 HL Max|2025||en-gb/golf-clubs/drivers/g440-max-hl-driver
+dr|P|G440 HL SFT|2025||en-gb/golf-clubs/drivers/g440-sft-hl-driver
+dr|P|G440 K|2026||en-gb/golf-clubs/drivers/g440-k-driver
+dr|P|G440 K HL|2026||en-gb/golf-clubs/drivers/g440-k-hl-driver
+dr|P|G Le3 Women's|2023|w|en-gb/golf-clubs/drivers/g-le3-driver
+dr|P|G Le4 Women's|2026|w|en-gb/golf-clubs/drivers/g-le4-driver
+dr|P|G430 LST|2023||en-gb/golf-clubs/drivers/g430-lst-driver
+dr|P|G430 SFT|2023||en-gb/golf-clubs/drivers/g430-sft-driver
+fw|P|G430 Max|2023||en-gb/golf-clubs/fairways/g430-max-fairway
+fw|P|G440 Max|2025||en-gb/golf-clubs/fairways/g440-max-fairway
+fw|P|G440 SFT|2025||en-gb/golf-clubs/fairways/g440-sft-fairway
+fw|P|G440 LST|2025||en-gb/golf-clubs/fairways/g440-lst-fairway
+fw|P|G Le4 Women's|2026|w|en-gb/golf-clubs/fairways/g-le4-fairway
+fw|P|G Le3 Women's|2023|w|en-gb/golf-clubs/fairways/g-le3-fairway
+fw|P|G430 SFT|2023||en-gb/golf-clubs/fairways/g430-sft-fairway
+fw|P|G440 HL SFT|2025||en-gb/golf-clubs/fairways/g440-sft-hl-fairway
+hy|P|G430|2023||en-gb/golf-clubs/hybrids/g430-hybrid
+hy|P|G440|2025||en-gb/golf-clubs/hybrids/g440-hybrid
+hy|P|G440 HL|2025||en-gb/golf-clubs/hybrids/g440-hl-hybrid
+di|P|iDi|2025||en-gb/golf-clubs/driving-irons/idi-driving-iron
+ir|P|G430|2023||en-gb/golf-clubs/irons/g430-iron
+ir|P|i240|2024||en-gb/golf-clubs/irons/i240-iron
+ir|P|G440|2025||en-gb/golf-clubs/irons/g440-iron
+ir|P|G740 (grafiitti)|2026||en-gb/golf-clubs/irons/g740-iron
+ir|P|Blueprint S|2024||en-gb/golf-clubs/irons/blueprint-s-iron
+ir|P|G430 (grafiitti)|2023||en-gb/golf-clubs/irons/g430-iron
+ir|P|G Le4 Women's|2026|w|en-gb/golf-clubs/irons/g-le4-iron
+ir|P|G730 (grafiitti)|2023||en-gb/golf-clubs/irons/g730-iron
+ir|P|i230|2022||en-gb/golf-clubs/irons/i230-iron
+ir|P|i540|2026||en-gb/golf-clubs/irons/i540-iron
+ir|P|G740|2026||en-gb/golf-clubs/irons/g740-iron
+ir|P|G440 HL|2025||en-gb/golf-clubs/irons/g440-hl-iron
+ir|P|Blueprint T|||en-gb/golf-clubs/irons/blueprint-t-iron
+we|P|S159 Chrome|2024||en-gb/golf-clubs/wedges/s159-wedge
+we|P|BunkR (grafiitti)|2025||en-gb/golf-clubs/wedges/bunkr-wedge
+we|P|S259 Chrome|2026||en-gb/golf-clubs/wedges/s259-wedge
+we|P|S259 Midnight|2026||en-gb/golf-clubs/wedges/s259-wedge
+we|P|S159 Midnight|2024||en-gb/golf-clubs/wedges/s159-wedge
+we|P|ChipR|||en-gb/golf-clubs/wedges/chipr-wedge
+we|P|BunkR|2025||en-gb/golf-clubs/wedges/bunkr-wedge
+pu|P|G Le4 Anser 2D Women's|2026|w|en-gb/golf-clubs/putters/g-le4-anser-2d-putter
+pu|P|PLD Milled Anser 30|2024||en-gb/golf-clubs/putters/pld-milled-anser-30-putter
+pu|P|Scottsdale TEC Ketsch Onset|2025||en-gb/golf-clubs/putters/scottsdale-tec-ketsch-onset-putter
+pu|P|Scottsdale TEC Hayden|2025||en-gb/golf-clubs/putters/scottsdale-tec-hayden-putter
+pu|P|Scottsdale TEC Ally Blue Onset|2025||en-gb/golf-clubs/putters/scottsdale-tec-ally-blue-onset-putter
+pu|P|Scottsdale Anser 2D|2026||en-gb/golf-clubs/putters/scottsdale-anser-2d-putter
+pu|P|G Le4 Oslo Women's|2026|w|en-gb/golf-clubs/putters/g-le4-oslo-putter
+pu|P|G Le4 Louise Women's|2026|w|en-gb/golf-clubs/putters/g-le4-louise-putter
+pu|P|Scottsdale TEC Ally Blue H|||en-gb/golf-clubs/putters/scottsdale-tec-ally-blue-h-putter
+pu|P|Scottsdale TEC Ketsch 4|||en-gb/golf-clubs/putters/scottsdale-tec-ketsch-4-putter
+pu|P|Scottsdale Prime Tyne 4|||en-gb/golf-clubs/putters/scottsdale-prime-tyne-4-putter
+pu|P|Scottsdale Craz-E|||en-gb/golf-clubs/putters/scottsdale-craz-e-putter
+pu|P|Scottsdale Anser|||en-gb/golf-clubs/putters/scottsdale-anser-putter
+pu|P|G Le3 Anser Women's|2023|w|en-gb/golf-clubs/putters/g-le3-anser-putter
+pu|P|G Le3 Louise Women's|2023|w|en-gb/golf-clubs/putters/g-le3-louise-putter
+pu|P|Scottsdale Oslo 3|||en-gb/golf-clubs/putters/scottsdale-oslo-3-putter
+pu|P|Scottsdale Anser 4|||en-gb/golf-clubs/putters/scottsdale-anser-4-putter
+pu|P|Scottsdale B63|||en-gb/golf-clubs/putters/scottsdale-b63-putter
+pu|P|Scottsdale Craz-E CB|||en-gb/golf-clubs/putters/scottsdale-craz-e-cb-putter
+pu|P|Scottsdale DS72|||en-gb/golf-clubs/putters/scottsdale-ds72-putter
+pu|P|Scottsdale Prime Tyne C|||en-gb/golf-clubs/putters/scottsdale-prime-tyne-c-putter
+pu|P|Scottsdale TEC Ally Blue Onset CB|||en-gb/golf-clubs/putters/scottsdale-tec-ally-blue-onset-cb-putter
+pu|P|Scottsdale TEC Ally Blue H CB|||en-gb/golf-clubs/putters/scottsdale-tec-ally-blue-h-cb-putter
+pu|P|2023 Kushin 4|||en-gb/golf-clubs/putters/2024-2023-kushin-4-putter
+@https://www.cobragolf.com/
+dr|O|Darkspeed LS|2024||products/darkspeed-ls-driver
+dr|O|Darkspeed X|2024||products/darkspeed-x-driver
+dr|O|King Tec Mini Driver|2025||en-eu/products/king-tec-mini-driver
+dr|O|Baffler|2026||en-eu/products/baffler-driver
+dr|O|Baffler Women's|2026|w|en-eu/products/womens-baffler-driver
+dr|O|OPTM X|2026||en-eu/products/optm-x-driver
+dr|O|OPTM Max-K|2026||en-eu/products/optm-max-k-driver
+dr|O|OPTM Max-D|2026||en-eu/products/optm-max-d-driver
+dr|O|OPTM LS|2026||en-eu/products/optm-ls-driver
+dr|O|OPTM Max-K Women's|2026|w|en-eu/products/womens-optm-max-k-driver
+dr|O|OPTM Max-D Women's|2026|w|en-eu/products/womens-optm-max-d-driver
+dr|O|DS-Adapt LS|2025||products/ds-adapt-ls-driver
+dr|O|DS-Adapt X|2025||products/ds-adapt-x-driver
+dr|O|DS-Adapt Max-K|2025||products/ds-adapt-max-k-driver
+dr|O|DS-Adapt Max-D|2025||products/ds-adapt-max-d-driver
+fw|O|Darkspeed X|2024||products/darkspeed-x-fairway
+fw|O|Darkspeed LS|2024||products/darkspeed-ls-fairway
+fw|O|Darkspeed Max Women's|2024|w|products/womens-darkspeed-max-fairway
+fw|O|Baffler|2026||en-eu/products/baffler-fairway
+fw|O|Baffler Women's|2026|w|en-eu/products/womens-baffler-fairway
+fw|O|OPTM Max|2026||en-eu/products/optm-max-fairway
+fw|O|OPTM X|2026||en-eu/products/optm-x-fairway
+fw|O|OPTM Max Women's|2026|w|en-eu/products/womens-optm-max-fairway
+fw|O|DS-Adapt X|2025||products/ds-adapt-x-fairway
+fw|O|DS-Adapt LS|2025||products/ds-adapt-ls-fairway
+fw|O|Darkspeed Max|2024||products/darkspeed-max-fairway
+fw|O|DS-Adapt Max Women's|2025|w|products/womens-ds-adapt-max-fairway
+hy|O|Darkspeed Women's|2024|w|products/womens-darkspeed-hybrid
+hy|O|DS-Adapt|2025||products/ds-adapt-hybrid
+hy|O|DS-Adapt Women's|2025|w|products/womens-ds-adapt-hybrid
+hy|O|King Tec|2025||en-eu/products/king-tec-hybrid-2025
+hy|O|Baffler|2026||products/baffler-hybrid
+hy|O|Baffler Women's|2026|w|en-eu/products/womens-baffler-hybrid
+hy|O|OPTM|2026||en-eu/products/optm-hybrid
+hy|O|OPTM Women's|2026|w|en-eu/products/womens-optm-hybrid
+ir|O|King Tour Black|2025||en-eu/products/king-tour-black-irons-2024
+ir|O|3DP MB|2025||en-eu/products/cobra-3dp-mb-irons
+ir|O|King|2026||en-eu/products/king-irons
+ir|O|King Max|2026||en-eu/products/king-max-irons
+ir|O|King Max Women's|2026|w|en-eu/products/womens-king-max-irons
+ir|O|3DP X|2025||en-eu/products/cobra-3dp-x-irons
+we|O|King Raw|2025||en-eu/products/king-raw-wedge-2025
+we|O|King Black|2025||en-eu/products/king-black-wedge-2025
+we|O|King-X|2025||en-eu/products/king-x-wedge-2025
+pu|O|3DP Tour Agera|2026||en-eu/products/3dp-tour-agera-putter
+pu|O|MIM Stingray|2026||en-eu/products/mim-stingray-putter
+pu|O|3DP Tour Agera RS|2026||en-eu/products/3dp-tour-agera-rs-putter
+pu|O|MIM Widesport|2026||products/mim-widesport-putter
+pu|O|MIM Sport 60|2026||en-eu/products/mim-sport-60-putter
+pu|O|MIM Camino|2026||en-eu/products/mim-camino-putter
+pu|O|3DP Tour Supernova|||en-eu/products/3dp-tour-supernova-putter
+pu|O|3DP Tour Agera RS 30|2026||en-eu/products/3dp-tour-agera-rs-30-putter
+pu|O|MIM Nova-30|2026||en-eu/products/mim-nova-30-putter
+pu|O|Vintage Widesport|||products/vintage-widesport-putter
+pu|O|3DP Tour Grandsport 35|||en-eu/products/3dp-tour-grandsport-35-putter
+pu|O|3DP Tour Supernova 30|||en-eu/products/3dp-tour-supernova-30-putter
+@https://mizunogolf.com/
+dr|M|JPX One|2026||golf-clubs/jpx-one-series/jpx-one-driver/
+fw|M|JPX One|2026||golf-clubs/jpx-one-series/jpx-one-fairway/
+hy|M|JPX925 Fli-Hi|2024||golf-clubs/jpx925-series/jpx925-fli-hi/
+hy|M|JPX One|2026||golf-clubs/jpx-one-series/jpx-one-hybrid/
+ir|M|JPX 925 Hot Metal|2024||golf-clubs/jpx925-series/jpx925-hot-metals/
+ir|M|JPX 925 Hot Metal HL|2024||golf-clubs/jpx925-series/jpx925-hot-metals/
+ir|M|JPX 925 Forged|2024||golf-clubs/jpx925-series/jpx925-forged/
+ir|M|JPX 925 Forged Black|2025||golf-clubs/jpx925-series/jpx925-forged/
+ir|M|Pro S-3|2025||golf-clubs/mp-series/mizuno-pro-s3/
+ir|M|Pro M-15|2025||golf-clubs/mp-series/mizuno-pro-m15/
+ir|M|Pro S-4|2026||golf-clubs/mp-series/mizuno-pro-s4/
+ir|M|Pro M-13|2025||golf-clubs/mp-series/mizuno-pro-m13/
+ir|M|Pro S-1|2025||golf-clubs/mp-series/mizuno-pro-s1/
+ir|M|JPX 925 Hot Metal Black|2025||golf-clubs/jpx925-series/jpx925-hot-metals/
+ir|M|JPX 925 Hot Metal Pro|2024||golf-clubs/jpx925-series/jpx925-hot-metals/
+we|M|Pro T-1 White Satin|2024||golf-clubs/mp-series/mizuno-pro-t1/
+we|M|Pro T-1 Black|2024||golf-clubs/mp-series/mizuno-pro-t1/
+we|M|Pro T-3 White Satin|2024||golf-clubs/mp-series/mizuno-pro-t3/
+we|M|Pro T-3 Black|2024||golf-clubs/mp-series/mizuno-pro-t3/
+we|M|Pro T-1 Blue|||golf-clubs/mp-series/mizuno-pro-t1/
+we|M|Pro T-1|||golf-clubs/mp-series/mizuno-pro-t1/
+pa|M|RB 566|||us/balls/rb-566/
+pa|M|Pro X|||us/balls/mizuno-pro-s-x/
+pa|M|RB Max|||us/balls/rb-max/
+pa|M|Pro S|||us/balls/mizuno-pro-s-x/
+@https://us.dunlopsports.com/
+dr|S|ZXi|2025||srixon/clubs/drivers/zxi-rkt-driver/zxi-driver/MZXIDRV.html
+dr|S|ZXi Max|2025||srixon/clubs/drivers/zxi-rkt-max-driver/zxi-max-driver/MZXIMAXDRV.html
+dr|S|ZXi RKT|2026||srixon/clubs/drivers/zxi-rkt-driver/zxi-rkt-driver/MZXIRKTDRV.html
+dr|S|ZXi RKT Max|2026||srixon/clubs/drivers/zxi-rkt-max-driver/zxi-rkt-max-driver/MZXIRKTMAXDRV.html
+dr|S|ZXi RKT LS|2026||srixon/clubs/drivers/zxi-rkt-ls-driver/zxi-rkt-ls-driver/MZXIRKTLSDRV.html
+dr|S|ZXi RKT Max Women's|2026|w|srixon/clubs/drivers/womens-zxi-rkt-max-driver/womens-zxi-rkt-max-driver/MWZXIRKTMAXDRV.html
+dr|S|ZXi LS|2025||srixon/clubs/drivers/zxi-rkt-ls-driver/zxi-ls-driver/MZXILSDRV.html
+fw|S|ZXi|2025||srixon/clubs/fairway-woods/zxi-fairway-woods/MZXIFWY.html
+fw|S|ZXi RKT|2026||srixon/clubs/fairway-woods/zxi-rkt-fairway/zxi-rkt-fairway-woods/MZXIRKTFWY.html
+hy|S|ZXi|2025||srixon/clubs/hybrids/zxi-rkt-hybrid/zxi-hybrid/MZXIHYB.html
+hy|S|ZXi RKT|2026||srixon/clubs/hybrids/zxi-rkt-hybrid/zxi-rkt-hybrids/MZXIRKTHYB.html
+di|S|ZXiU|2025||srixon/clubs/irons/zxiu-utility-irons/zxiu-utility-irons-2025/MZXIUTY.html
+di|S|ZXiU (2027)|2026||srixon/clubs/irons/zxiu-utility-irons/zxiu-utility-irons/MZXIUIRN27.html
+ir|S|ZXiR|2026||srixon/clubs/irons/zxir-irons/zxir-irons/MZXIRIRN.html
+ir|S|ZXiR HL|2026||srixon/clubs/irons/zxir-hl-irons/zxir-hl-irons/MZXIRHLIRN.html
+ir|S|ZXi5 (2026)|2026||srixon/clubs/irons/zxi5-irons/zxi5-irons/MZXI5IRN27.html
+ir|S|ZXi5+ (2026)|2026||srixon/clubs/irons/zxi5%2B-irons/zxi5%2B-irons/MZXI5PLUSIRN27.html
+ir|S|ZXi7 (2026)|2026||srixon/clubs/irons/zxi7-irons/zxi7-irons/MZXI7IRN27.html
+ir|S|ZXi4|2025||srixon/clubs/irons/zxi4-irons/zxi4-irons-2025/MZXI4IRN.html
+ir|S|ZXiR HL Women's|2026|w|srixon/clubs/irons/womens-zxir-hl-irons/womens-zxir-hl-irons/MWZXIRHLIRN.html
+ir|S|ZXi5|2025||srixon/clubs/irons/zxi5-irons/zxi5-irons-2025/MZXI5IRN.html
+we|V|RTZ Tour Satin|2025||cleveland-golf/clubs/wedges/rtz/rtz-tour-satin-wedge/MRTZTS.html
+we|V|RTZ 2 Tour Satin|2026||cleveland-golf/clubs/wedges/rtz-2/rtz-2-tour-satin-wedge/MRTZ2TS.html
+we|V|RTZ 2 Tour Rack Raw|2026||cleveland-golf/clubs/wedges/rtz-2/rtz-2-tour-rack-wedge/MRTZ2TR.html
+we|V|RTZ Black Satin|2025||cleveland-golf/clubs/wedges/rtz/rtz-black-satin-wedge/MRTZBKS.html
+we|V|Smart Sole Full-Face|2023||cleveland-golf/clubs/wedges/smart-sole-full-face/smart-sole-full-face-wedge/MSMARTSOLEFF.html
+we|V|Smart Sole Full-Face Women's||w|cleveland-golf/clubs/wedges/womens-wedges/womens-smart-sole-full-face-wedge/MWSMARTSOLEFF.html
+pu|V|HB Soft 2 #11|2023||cleveland-golf/clubs/putters/hb-soft-2/hb-soft-2-putter-model-11/MHBSOFT2-11.html
+pu|V|HB Soft 2 #8C|2023||cleveland-golf/clubs/putters/hb-soft-2/hb-soft-2-putter-model-8c/MHBSOFT2-8C.html
+pu|V|HB Soft 2 #11S|2023||cleveland-golf/clubs/putters/hb-soft-2/hb-soft-2-putter-model-11s/MHBSOFT2-11S.html
+pu|V|HB Soft 2 Retreve|2023||cleveland-golf/clubs/putters/hb-soft-2/hb-soft-2-putter-retreve/MHBSOFT2-R.html
+pu|V|HB Soft 2 #8S|2023||cleveland-golf/clubs/putters/hb-soft-2/hb-soft-2-putter-model-8s/MHBSOFT2-8S.html
+pu|V|HB Soft 2 #1|2023||cleveland-golf/clubs/putters/hb-soft-2/hb-soft-2-putter-model-1/MHBSOFT2-1.html
+pu|V|HB Soft 2 Black #15|2023||cleveland-golf/clubs/putters/hb-soft-2-black/hb-soft-2-black-putter-model-15/MHBSOFT2B-15.html
+pu|V|HB Soft 2 Black Retreve|2023||cleveland-golf/clubs/putters/hb-soft-2-black/hb-soft-2-black-putter-retreve/MHBSOFT2B-R.html
+pu|V|HB Soft 2 Black #8S|||cleveland-golf/clubs/putters/hb-soft-2-black/hb-soft-2-black-putter-model-8s/MHBSOFT2B-8S.html
+pu|V|HB Soft 2 Black #1|||cleveland-golf/clubs/putters/hb-soft-2-black/hb-soft-2-black-putter-model-1/MHBSOFT2B-1.html
+pu|V|HB Soft 2 Black #11|||cleveland-golf/clubs/putters/hb-soft-2-black/hb-soft-2-black-putter-model-11/MHBSOFT2B-11.html
+pu|V|HB Soft 2 Black #11S|||cleveland-golf/clubs/putters/hb-soft-2-black/hb-soft-2-black-putter-model-11s/MHBSOFT2B-11S.html
+pu|V|HB Soft Milled 10.5S|||cleveland-golf/clubs/putters/hb-soft-milled/hb-soft-milled-10.5s-putter/MHBSM105SP.html
+pu|V|HB Soft Milled 4|||cleveland-golf/clubs/putters/hb-soft-milled/hb-soft-milled-4-putter/MHBSM4P.html
+pu|V|HB Soft 2 #11 CB|||cleveland-golf/clubs/putters/hb-soft-2/hb-soft-2-putter-model-11-cb/MHBSOFT2-11CB.html
+pa|S|Soft Feel|||srixon/balls/soft-feel-series/soft-feel/soft-feel-golf-balls/MSOFT-FEEL14.html
+pa|S|Soft Feel Lady|||srixon/balls/soft-feel-series/soft-feel-lady/soft-feel-lady-golf-balls/MSOFT-FEEL9-LADY.html
+pa|S|Q-Star Ultispeed|||srixon/balls/q-star-series/q-star-ultispeed/q-star-ultispeed-golf-balls/MQSTARULT.html
+pa|S|Q-Star Tour Divide|||srixon/balls/q-star-series/q-star-tour-divide/q-star-tour-divide-golf-balls/MQSTARTRDVD6.html
+pa|S|Q-Star Tour|||srixon/balls/q-star-series/q-star-tour/q-star-tour-golf-balls/MQSTARTR6.html
+pa|S|Z-Star Divide|||srixon/balls/z-star-series/z-star-divide/z-star-divide-golf-balls/MZSTARDV9.html
+pa|S|Z-Star Diamond|||srixon/balls/z-star-series/z-star-diamond/z-star-diamond-golf-balls/MZSTARD3.html
+pa|S|Z-Star XV|||srixon/balls/z-star-series/z-star-xv/z-star-xv-golf-balls/MZSTARXV9.html
+pa|S|Z-Star|||srixon/balls/z-star-series/z-star/z-star-golf-balls/MZSTAR9.html
+@https://www.wilson.com/
+dr|W|Dynapwr Max|2025||en-de/products/dynapwr-max-driver-wg1p0363
+dr|W|Dynapwr Max Lite|2025||en-de/products/dynapwr-max-driver-lite-wg1p0364
+dr|W|Dynapwr LS|2025||en-de/products/dynapwr-ls-driver-wg1p0362
+dr|W|Dynapwr Carbon|2025||en-de/products/dynapwr-carbon-driver-wg1p0365
+fw|W|Dynapwr Max|2025||en-de/products/dynapwr-max-fairway-wood-wg1p0368
+fw|W|Dynapwr Max Lite|2025||en-de/products/dynapwr-max-fairway-wood-lite-wg1p0369
+fw|W|Dynapwr Carbon|2025||en-de/products/dynapwr-carbon-fairway-wood-wg1p0367
+hy|W|Dynapwr|2025||en-de/products/dynapwr-hybrid-wg1p0370
+hy|W|Dynapwr Lite|2025||en-de/products/dynapwr-hybrid-lite-wg1p0371
+hy|W|Dynapwr (2023)|2023||en-de/products/dynapwr-hybrid-wg1p0370
+di|W|Staff Model RB Utility|2024||en-de/products/staff-model-rb-utility-iron-wg1p0360
+ir|W|Dynapwr (grafiitti)|2025||en-de/products/dynapwr-graphite-irons-wg1p0378
+ir|W|Dynapwr Forged|2024||en-de/products/dynapwr-forged-steel-irons-wg1p0383
+ir|W|Staff Model Blade|2026||en-de/products/staff-model-blade-irons-wg1p0385
+ir|W|Staff Model XB|2025||en-de/products/staff-model-xb-irons-wg1p0387
+ir|W|Staff Model CB|2025||en-de/products/staff-model-cb-irons-wg1p0386
+ir|W|Staff Model CB (2024)|2024||en-de/products/staff-model-cb-irons-wg1p0386
+ir|W|Dynapwr Max|2025||en-de/products/dynapwr-max-steel-irons-wg1p0379
+we|W|Infinite|2025||en-de/products/infinite-wedge-wg1p0382
+we|W|Harmonized|||en-de/products/harmonized-wedge-wg1r0364
+we|W|Staff Model ZM HT|||en-de/products/staff-model-zm-wedge-ht-wg1p0346
+pu|W|Infinite The L|2025||en-de/products/infinite-the-l-putter-wg1p0340
+pu|W|Infinite Grant Park|2025||en-de/products/infinite-grant-park-putter-wg1p0333
+pu|W|Infinite Bean|2025||en-de/products/infinite-bean-putter-wg1p0335
+pu|W|Infinite Windy City|2025||en-de/products/infinite-windy-city-putter-wg1p0330
+pu|W|Infinite South Side|2025||en-de/products/infinite-south-side-putter-wg1p0334
+pu|W|Infinite West Loop|2025||en-de/products/infinite-west-loop-putter-wg1p0339
+pu|W|Infinite Bucktown|2025||en-de/products/infinite-bucktown-putter-wg1p0337
+pu|W|Infinite Buckingham|2024||en-de/products/infinite-buckingham-putter-wg1p0347
+pu|W|Staff Model 8802|2024||en-de/products/staff-model-8802-putter-wg1p0280
+pu|W|Infinite Bean Women's|2024|w|en-de/products/womens-infinite-bean-putter-wg1p0336
+pu|W|Infinite Bucktown Women's|2024|w|en-de/products/womens-infinite-bucktown-putter-wg1p0338
+pu|W|Infinite Buckingham Women's|2024|w|en-de/products/womens-infinite-buckingham-putter-wg1p0348
+pu|W|Staff Model TM22|2022||en-de/products/staff-model-tm22-putter-wg1p0283
+pu|W|Staff Model MT22|||en-de/products/staff-model-putter-mt22-wg1p0282
+pu|W|Staff Model BL22|||en-de/products/staff-model-bl22-putter-wg1p0281
+pu|W|Staff Model CS22|||en-de/products/staff-model-putter-cs22-wg1p0341
+pu|W|Harmonized X2|||en-de/products/harmonized-x2-putter-wg1r0370
+pu|W|Harmonized X5|||en-de/products/harmonized-x5-putter-wg1r0373
+pu|W|Harmonized X1|||en-de/products/harmonized-x1-putter-wg1r0369
+pu|W|Infinite Windy City Women's|2024|w|en-de/products/womens-infinite-windy-city-putter-wg1p0331
+pa|W|Duo Soft|||en-de/products/duo-soft-golf-balls-wg20091
+pa|W|Triad|||en-de/products/triad-golf-balls-wg20090
+pa|W|Staff Model|||en-de/products/staff-model-golf-balls-wg20097
+pa|W|Staff Model X|||en-de/products/staff-model-x-golf-balls-wg20096
+@https://www.pxg.com/
+fw|X|Lightning|2025||products/lightning-fairways
+hy|X|Lightning|2025||products/lightning-hybrids
+di|X|0317 X|2024||products/0317x-driving-iron
+di|X|GEN8 0311 X Chrome|2025||products/gen8-driving-iron
+ir|X|GEN8 0311 XP Chrome|2025||products/gen8-irons
+ir|X|GEN8 0311 T|2025||products/gen8-irons
+ir|X|GEN8 0311 XP Xtreme Dark|2025||products/gen8-irons
+ir|X|GEN8 0311 P|2025||products/gen8-irons
+ir|X|GEN7 0311 P Chrome|||products/gen7-irons
+ir|X|GEN7 0311 XP|||products/gen7-irons
+ir|X|GEN7 0311 P|||products/gen7-irons
+ir|X|GEN8 0311 XP|||products/gen8-irons
+ir|X|GEN8 0311 T Xtreme Dark|2025||products/gen8-irons
+ir|X|GEN8 0311 P Xtreme Dark|2025||products/gen8-irons
+ir|X|GEN7 0311 XP Xtreme Dark|||products/gen7-irons
+ir|X|0317 T Xtreme Dark|||products/0317-irons
+ir|X|0317 T Chrome|||products/0317-irons
+we|X|Stick 'Em|||products/stick-em-wedges
+pu|X|Battle Ready II Hercules|2023||products/battle-ready-ii-hercules-putters
+pu|X|Battle Ready II Brandon|2023||products/battle-ready-ii-brandon-putters
+pu|X|Battle Ready II Closer|2023||products/battle-ready-ii-closer-putters
+pu|X|Allan ZT Xtreme Dark|||products/allan-zt-putters
+pu|X|Battle Ready II Torpedo|||products/battle-ready-ii-torpedo-putters
+pu|X|Allan ZT|||products/allan-zt-putters
+pu|X|Hot Rod ZT|||products/hot-rod-zt-putters
+pu|X|Hellcat ZT|||products/hellcat-zt-putters
+pu|X|Battle Ready II Blackjack Black|||products/battle-ready-ii-blackjack-putters
+pu|X|Battle Ready II Bat Attack|||products/battle-ready-ii-bat-attack-putters
+pu|X|Battle Ready II Bat Attack Black|||products/battle-ready-ii-bat-attack-putters
+pu|X|Battle Ready II Blackjack|||products/battle-ready-ii-blackjack-putters
+pu|X|Battle Ready II Brandon Black|||products/battle-ready-ii-brandon-putters
+pu|X|Battle Ready II Closer Black|||products/battle-ready-ii-closer-putters
+@https://www.vicegolf.com/
+pa|VI|Drive|||golf-balls/vice-golf-drive-white
+pa|VI|Pro Plus|||golf-balls/vice-golf-pro-plus-white
+pa|VI|Pro|||golf-balls/vice-golf-pro-white
+pa|VI|Tour|||golf-balls/vice-golf-tour-white
+pa|VI|Pro Air|||golf-balls/vice-golf-pro-air-white
+@https://volvik.com/
+pa|VO|Power Soft|||products/volvik-power-soft
+pa|VO|Vimat|||products/volvik-vimat
+@https://www.bushnellgolf.com/
+em|BU|Tour Hybrid|||products/tour-hybrid
+em|BU|A1-Slope|||products/a1-slope
+em|BU|Tour V6|||products/tour-v6
+em|BU|Tour V7 Shift|||products/tour-v7-shift
+em|BU|Tour V6 Shift|||products/tour-v6-shift
+em|BU|Tour V5 Shift|||products/tour-v5-shift
+gp|BU|Phantom 2|||products/phantom-2-gps
+gp|BU|Phantom 3|||products/phantom-3-slope-gps
+gp|BU|iON Elite|||products/ion-elite
+lm|BU|Launch Pro|||products/launch-pro
+lm|BU|Launch Pro Indoor|||products/lpi-personal-launch-monitor
+@https://blueteesgolf.com/
+em|BT|Series 3 Max|||products/series-3-max-golf-rangefinder-with-slope
+em|BT|Captain Air|||products/captain-air
+gp|BT|Ringer|||products/ringer
+lm|BT|Rainmaker|||products/rainmaker
+@https://shotscope.com/
+em|SS|Pro L2|||eu/shop/products/golf-rangefinders/pro-l2/
+em|SS|Pro L5|||eu/shop/products/golf-rangefinders/pro-l5/
+em|SS|Pro LX+|||eu/shop/products/golf-rangefinders/pro-lx-plus/
+em|SS|Pro LX|||eu/shop/products/golf-deals/pro-lx/
+gp|SS|G6|||eu/shop/products/golf-gps-watches/g6/
+gp|SS|H50|||eu/shop/products/golf-gps-handhelds/h50-gps-handheld/
+gp|SS|V5|||eu/shop/products/golf-gps-watches/v5/
+gp|SS|G5|||eu/shop/products/golf-gps-watches/g5-gps-watch/
+gp|SS|H4|||eu/shop/products/golf-gifts/h4/
+lm|SS|LM1|||eu/shop/products/golf-launch-monitors/lm1-launch-monitor/
+@https://precisionprogolf.com/
+em|PP|NX10|||products/nx10-slope-rangefinder
+@https://flightscope.com/
+em|FS|i4|||products/flightscope-i4-rangefinder
+lm|FS|Mevo Gen2|||products/mevo-gen2
+@https://www.garmin.com/
+gp|GA|Approach S44|||en-US/p/1604358/
+gp|GA|Approach S50|||en-US/p/1604377/
+lm|GA|Approach R50|||en-US/p/736810/
+@https://izzo.com/
+gp|IZ|Swami Max Touch|||products/swami-max-touch-golf-gps
+lm|IZ|Launch Master|||products/swami-launch-master-golf-launch-monitor
+@https://rapsodo.com/
+lm|RA|MLM2 Pro|||products/mlm2pro-mobile-launch-monitor-golf-simulator
+lm|RA|MLM2X Pro|||products/mlm2xpro-golf-launch-monitor-simulator
+@https://voicecaddie.com/
+lm|VC|SC200 Plus|||products/swing-caddie-sc200-plus
+lm|VC|SC300i|||products/swing-caddie-sc300i
+@https://www.skytrakgolf.com/
+lm|KT|ST Max|||products/stmax
+@https://www.taylormadegolf.com/
+dr|T|R7 Quad Mini Driver|2025||R7-Quad-Mini-Driver/DW-TC416.html
+dr|T|Qi4D|2026||Qi4D-Driver/DW-TC441.html
+dr|T|Qi4D Max|2026||*family?f=qi4d
+dr|T|Qi4D LS|2026||Qi4D-LS-Driver/DW-TC438.html
+dr|T|Qi4D Max Lite|2026||*family?f=qi4d
+fw|T|Qi4D|2026||*family?f=qi4d
+fw|T|Qi4D Max|2026||*family?f=qi4d
+fw|T|Qi4D Tour|2026||*family?f=qi4d
+fw|T|Qi4D Max Lite|2026||*family?f=qi4d
+hy|T|Qi4D|2026||Qi4D-Rescue/DW-TC449.html
+hy|T|Qi4D Max|2026||*family?f=qi4d
+hy|T|Qi4D Max Lite|2026||*family?f=qi4d
+ir|T|P790|2025||P%E2%88%99790-Irons/N2907709.html
+pa|T|TP5x|||*family?f=golfballs
+pa|T|TP5|||*family?f=golfballs
+pa|T|SpeedSoft Ink|||*family?f=golfballs
+pa|T|SpeedSoft|||*family?f=golfballs
+@https://www.titleist.com/
+dr|I|GTS2|2026||product/gts2-driver/678C.html
+dr|I|GTS3|2026||product/gts3-driver/679C.html
+dr|I|GTS4|2026||*golf-clubs/golf-drivers/
+dr|I|GTS300 Mini Driver|2026||*explore-golf-clubs/
+dr|I|GT3|2024||golf-clubs/drivers/gt3
+fw|I|GTS2|2026||*explore-golf-clubs/
+fw|I|GTS3|2026||*explore-golf-clubs/
+di|I|T250·U|2025||*explore-golf-clubs/
+di|I|U·505|2025||*explore-golf-clubs/
+ir|I|T100 (2025)|2025||*explore-golf-clubs/
+ir|I|T150 (2025)|2025||*explore-golf-clubs/
+ir|I|T250 Launch Spec|2025||*explore-golf-clubs/
+ir|I|T250 (2025)|2025||*explore-golf-clubs/
+ir|I|T350 (2025)|2025||*explore-golf-clubs/
+we|I|Vokey SM11 Tour Chrome|2026||*golf-clubs/golf-wedges/
+we|I|Vokey SM11 Jet Black|2026||*golf-clubs/golf-wedges/
+we|I|Vokey SM11 Nickel|2026||*golf-clubs/golf-wedges/
+we|I|Vokey SM11 Raw|2026||*golf-clubs/golf-wedges/
+we|I|Vokey SM11 Tour Chrome (grafiitti)|2026||*golf-clubs/golf-wedges/
+pa|I|Pro V1x Left Dash|||*explore-golf-balls/
+pa|I|Tour Soft|||*explore-golf-balls/
+pa|I|Velocity|||*explore-golf-balls/
+pa|I|AVX|||*explore-golf-balls/
+pa|I|Pro V1|||product/pro-v1/005PV1T.html
+pa|I|Pro V1x|||*explore-golf-balls/
+pa|I|TruFeel|||*explore-golf-balls/`.split('\n')){if(l[0]=='@'){h=l.slice(1);continue}const i=l.lastIndexOf('|');VML.set(l.slice(0,i),l[i+1]=='*'?'*'+h+l.slice(i+2):h+l.slice(i+1))}}
+const YTS={dr:'driver',fw:'fairway wood',hy:'hybrid',di:'driving iron',ir:'irons',we:'wedge',pu:'putter',pa:'golf ball',em:'golf rangefinder',gp:'golf GPS',lm:'launch monitor'};
+const lisat=m=>{const u=VML.get([m.c,m.b,m.n,m.y||'',m.w?'w':''].join('|')),q=BR[m.b]+' '+m.n.replace(/\(.*?\)/g,' ').replace('grafiitti','')+' '+YTS[m.c]+' review';
+ return`<p class="lx"><a href="https://www.youtube.com/results?search_query=${encodeURIComponent(q.replace(/\s+/g,' ')).replace(/'/g,'%27')}" target="_blank" rel="noopener">Arvioita YouTubessa</a>${u?`<a href="${u.replace('*','')}" target="_blank" rel="noopener">${u[0]=='*'?'Valmistajan mallisto':'Valmistajan sivu'}</a>`:''}</p>`};
 const lkt=n=>`Katso ${n} ${n==1?'kauppa':'kauppaa'} lisää`;
 const kl=(m,o)=>o.length?`<p class="kl">${MS?`<a href="mailat/${slug(m)}">${kpl(m,o).replace(/^Näkyvissä \d+ \/ /,'Näytä kaikki ')}</a>`:`<span>${kpl(m,o)}</span>`}</p>`:'';
 const LKS={};{const sl=s=>s.toLowerCase().replace(/½/g,' 1-2 ').normalize('NFD').replace(/[\u0300-\u036f']/g,'').replace(/\+/g,'-plus').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''),n={};
@@ -7976,8 +8457,8 @@ const slug=m=>m.sl;let MS=false;
 function card({m,o},best){
  const ok=top0({o}),sure=o[0]&&rk0(o[0])<2&&!su(o[0]),gap=ok.length>1?val(ok.at(-1))-val(ok[0]):0,vi=o.findIndex(vrm),ch=vi>0&&val(o[vi])>val(o[0])?vi:-1;
  // Etusivulla enintään 3 kauppaa, loput napista. Halvin varmistettu pysyy aina näkyvissä. Mallien omilla sivuilla (node) näkyvät kaikki.
- const ks=[...new Set(o.map(x=>x.s))],nk=typeof document=='undefined'?ks:ks.slice(0,3);if(ch>0&&!nk.includes(o[ch].s))nk[2]=o[ch].s;const li=ks.length-nk.length;
- return`<article class="card${best?' best':''}"><header>${ic(m.c)}<div><h3>${MS?`<a class="ms" href="mailat/${slug(m)}">${BR[m.b]} ${m.n}</a>`:BR[m.b]+' '+m.n}</h3><p class="meta">${meta(m)}</p>${kl(m,o)}</div></header>${o.length?`<ul class="off">${o.map((x,i)=>`<li${nk.includes(x.s)?'':' hidden'}><span><a href="${x.u}" target="_blank" rel="noopener">${SH[x.s][0]}</a>${i==0&&sure&&(best||o.length>1&&o.slice(1).some(y=>val(y)>val(o[0]))&&!o.slice(1).some(y=>val(y)<=val(o[0])))?`<span class="tag">${best?'Halvin kaikista':'Halvin'}</span>`:i==ch?'<span class="tag">Halvin varmistettu</span>':''}</span><span class="p">${price(x)}</span><small>${[SH[x.s][2],x.vs?x.note.replace(/,? ?alkaen/,''):x.note,x.deep?'':'linkki kaupan listaukseen'].filter(Boolean).join(', ')}</small>${pct(x)?`<span class="pc${pct(x)>=50?' big':''}">−${pct(x)} %</span>`:'<span></span>'}<small class="st${x.vs?'':' no'}">${stock(x)}</small></li>`).join('')}</ul>${li?`<button class="lk" data-lk="${li}" aria-expanded="false">${lkt(li)}</button>`:''}`:`<ul class="off"><li><small>Ei hintaa seuratuissa kaupoissa.</small><a href="https://www.google.com/search?q=${encodeURIComponent(BR[m.b]+' '+m.n+' '+CT[m.c]+' hinta')}" target="_blank" rel="noopener">Etsi verkosta</a></li></ul>`}${gap>=1?`<p class="save">Halvimman ja kalleimman ero <b>${eur(Math.round(gap*100)/100)}</b></p>`:''}${o.length&&typeof kbtn=='function'?kbtn(m):''}</article>`}
+ const ks=[...new Set(o.map(x=>x.s))],nk=typeof document=='undefined'?ks:ks.slice(0,3);if(ch>0&&!nk.includes(o[ch].s))nk[2]=o[ch].s;const li=ks.length-nk.length,hi=sure&&(best||o.length>1&&o.slice(1).some(y=>val(y)>val(o[0]))&&!o.slice(1).some(y=>val(y)<=val(o[0])))?0:-1;
+ return`<article class="card${best?' best':''}"><header>${ic(m.c)}<div><h3>${MS?`<a class="ms" href="mailat/${slug(m)}">${BR[m.b]} ${m.n}</a>`:BR[m.b]+' '+m.n}</h3><p class="meta">${meta(m)}</p>${kl(m,o)}</div></header>${o.length?`<ul class="off">${o.map((x,i)=>`<li${i==hi||hi<0&&i==ch?' class="hv"':''}${nk.includes(x.s)?'':' hidden'}><span><a href="${x.u}" target="_blank" rel="noopener">${SH[x.s][0]}</a>${i==hi?`<span class="tag">${best?'Halvin kaikista':'Halvin'}</span>`:i==ch?'<span class="tag">Halvin varmistettu</span>':''}</span><span class="p">${price(x)}</span><small>${[SH[x.s][2],x.vs?x.note.replace(/,? ?alkaen/,''):x.note,x.deep?'':'linkki kaupan listaukseen'].filter(Boolean).join(', ')}</small>${pct(x)?`<span class="pc${pct(x)>=50?' big':''}">−${pct(x)} %</span>`:'<span></span>'}<small class="st${x.vs?'':' no'}">${stock(x)}</small></li>`).join('')}</ul>${li?`<button class="lk" data-lk="${li}" aria-expanded="false">${lkt(li)}</button>`:''}`:`<ul class="off"><li><small>Ei hintaa seuratuissa kaupoissa.</small><a href="https://www.google.com/search?q=${encodeURIComponent(BR[m.b]+' '+m.n+' '+CT[m.c]+' hinta')}" target="_blank" rel="noopener">Etsi verkosta</a></li></ul>`}${gap>=1?`<p class="save">Halvimman ja kalleimman ero <b>${eur(Math.round(gap*100)/100)}</b></p>`:''}${o.length&&typeof kbtn=='function'?kbtn(m):''}${lisat(m)}</article>`}
 function draw(){
  try{localStorage.setItem('gmv1',JSON.stringify(S))}catch{}
  document.querySelectorAll('[data-r]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r==S.reg));
@@ -8302,9 +8783,12 @@ Hinnat ovat kaupan halvimman version hintoja. Tarkista loft, jäykkyys, varasto 
 Tyhjennä lista|Töm listan|Clear list
 Katso ohjevideo|Se instruktionsvideo (på finska)|Watch the guide video (in Finnish)
 Näin käytät Golftutkaa|Så använder du Golftutka|How to use Golftutka
-Kesto 30 sekuntia. Videon hinnat ovat esimerkkejä 2.1.2027.|30 sekunder, text på finska. Priserna i videon är exempel från 2.1.2027.|30 seconds, captions in Finnish. Prices in the video are examples from 2.1.2027.
+Kesto noin 30 sekuntia. Videon hinnat ovat esimerkkejä 2.1.2027.|30 sekunder, text på finska. Priserna i videon är exempel från 2.1.2027.|30 seconds, captions in Finnish. Prices in the video are examples from 2.1.2027.
 Videon lataaminen ei onnistunut. Yritä myöhemmin uudelleen.|Videon kunde inte laddas. Försök igen senare.|The video could not be loaded. Please try again later.
 Näytä vähemmän|Visa färre|Show fewer
+Arvioita YouTubessa|Recensioner på YouTube|Reviews on YouTube
+Valmistajan sivu|Tillverkarens sida|Manufacturer's page
+Valmistajan mallisto|Tillverkarens sortiment|Manufacturer's range
 Vähennä|Minska|Decrease
 Poista|Ta bort|Remove
 Samasta kaupasta|Från samma butik|From one shop
