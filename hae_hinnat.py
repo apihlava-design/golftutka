@@ -25,6 +25,10 @@ KAUPAT = {
     'H': ('Golfshop.de', 'https://golfshop.de', L.shopify, 'lt'),
     'R': ('Golfproffa', 'https://golfproffa.fi', L.woo, 'lt'),
     'P': ('Golf Plus', 'https://golfplus.fi', L.woo, 'l'),
+    'F': ('Golfin', 'https://www.golfin.fi', L.shopify, 'lt'),
+    'K': ('Gripster', 'https://gripster.fi', L.gripster, 'lt'),
+    'V': ('Vili Custom Golf', 'https://vilicustomgolf.fi', L.shopify, 'lt'),
+    'Y': ('Birdieman', 'https://birdieman.fi', L.woo, 'lt'),
     'L': ('GolfLifeShop', 'https://golflifeshop.eu', L.tuotesivut, 'lt'),
     'N': ('NordicaGolf', 'https://www.nordicagolf.com', L.nordica, 'lt'),
     'G': ('Golf Center', 'https://golfcenter.fi', L.tuotesivut, 'l'),
@@ -34,12 +38,12 @@ KAUPAT = {
     'E': ('all4golf', 'https://www.all4golf.com', L.tuotesivut, 'l'),
     'U': ('Clubhouse Golf', 'https://www.clubhousegolf.co.uk', L.tuotesivut, 'l'),
 }
-EI_HAETA = {'Golf-rea': 'kauppa estää automaattisen haun'}
+EI_HAETA = {'Golf-rea': 'kauppa estää automaattisen haun', 'Customclubs': 'kauppa estää automaattisen haun'}
 ISO_MUUTOS = 0.35   # tätä suurempi hinnanmuutos jää odottamaan tarkistusta
 MASSA = 0.6         # jos näin suuri osa kaupan hinnoista muuttuisi, kauppa ohitetaan
 MERKIT = 'callaway odyssey taylormade titleist scotty ping cobra mizuno srixon cleveland wilson pxg garmin bushnell nikon rapsodo mileseey flightscope skytrak golfbuddy'.split() + ['shot scope', 'blue tees', 'square golf', 'voice caddie', 'precision pro']
 TYYPIT = re.compile(r'draiver|driver|puumail|väyläpu|fairway|hybrid|rauta|iron|eisen|wedge|putter|holz|chipper|rangefinder|entfernungs|etäisyys|golfkello|golfälykello|launch.?monitor|gps.?(watch|handheld)', re.I)
-POIS = re.compile(r'used|käytet|demo|junior|gebraucht|kids|headcover|huppu|bag\b|bägi|einzeleisen|griff|suoja|suojus|grip|varsi|shaft|pre-owned|glove|case\b|cable|kaapeli|band\b|laturi|adapter|enclosure|simulator|screen|ranneke|charge|package|setti\b', re.I)
+POIS = re.compile(r'used|käytet|demo|junior|gebraucht|kids|headcover|huppu|bag\b|bägi|einzeleisen|griff|suoja|suojus|grip|varsi|shaft|pre-owned|glove|case\b|cable|kaapeli|band\b|laturi|adapter|enclosure|simulator|screen|ranneke|charge|package|setti\b|customfit|logopallo', re.I)
 VASEN = re.compile(r'\b(vasen\w*|left|lh|links\w*)\b', re.I)
 OIKEA = re.compile(r'\b(oikea\w*|right|rh|rechts\w*)\b', re.I)
 ALKU, LOPPU = '/*AUTO*/', '/*LOPPU*/'
@@ -88,7 +92,7 @@ def vertaa(k, rivit, T, uudet_tuotteet):
     if len(r['Hintaa ei löytynyt sivulta']) > len(rivit) / 3: raise L.Ohita('kaupan sivujen rakenne näyttää muuttuneen')
     uu = []
     for t in uudet_tuotteet:
-        v = [y for y in t['v'] if y[2] == 1]; s = (t['merkki'] + ' ' + t['nimi']).lower()
+        v = [y for y in t['v'] if y[2] == 1 and y[0] > 0]; s = (t['merkki'] + ' ' + t['nimi']).lower()
         if v and any(m in s for m in MERKIT) and TYYPIT.search(t['tyyppi'] + ' ' + t['nimi'] + ' ' + t['tagit']) and not POIS.search(' '.join((t['nimi'], t['tagit'], t['tyyppi']))):
             uu.append(dict(k=k, a=t['a'], nimi=t['nimi'], tyyppi=t['tyyppi'], tagit=t['tagit'], v=[[y[3], y[0], y[1]] for y in v]))
             r['Ei vielä sivulla'].append(f"{t['nimi']}, {min(y[0] for y in v):g} €")

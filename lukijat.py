@@ -40,7 +40,7 @@ def shopify(k, urlit):
         for q in era:
             T[q['handle']] = dict(nimi=q['title'], tagit=' '.join(q.get('tags') or []), tyyppi=q.get('product_type') or '', merkki=q.get('vendor') or '', a=q['handle'],
                 v=[[float(v['price']), float(v.get('compare_at_price') or 0), int(bool(v['available'])), v['title']] for v in q['variants']])
-        if len(era) < 250: break
+        if not era: break  # Gripsterin sivut voivat olla vajaita, vaikka lista jatkuu
     r, puuttuu = {}, [u for u in urlit if unquote(u.split('/products/')[1]) not in T]
     if len(T) < 20 or len(puuttuu) > 60: raise Ohita(f'tuotelista näyttää vajaalta ({len(T)} tuotetta, {len(puuttuu)} sivun mailaa puuttuu)')
     for u in urlit:
@@ -50,6 +50,16 @@ def shopify(k, urlit):
         r[u] = None if x is None else [[v['price'] / 100, (v.get('compare_at_price') or 0) / 100, int(bool(v['available'])), v['title']] for v in json.loads(x)['variants']]
     sivulla = {unquote(u.split('/products/')[1]) for u in urlit}
     return r, [t for a, t in T.items() if a not in sivulla]
+
+
+def gripster(k, urlit):
+    """Enemmistö kaupan mailoista on käytettyjä, joten uusiksi ehdotetaan vain Uudet mailat -kokoelmaa"""
+    r, muut = shopify(k, urlit); uudet = set()
+    for sivu in range(1, 11):
+        era = json.loads(k.lataa(f'{k.osoite}/collections/uudet-mailat-1/products.json?limit=250&page={sivu}') or '{}').get('products')
+        if not era: break
+        uudet |= {q['handle'] for q in era}
+    return r, [t for t in muut if t['a'] in uudet]
 
 
 def woo(k, urlit):
