@@ -26,11 +26,17 @@ def site(b,s):
         else:out+=[y for y in l if rp.can_fetch(UA,y)]
         time.sleep(.5)
     return b,s,L,sorted(set(out))
-with cf.ThreadPoolExecutor(12) as ex:
-    for b,s,L,o in ex.map(lambda a:site(*a),[(b,s) for b in B for s in B[b]]):
-        print('##',b,s,len(o),' ; '.join(L)[:500])
-        o=[y for y in o if not re.search(r'/(blogs?|news|stories|policies|pages/(?!product)|support|help|careers|apparel|articles?)/|/(de|fr|es|it|ja|ko|zh|nl|sv|da|nb|pt)(-[a-z]{2})?/',y,re.I)]
-        for y in o[:6000]:print('U|'+b+'|'+y)
+J=http.cookiejar.CookieJar();OP=urllib.request.build_opener(urllib.request.HTTPCookieProcessor(J))
+T='https://www.taylormadegolf.com'
+for p in ['/home/?lang=en_US','/sitemap_index.xml','/drivers/?lang=en_US','/fairways/?lang=en_US','/taylormade-rescues/?lang=en_US','/irons/?lang=en_US','/wedges/?lang=en_US','/putters/?lang=en_US','/spider-page/?lang=en_US','/balls/?lang=en_US','/taylormade-ladies/?lang=en_US','/taylormade-clubs/?lang=en_US']:
+    try:
+        x=get(T+p,OP).decode('utf8','ignore');q=sorted({y.split('?')[0] for y in re.findall(r'(?:href="|<loc>)([^"<]*/[A-Z][\w%.-]+/(?:DW|[A-Z0-9-]{4,})[^"<]*?\.html)',x)})
+        print('##T',p,len(x),len(q),x[:120].replace('\n',' ') if not q else '')
+        for y in q:print('U|TaylorMade|'+(y if y.startswith('http') else T+y)+'|'+p.split('/')[1])
+        for y in re.findall(r'<loc>(.*?)</loc>',x)[:20]:print('LOC',y)
+    except Exception as e:print('##T',p,e)
+    time.sleep(1)
+if 1:raise SystemExit
 
 L=sorted(set(json.load(open('vmehd.json')).values()))
 def chk(u):
